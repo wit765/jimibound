@@ -1,0 +1,4655 @@
+{
+  "state": "done",
+  "rows": 761584,
+  "train_rows": 684644,
+  "val_rows": 76940,
+  "epochs_planned": 36,
+  "updated_at": 1796979598.820895,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5264255941043451,
+      "val_loss": 0.30503398874594945,
+      "val_top1": 0.9008578112815181,
+      "seconds": 32.47,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 13,
+          "total": 16,
+          "top1": 0.8125
+        },
+        "ambush_set": {
+          "correct": 520,
+          "total": 522,
+          "top1": 0.9961685823754789
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 41,
+          "total": 59,
+          "top1": 0.6949152542372882
+        },
+        "damage_auto": {
+          "correct": 1081,
+          "total": 1089,
+          "top1": 0.992653810835629
+        },
+        "discard": {
+          "correct": 1429,
+          "total": 1735,
+          "top1": 0.8236311239193084
+        },
+        "empower": {
+          "correct": 0,
+          "total": 33,
+          "top1": 0.0
+        },
+        "end": {
+          "correct": 12197,
+          "total": 12301,
+          "top1": 0.9915454028127795
+        },
+        "equip": {
+          "correct": 645,
+          "total": 680,
+          "top1": 0.9485294117647058
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 1892,
+          "total": 2065,
+          "top1": 0.9162227602905569
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1617,
+          "total": 1724,
+          "top1": 0.9379350348027842
+        },
+        "move": {
+          "correct": 14407,
+          "total": 17398,
+          "top1": 0.8280836877802046
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 620,
+          "total": 1538,
+          "top1": 0.40312093628088425
+        },
+        "option": {
+          "correct": 7054,
+          "total": 8036,
+          "top1": 0.8777999004479841
+        },
+        "pass": {
+          "correct": 2785,
+          "total": 3521,
+          "top1": 0.7909684748650951
+        },
+        "pay_plan": {
+          "correct": 10700,
+          "total": 10700,
+          "top1": 1.0
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8386,
+          "total": 9217,
+          "top1": 0.9098405120972117
+        },
+        "respond": {
+          "correct": 641,
+          "total": 841,
+          "top1": 0.7621878715814506
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1520,
+          "total": 1695,
+          "top1": 0.8967551622418879
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3068448963823769,
+      "val_loss": 0.2565335741996269,
+      "val_top1": 0.9161684429425526,
+      "seconds": 29.79,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 12,
+          "total": 16,
+          "top1": 0.75
+        },
+        "ambush_set": {
+          "correct": 516,
+          "total": 522,
+          "top1": 0.9885057471264368
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 58,
+          "total": 59,
+          "top1": 0.9830508474576272
+        },
+        "damage_auto": {
+          "correct": 1076,
+          "total": 1089,
+          "top1": 0.9880624426078971
+        },
+        "discard": {
+          "correct": 1502,
+          "total": 1735,
+          "top1": 0.8657060518731988
+        },
+        "empower": {
+          "correct": 0,
+          "total": 33,
+          "top1": 0.0
+        },
+        "end": {
+          "correct": 12208,
+          "total": 12301,
+          "top1": 0.9924396390537354
+        },
+        "equip": {
+          "correct": 679,
+          "total": 680,
+          "top1": 0.9985294117647059
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 1955,
+          "total": 2065,
+          "top1": 0.9467312348668281
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1656,
+          "total": 1724,
+          "top1": 0.9605568445475638
+        },
+        "move": {
+          "correct": 14958,
+          "total": 17398,
+          "top1": 0.8597539947120358
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 633,
+          "total": 1538,
+          "top1": 0.4115734720416125
+        },
+        "option": {
+          "correct": 7171,
+          "total": 8036,
+          "top1": 0.8923593827775013
+        },
+        "pass": {
+          "correct": 2822,
+          "total": 3521,
+          "top1": 0.801476853166714
+        },
+        "pay_plan": {
+          "correct": 10700,
+          "total": 10700,
+          "top1": 1.0
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8557,
+          "total": 9217,
+          "top1": 0.9283931865032006
+        },
+        "respond": {
+          "correct": 705,
+          "total": 841,
+          "top1": 0.8382877526753865
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1518,
+          "total": 1695,
+          "top1": 0.8955752212389381
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2677250813613875,
+      "val_loss": 0.23789018126224462,
+      "val_top1": 0.9216402391473876,
+      "seconds": 33.17,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 13,
+          "total": 16,
+          "top1": 0.8125
+        },
+        "ambush_set": {
+          "correct": 521,
+          "total": 522,
+          "top1": 0.9980842911877394
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1081,
+          "total": 1089,
+          "top1": 0.992653810835629
+        },
+        "discard": {
+          "correct": 1579,
+          "total": 1735,
+          "top1": 0.9100864553314121
+        },
+        "empower": {
+          "correct": 3,
+          "total": 33,
+          "top1": 0.09090909090909091
+        },
+        "end": {
+          "correct": 12257,
+          "total": 12301,
+          "top1": 0.9964230550361759
+        },
+        "equip": {
+          "correct": 662,
+          "total": 680,
+          "top1": 0.9735294117647059
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 1965,
+          "total": 2065,
+          "top1": 0.9515738498789347
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1602,
+          "total": 1724,
+          "top1": 0.9292343387470998
+        },
+        "move": {
+          "correct": 15156,
+          "total": 17398,
+          "top1": 0.871134613173928
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 636,
+          "total": 1538,
+          "top1": 0.4135240572171652
+        },
+        "option": {
+          "correct": 7228,
+          "total": 8036,
+          "top1": 0.8994524639123942
+        },
+        "pass": {
+          "correct": 2805,
+          "total": 3521,
+          "top1": 0.7966486793524566
+        },
+        "pay_plan": {
+          "correct": 10700,
+          "total": 10700,
+          "top1": 1.0
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8605,
+          "total": 9217,
+          "top1": 0.9336009547575133
+        },
+        "respond": {
+          "correct": 738,
+          "total": 841,
+          "top1": 0.8775267538644471
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1537,
+          "total": 1695,
+          "top1": 0.9067846607669616
+        }
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.24751138441185175,
+      "val_loss": 0.22476692775766477,
+      "val_top1": 0.9266441382895763,
+      "seconds": 33.34,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 11,
+          "total": 16,
+          "top1": 0.6875
+        },
+        "ambush_set": {
+          "correct": 517,
+          "total": 522,
+          "top1": 0.9904214559386973
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1086,
+          "total": 1089,
+          "top1": 0.9972451790633609
+        },
+        "discard": {
+          "correct": 1610,
+          "total": 1735,
+          "top1": 0.9279538904899135
+        },
+        "empower": {
+          "correct": 8,
+          "total": 33,
+          "top1": 0.24242424242424243
+        },
+        "end": {
+          "correct": 12231,
+          "total": 12301,
+          "top1": 0.9943094057393708
+        },
+        "equip": {
+          "correct": 677,
+          "total": 680,
+          "top1": 0.9955882352941177
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 1986,
+          "total": 2065,
+          "top1": 0.9617433414043584
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1609,
+          "total": 1724,
+          "top1": 0.9332946635730859
+        },
+        "move": {
+          "correct": 15276,
+          "total": 17398,
+          "top1": 0.878031957696287
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 643,
+          "total": 1538,
+          "top1": 0.41807542262678804
+        },
+        "option": {
+          "correct": 7280,
+          "total": 8036,
+          "top1": 0.9059233449477352
+        },
+        "pass": {
+          "correct": 2820,
+          "total": 3521,
+          "top1": 0.8009088327179779
+        },
+        "pay_plan": {
+          "correct": 10693,
+          "total": 10700,
+          "top1": 0.9993457943925234
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8690,
+          "total": 9217,
+          "top1": 0.9428230443745254
+        },
+        "respond": {
+          "correct": 750,
+          "total": 841,
+          "top1": 0.89179548156956
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1586,
+          "total": 1695,
+          "top1": 0.935693215339233
+        }
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.23208139879159922,
+      "val_loss": 0.2203862666866827,
+      "val_top1": 0.9282297894463218,
+      "seconds": 30.66,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 16,
+          "total": 16,
+          "top1": 1.0
+        },
+        "ambush_set": {
+          "correct": 521,
+          "total": 522,
+          "top1": 0.9980842911877394
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1079,
+          "total": 1089,
+          "top1": 0.9908172635445363
+        },
+        "discard": {
+          "correct": 1619,
+          "total": 1735,
+          "top1": 0.9331412103746398
+        },
+        "empower": {
+          "correct": 11,
+          "total": 33,
+          "top1": 0.3333333333333333
+        },
+        "end": {
+          "correct": 12262,
+          "total": 12301,
+          "top1": 0.9968295260547922
+        },
+        "equip": {
+          "correct": 673,
+          "total": 680,
+          "top1": 0.9897058823529412
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 1974,
+          "total": 2065,
+          "top1": 0.9559322033898305
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1632,
+          "total": 1724,
+          "top1": 0.9466357308584686
+        },
+        "move": {
+          "correct": 15330,
+          "total": 17398,
+          "top1": 0.8811357627313484
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 668,
+          "total": 1538,
+          "top1": 0.4343302990897269
+        },
+        "option": {
+          "correct": 7269,
+          "total": 8036,
+          "top1": 0.9045545047287208
+        },
+        "pass": {
+          "correct": 2829,
+          "total": 3521,
+          "top1": 0.8034649247372906
+        },
+        "pay_plan": {
+          "correct": 10693,
+          "total": 10700,
+          "top1": 0.9993457943925234
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8708,
+          "total": 9217,
+          "top1": 0.9447759574698926
+        },
+        "respond": {
+          "correct": 735,
+          "total": 841,
+          "top1": 0.8739595719381689
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1576,
+          "total": 1695,
+          "top1": 0.9297935103244838
+        }
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.21874500770739852,
+      "val_loss": 0.21665444283445748,
+      "val_top1": 0.9309461918377957,
+      "seconds": 32.61,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 14,
+          "total": 16,
+          "top1": 0.875
+        },
+        "ambush_set": {
+          "correct": 520,
+          "total": 522,
+          "top1": 0.9961685823754789
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1087,
+          "total": 1089,
+          "top1": 0.9981634527089073
+        },
+        "discard": {
+          "correct": 1597,
+          "total": 1735,
+          "top1": 0.9204610951008646
+        },
+        "empower": {
+          "correct": 14,
+          "total": 33,
+          "top1": 0.42424242424242425
+        },
+        "end": {
+          "correct": 12273,
+          "total": 12301,
+          "top1": 0.9977237622957483
+        },
+        "equip": {
+          "correct": 680,
+          "total": 680,
+          "top1": 1.0
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2003,
+          "total": 2065,
+          "top1": 0.9699757869249395
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1657,
+          "total": 1724,
+          "top1": 0.9611368909512761
+        },
+        "move": {
+          "correct": 15289,
+          "total": 17398,
+          "top1": 0.8787791700195424
+        },
+        "move_base_own_pick": {
+          "correct": 81,
+          "total": 88,
+          "top1": 0.9204545454545454
+        },
+        "mulligan": {
+          "correct": 740,
+          "total": 1538,
+          "top1": 0.4811443433029909
+        },
+        "option": {
+          "correct": 7325,
+          "total": 8036,
+          "top1": 0.9115231458437033
+        },
+        "pass": {
+          "correct": 2830,
+          "total": 3521,
+          "top1": 0.8037489349616587
+        },
+        "pay_plan": {
+          "correct": 10693,
+          "total": 10700,
+          "top1": 0.9993457943925234
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8754,
+          "total": 9217,
+          "top1": 0.9497667353802756
+        },
+        "respond": {
+          "correct": 754,
+          "total": 841,
+          "top1": 0.896551724137931
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1575,
+          "total": 1695,
+          "top1": 0.9292035398230089
+        }
+      }
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.2075085941575476,
+      "val_loss": 0.2144794023436697,
+      "val_top1": 0.9313621003379257,
+      "seconds": 33.45,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 12,
+          "total": 16,
+          "top1": 0.75
+        },
+        "ambush_set": {
+          "correct": 519,
+          "total": 522,
+          "top1": 0.9942528735632183
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1085,
+          "total": 1089,
+          "top1": 0.9963269054178145
+        },
+        "discard": {
+          "correct": 1638,
+          "total": 1735,
+          "top1": 0.9440922190201729
+        },
+        "empower": {
+          "correct": 15,
+          "total": 33,
+          "top1": 0.45454545454545453
+        },
+        "end": {
+          "correct": 12265,
+          "total": 12301,
+          "top1": 0.9970734086659622
+        },
+        "equip": {
+          "correct": 677,
+          "total": 680,
+          "top1": 0.9955882352941177
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 1988,
+          "total": 2065,
+          "top1": 0.9627118644067797
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1653,
+          "total": 1724,
+          "top1": 0.9588167053364269
+        },
+        "move": {
+          "correct": 15334,
+          "total": 17398,
+          "top1": 0.8813656742154271
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 740,
+          "total": 1538,
+          "top1": 0.4811443433029909
+        },
+        "option": {
+          "correct": 7318,
+          "total": 8036,
+          "top1": 0.9106520657043305
+        },
+        "pass": {
+          "correct": 2822,
+          "total": 3521,
+          "top1": 0.801476853166714
+        },
+        "pay_plan": {
+          "correct": 10682,
+          "total": 10700,
+          "top1": 0.9983177570093458
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8768,
+          "total": 9217,
+          "top1": 0.9512856677877835
+        },
+        "respond": {
+          "correct": 757,
+          "total": 841,
+          "top1": 0.9001189060642093
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1563,
+          "total": 1695,
+          "top1": 0.9221238938053097
+        }
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.19804301834544963,
+      "val_loss": 0.22005160767551146,
+      "val_top1": 0.931868988822459,
+      "seconds": 31.92,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 16,
+          "total": 16,
+          "top1": 1.0
+        },
+        "ambush_set": {
+          "correct": 520,
+          "total": 522,
+          "top1": 0.9961685823754789
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 57,
+          "total": 59,
+          "top1": 0.9661016949152542
+        },
+        "damage_auto": {
+          "correct": 1086,
+          "total": 1089,
+          "top1": 0.9972451790633609
+        },
+        "discard": {
+          "correct": 1588,
+          "total": 1735,
+          "top1": 0.9152737752161383
+        },
+        "empower": {
+          "correct": 17,
+          "total": 33,
+          "top1": 0.5151515151515151
+        },
+        "end": {
+          "correct": 12251,
+          "total": 12301,
+          "top1": 0.9959352898138363
+        },
+        "equip": {
+          "correct": 677,
+          "total": 680,
+          "top1": 0.9955882352941177
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2012,
+          "total": 2065,
+          "top1": 0.9743341404358353
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1684,
+          "total": 1724,
+          "top1": 0.9767981438515081
+        },
+        "move": {
+          "correct": 15220,
+          "total": 17398,
+          "top1": 0.8748131969191861
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 758,
+          "total": 1538,
+          "top1": 0.4928478543563069
+        },
+        "option": {
+          "correct": 7330,
+          "total": 8036,
+          "top1": 0.9121453459432554
+        },
+        "pass": {
+          "correct": 2842,
+          "total": 3521,
+          "top1": 0.8071570576540755
+        },
+        "pay_plan": {
+          "correct": 10687,
+          "total": 10700,
+          "top1": 0.998785046728972
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8825,
+          "total": 9217,
+          "top1": 0.9574698925897798
+        },
+        "respond": {
+          "correct": 763,
+          "total": 841,
+          "top1": 0.9072532699167658
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1601,
+          "total": 1695,
+          "top1": 0.9445427728613569
+        }
+      }
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.18945293749779674,
+      "val_loss": 0.2192743916882767,
+      "val_top1": 0.9325318429945412,
+      "seconds": 33.96,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 14,
+          "total": 16,
+          "top1": 0.875
+        },
+        "ambush_set": {
+          "correct": 521,
+          "total": 522,
+          "top1": 0.9980842911877394
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1082,
+          "total": 1089,
+          "top1": 0.9935720844811754
+        },
+        "discard": {
+          "correct": 1591,
+          "total": 1735,
+          "top1": 0.9170028818443804
+        },
+        "empower": {
+          "correct": 16,
+          "total": 33,
+          "top1": 0.48484848484848486
+        },
+        "end": {
+          "correct": 12249,
+          "total": 12301,
+          "top1": 0.9957727014063897
+        },
+        "equip": {
+          "correct": 674,
+          "total": 680,
+          "top1": 0.9911764705882353
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2014,
+          "total": 2065,
+          "top1": 0.9753026634382567
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1681,
+          "total": 1724,
+          "top1": 0.9750580046403712
+        },
+        "move": {
+          "correct": 15336,
+          "total": 17398,
+          "top1": 0.8814806299574663
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 764,
+          "total": 1538,
+          "top1": 0.4967490247074122
+        },
+        "option": {
+          "correct": 7381,
+          "total": 8036,
+          "top1": 0.9184917869586859
+        },
+        "pass": {
+          "correct": 2830,
+          "total": 3521,
+          "top1": 0.8037489349616587
+        },
+        "pay_plan": {
+          "correct": 10652,
+          "total": 10700,
+          "top1": 0.9955140186915887
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8788,
+          "total": 9217,
+          "top1": 0.9534555712270804
+        },
+        "respond": {
+          "correct": 760,
+          "total": 841,
+          "top1": 0.9036860879904876
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1573,
+          "total": 1695,
+          "top1": 0.928023598820059
+        }
+      }
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.18152170509462265,
+      "val_loss": 0.2216672761923064,
+      "val_top1": 0.9325708344164284,
+      "seconds": 31.49,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 12,
+          "total": 16,
+          "top1": 0.75
+        },
+        "ambush_set": {
+          "correct": 521,
+          "total": 522,
+          "top1": 0.9980842911877394
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1081,
+          "total": 1089,
+          "top1": 0.992653810835629
+        },
+        "discard": {
+          "correct": 1603,
+          "total": 1735,
+          "top1": 0.9239193083573487
+        },
+        "empower": {
+          "correct": 15,
+          "total": 33,
+          "top1": 0.45454545454545453
+        },
+        "end": {
+          "correct": 12277,
+          "total": 12301,
+          "top1": 0.9980489391106414
+        },
+        "equip": {
+          "correct": 676,
+          "total": 680,
+          "top1": 0.9941176470588236
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2008,
+          "total": 2065,
+          "top1": 0.9723970944309928
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1668,
+          "total": 1724,
+          "top1": 0.9675174013921114
+        },
+        "move": {
+          "correct": 15371,
+          "total": 17398,
+          "top1": 0.8834923554431544
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 763,
+          "total": 1538,
+          "top1": 0.4960988296488947
+        },
+        "option": {
+          "correct": 7359,
+          "total": 8036,
+          "top1": 0.915754106520657
+        },
+        "pass": {
+          "correct": 2790,
+          "total": 3521,
+          "top1": 0.7923885259869355
+        },
+        "pay_plan": {
+          "correct": 10655,
+          "total": 10700,
+          "top1": 0.9957943925233644
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8783,
+          "total": 9217,
+          "top1": 0.9529130953672561
+        },
+        "respond": {
+          "correct": 762,
+          "total": 841,
+          "top1": 0.906064209274673
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1585,
+          "total": 1695,
+          "top1": 0.9351032448377581
+        }
+      }
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.1749283705971808,
+      "val_loss": 0.22984648762754506,
+      "val_top1": 0.9317520145567975,
+      "seconds": 33.78,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 11,
+          "total": 16,
+          "top1": 0.6875
+        },
+        "ambush_set": {
+          "correct": 518,
+          "total": 522,
+          "top1": 0.9923371647509579
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1085,
+          "total": 1089,
+          "top1": 0.9963269054178145
+        },
+        "discard": {
+          "correct": 1618,
+          "total": 1735,
+          "top1": 0.9325648414985591
+        },
+        "empower": {
+          "correct": 10,
+          "total": 33,
+          "top1": 0.30303030303030304
+        },
+        "end": {
+          "correct": 12287,
+          "total": 12301,
+          "top1": 0.9988618811478741
+        },
+        "equip": {
+          "correct": 678,
+          "total": 680,
+          "top1": 0.9970588235294118
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2008,
+          "total": 2065,
+          "top1": 0.9723970944309928
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1634,
+          "total": 1724,
+          "top1": 0.9477958236658933
+        },
+        "move": {
+          "correct": 15336,
+          "total": 17398,
+          "top1": 0.8814806299574663
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 767,
+          "total": 1538,
+          "top1": 0.4986996098829649
+        },
+        "option": {
+          "correct": 7402,
+          "total": 8036,
+          "top1": 0.9211050273768043
+        },
+        "pass": {
+          "correct": 2826,
+          "total": 3521,
+          "top1": 0.8026128940641863
+        },
+        "pay_plan": {
+          "correct": 10625,
+          "total": 10700,
+          "top1": 0.9929906542056075
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8778,
+          "total": 9217,
+          "top1": 0.952370619507432
+        },
+        "respond": {
+          "correct": 741,
+          "total": 841,
+          "top1": 0.8810939357907254
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1542,
+          "total": 1695,
+          "top1": 0.9097345132743363
+        }
+      }
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.1681546729762386,
+      "val_loss": 0.2289872011078281,
+      "val_top1": 0.9343254484013517,
+      "seconds": 37.37,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 521,
+          "total": 522,
+          "top1": 0.9980842911877394
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 58,
+          "total": 59,
+          "top1": 0.9830508474576272
+        },
+        "damage_auto": {
+          "correct": 1081,
+          "total": 1089,
+          "top1": 0.992653810835629
+        },
+        "discard": {
+          "correct": 1612,
+          "total": 1735,
+          "top1": 0.9291066282420749
+        },
+        "empower": {
+          "correct": 15,
+          "total": 33,
+          "top1": 0.45454545454545453
+        },
+        "end": {
+          "correct": 12248,
+          "total": 12301,
+          "top1": 0.9956914072026665
+        },
+        "equip": {
+          "correct": 678,
+          "total": 680,
+          "top1": 0.9970588235294118
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2018,
+          "total": 2065,
+          "top1": 0.9772397094430992
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1677,
+          "total": 1724,
+          "top1": 0.972737819025522
+        },
+        "move": {
+          "correct": 15337,
+          "total": 17398,
+          "top1": 0.8815381078284861
+        },
+        "move_base_own_pick": {
+          "correct": 81,
+          "total": 88,
+          "top1": 0.9204545454545454
+        },
+        "mulligan": {
+          "correct": 787,
+          "total": 1538,
+          "top1": 0.511703511053316
+        },
+        "option": {
+          "correct": 7420,
+          "total": 8036,
+          "top1": 0.9233449477351916
+        },
+        "pass": {
+          "correct": 2839,
+          "total": 3521,
+          "top1": 0.8063050269809713
+        },
+        "pay_plan": {
+          "correct": 10612,
+          "total": 10700,
+          "top1": 0.9917757009345795
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8849,
+          "total": 9217,
+          "top1": 0.9600737767169361
+        },
+        "respond": {
+          "correct": 757,
+          "total": 841,
+          "top1": 0.9001189060642093
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1600,
+          "total": 1695,
+          "top1": 0.943952802359882
+        }
+      }
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.16101620274299366,
+      "val_loss": 0.2289670995730749,
+      "val_top1": 0.9340914998700286,
+      "seconds": 33.21,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 13,
+          "total": 16,
+          "top1": 0.8125
+        },
+        "ambush_set": {
+          "correct": 520,
+          "total": 522,
+          "top1": 0.9961685823754789
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1082,
+          "total": 1089,
+          "top1": 0.9935720844811754
+        },
+        "discard": {
+          "correct": 1617,
+          "total": 1735,
+          "top1": 0.9319884726224784
+        },
+        "empower": {
+          "correct": 18,
+          "total": 33,
+          "top1": 0.5454545454545454
+        },
+        "end": {
+          "correct": 12269,
+          "total": 12301,
+          "top1": 0.9973985854808552
+        },
+        "equip": {
+          "correct": 675,
+          "total": 680,
+          "top1": 0.9926470588235294
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2011,
+          "total": 2065,
+          "top1": 0.9738498789346247
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1672,
+          "total": 1724,
+          "top1": 0.9698375870069605
+        },
+        "move": {
+          "correct": 15346,
+          "total": 17398,
+          "top1": 0.882055408667663
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 773,
+          "total": 1538,
+          "top1": 0.5026007802340702
+        },
+        "option": {
+          "correct": 7402,
+          "total": 8036,
+          "top1": 0.9211050273768043
+        },
+        "pass": {
+          "correct": 2833,
+          "total": 3521,
+          "top1": 0.8046009656347628
+        },
+        "pay_plan": {
+          "correct": 10625,
+          "total": 10700,
+          "top1": 0.9929906542056075
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8838,
+          "total": 9217,
+          "top1": 0.9588803298253228
+        },
+        "respond": {
+          "correct": 747,
+          "total": 841,
+          "top1": 0.8882282996432818
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1605,
+          "total": 1695,
+          "top1": 0.9469026548672567
+        }
+      }
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.15482395460786852,
+      "val_loss": 0.24522561721439823,
+      "val_top1": 0.9336625942292696,
+      "seconds": 34.38,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 16,
+          "total": 16,
+          "top1": 1.0
+        },
+        "ambush_set": {
+          "correct": 519,
+          "total": 522,
+          "top1": 0.9942528735632183
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 58,
+          "total": 59,
+          "top1": 0.9830508474576272
+        },
+        "damage_auto": {
+          "correct": 1087,
+          "total": 1089,
+          "top1": 0.9981634527089073
+        },
+        "discard": {
+          "correct": 1609,
+          "total": 1735,
+          "top1": 0.9273775216138328
+        },
+        "empower": {
+          "correct": 14,
+          "total": 33,
+          "top1": 0.42424242424242425
+        },
+        "end": {
+          "correct": 12246,
+          "total": 12301,
+          "top1": 0.9955288187952199
+        },
+        "equip": {
+          "correct": 675,
+          "total": 680,
+          "top1": 0.9926470588235294
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2001,
+          "total": 2065,
+          "top1": 0.9690072639225181
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1677,
+          "total": 1724,
+          "top1": 0.972737819025522
+        },
+        "move": {
+          "correct": 15326,
+          "total": 17398,
+          "top1": 0.8809058512472698
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 806,
+          "total": 1538,
+          "top1": 0.5240572171651495
+        },
+        "option": {
+          "correct": 7377,
+          "total": 8036,
+          "top1": 0.9179940268790443
+        },
+        "pass": {
+          "correct": 2840,
+          "total": 3521,
+          "top1": 0.8065890372053394
+        },
+        "pay_plan": {
+          "correct": 10636,
+          "total": 10700,
+          "top1": 0.9940186915887851
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8828,
+          "total": 9217,
+          "top1": 0.9577953781056743
+        },
+        "respond": {
+          "correct": 757,
+          "total": 841,
+          "top1": 0.9001189060642093
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1600,
+          "total": 1695,
+          "top1": 0.943952802359882
+        }
+      }
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.14863712574031898,
+      "val_loss": 0.24365712055175806,
+      "val_top1": 0.9336495970886405,
+      "seconds": 34.34,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 14,
+          "total": 16,
+          "top1": 0.875
+        },
+        "ambush_set": {
+          "correct": 520,
+          "total": 522,
+          "top1": 0.9961685823754789
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1079,
+          "total": 1089,
+          "top1": 0.9908172635445363
+        },
+        "discard": {
+          "correct": 1614,
+          "total": 1735,
+          "top1": 0.9302593659942363
+        },
+        "empower": {
+          "correct": 21,
+          "total": 33,
+          "top1": 0.6363636363636364
+        },
+        "end": {
+          "correct": 12267,
+          "total": 12301,
+          "top1": 0.9972359970734087
+        },
+        "equip": {
+          "correct": 676,
+          "total": 680,
+          "top1": 0.9941176470588236
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2009,
+          "total": 2065,
+          "top1": 0.9728813559322034
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1695,
+          "total": 1724,
+          "top1": 0.9831786542923434
+        },
+        "move": {
+          "correct": 15323,
+          "total": 17398,
+          "top1": 0.8807334176342109
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 802,
+          "total": 1538,
+          "top1": 0.5214564369310793
+        },
+        "option": {
+          "correct": 7411,
+          "total": 8036,
+          "top1": 0.922224987555998
+        },
+        "pass": {
+          "correct": 2835,
+          "total": 3521,
+          "top1": 0.805168986083499
+        },
+        "pay_plan": {
+          "correct": 10584,
+          "total": 10700,
+          "top1": 0.9891588785046729
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8815,
+          "total": 9217,
+          "top1": 0.9563849408701313
+        },
+        "respond": {
+          "correct": 747,
+          "total": 841,
+          "top1": 0.8882282996432818
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1600,
+          "total": 1695,
+          "top1": 0.943952802359882
+        }
+      }
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.1429405681124904,
+      "val_loss": 0.25210798518329836,
+      "val_top1": 0.9351312711203535,
+      "seconds": 31.41,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 16,
+          "total": 16,
+          "top1": 1.0
+        },
+        "ambush_set": {
+          "correct": 520,
+          "total": 522,
+          "top1": 0.9961685823754789
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1086,
+          "total": 1089,
+          "top1": 0.9972451790633609
+        },
+        "discard": {
+          "correct": 1610,
+          "total": 1735,
+          "top1": 0.9279538904899135
+        },
+        "empower": {
+          "correct": 19,
+          "total": 33,
+          "top1": 0.5757575757575758
+        },
+        "end": {
+          "correct": 12265,
+          "total": 12301,
+          "top1": 0.9970734086659622
+        },
+        "equip": {
+          "correct": 677,
+          "total": 680,
+          "top1": 0.9955882352941177
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2018,
+          "total": 2065,
+          "top1": 0.9772397094430992
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1660,
+          "total": 1724,
+          "top1": 0.962877030162413
+        },
+        "move": {
+          "correct": 15362,
+          "total": 17398,
+          "top1": 0.8829750546039775
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 815,
+          "total": 1538,
+          "top1": 0.5299089726918076
+        },
+        "option": {
+          "correct": 7463,
+          "total": 8036,
+          "top1": 0.928695868591339
+        },
+        "pass": {
+          "correct": 2830,
+          "total": 3521,
+          "top1": 0.8037489349616587
+        },
+        "pay_plan": {
+          "correct": 10583,
+          "total": 10700,
+          "top1": 0.9890654205607476
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8835,
+          "total": 9217,
+          "top1": 0.9585548443094283
+        },
+        "respond": {
+          "correct": 757,
+          "total": 841,
+          "top1": 0.9001189060642093
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1610,
+          "total": 1695,
+          "top1": 0.9498525073746312
+        }
+      }
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.1368096865905841,
+      "val_loss": 0.25790589024161004,
+      "val_top1": 0.9341044970106577,
+      "seconds": 34.52,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 14,
+          "total": 16,
+          "top1": 0.875
+        },
+        "ambush_set": {
+          "correct": 521,
+          "total": 522,
+          "top1": 0.9980842911877394
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1079,
+          "total": 1089,
+          "top1": 0.9908172635445363
+        },
+        "discard": {
+          "correct": 1614,
+          "total": 1735,
+          "top1": 0.9302593659942363
+        },
+        "empower": {
+          "correct": 13,
+          "total": 33,
+          "top1": 0.3939393939393939
+        },
+        "end": {
+          "correct": 12277,
+          "total": 12301,
+          "top1": 0.9980489391106414
+        },
+        "equip": {
+          "correct": 676,
+          "total": 680,
+          "top1": 0.9941176470588236
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2011,
+          "total": 2065,
+          "top1": 0.9738498789346247
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1658,
+          "total": 1724,
+          "top1": 0.9617169373549884
+        },
+        "move": {
+          "correct": 15368,
+          "total": 17398,
+          "top1": 0.8833199218300954
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 807,
+          "total": 1538,
+          "top1": 0.5247074122236671
+        },
+        "option": {
+          "correct": 7436,
+          "total": 8036,
+          "top1": 0.925335988053758
+        },
+        "pass": {
+          "correct": 2830,
+          "total": 3521,
+          "top1": 0.8037489349616587
+        },
+        "pay_plan": {
+          "correct": 10585,
+          "total": 10700,
+          "top1": 0.9892523364485981
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8812,
+          "total": 9217,
+          "top1": 0.9560594553542368
+        },
+        "respond": {
+          "correct": 758,
+          "total": 841,
+          "top1": 0.901307966706302
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1588,
+          "total": 1695,
+          "top1": 0.9368731563421829
+        }
+      }
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.13123275892985847,
+      "val_loss": 0.2731262157311649,
+      "val_top1": 0.9344554198076424,
+      "seconds": 34.57,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 520,
+          "total": 522,
+          "top1": 0.9961685823754789
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1082,
+          "total": 1089,
+          "top1": 0.9935720844811754
+        },
+        "discard": {
+          "correct": 1617,
+          "total": 1735,
+          "top1": 0.9319884726224784
+        },
+        "empower": {
+          "correct": 14,
+          "total": 33,
+          "top1": 0.42424242424242425
+        },
+        "end": {
+          "correct": 12247,
+          "total": 12301,
+          "top1": 0.9956101129989432
+        },
+        "equip": {
+          "correct": 674,
+          "total": 680,
+          "top1": 0.9911764705882353
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2012,
+          "total": 2065,
+          "top1": 0.9743341404358353
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1678,
+          "total": 1724,
+          "top1": 0.9733178654292344
+        },
+        "move": {
+          "correct": 15313,
+          "total": 17398,
+          "top1": 0.8801586389240142
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 828,
+          "total": 1538,
+          "top1": 0.5383615084525357
+        },
+        "option": {
+          "correct": 7441,
+          "total": 8036,
+          "top1": 0.9259581881533101
+        },
+        "pass": {
+          "correct": 2837,
+          "total": 3521,
+          "top1": 0.8057370065322351
+        },
+        "pay_plan": {
+          "correct": 10580,
+          "total": 10700,
+          "top1": 0.9887850467289719
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8855,
+          "total": 9217,
+          "top1": 0.9607247477487252
+        },
+        "respond": {
+          "correct": 756,
+          "total": 841,
+          "top1": 0.8989298454221165
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1605,
+          "total": 1695,
+          "top1": 0.9469026548672567
+        }
+      }
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.1255461299702811,
+      "val_loss": 0.2801829470313305,
+      "val_top1": 0.9349883025734338,
+      "seconds": 32.51,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 520,
+          "total": 522,
+          "top1": 0.9961685823754789
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1081,
+          "total": 1089,
+          "top1": 0.992653810835629
+        },
+        "discard": {
+          "correct": 1613,
+          "total": 1735,
+          "top1": 0.9296829971181556
+        },
+        "empower": {
+          "correct": 19,
+          "total": 33,
+          "top1": 0.5757575757575758
+        },
+        "end": {
+          "correct": 12253,
+          "total": 12301,
+          "top1": 0.9960978782212828
+        },
+        "equip": {
+          "correct": 673,
+          "total": 680,
+          "top1": 0.9897058823529412
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2007,
+          "total": 2065,
+          "top1": 0.971912832929782
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1690,
+          "total": 1724,
+          "top1": 0.9802784222737819
+        },
+        "move": {
+          "correct": 15317,
+          "total": 17398,
+          "top1": 0.8803885504080928
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 859,
+          "total": 1538,
+          "top1": 0.55851755526658
+        },
+        "option": {
+          "correct": 7451,
+          "total": 8036,
+          "top1": 0.9272025883524141
+        },
+        "pass": {
+          "correct": 2837,
+          "total": 3521,
+          "top1": 0.8057370065322351
+        },
+        "pay_plan": {
+          "correct": 10578,
+          "total": 10700,
+          "top1": 0.9885981308411215
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8842,
+          "total": 9217,
+          "top1": 0.9593143105131822
+        },
+        "respond": {
+          "correct": 747,
+          "total": 841,
+          "top1": 0.8882282996432818
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1613,
+          "total": 1695,
+          "top1": 0.9516224188790561
+        }
+      }
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.12047562978510362,
+      "val_loss": 0.290354294405995,
+      "val_top1": 0.9346113854951911,
+      "seconds": 34.07,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 520,
+          "total": 522,
+          "top1": 0.9961685823754789
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1077,
+          "total": 1089,
+          "top1": 0.9889807162534435
+        },
+        "discard": {
+          "correct": 1615,
+          "total": 1735,
+          "top1": 0.930835734870317
+        },
+        "empower": {
+          "correct": 14,
+          "total": 33,
+          "top1": 0.42424242424242425
+        },
+        "end": {
+          "correct": 12262,
+          "total": 12301,
+          "top1": 0.9968295260547922
+        },
+        "equip": {
+          "correct": 672,
+          "total": 680,
+          "top1": 0.9882352941176471
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2008,
+          "total": 2065,
+          "top1": 0.9723970944309928
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1661,
+          "total": 1724,
+          "top1": 0.9634570765661253
+        },
+        "move": {
+          "correct": 15341,
+          "total": 17398,
+          "top1": 0.8817680193125647
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 858,
+          "total": 1538,
+          "top1": 0.5578673602080624
+        },
+        "option": {
+          "correct": 7413,
+          "total": 8036,
+          "top1": 0.9224738675958188
+        },
+        "pass": {
+          "correct": 2828,
+          "total": 3521,
+          "top1": 0.8031809145129225
+        },
+        "pay_plan": {
+          "correct": 10591,
+          "total": 10700,
+          "top1": 0.9898130841121495
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8847,
+          "total": 9217,
+          "top1": 0.9598567863730064
+        },
+        "respond": {
+          "correct": 764,
+          "total": 841,
+          "top1": 0.9084423305588585
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1600,
+          "total": 1695,
+          "top1": 0.943952802359882
+        }
+      }
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.11514620585511606,
+      "val_loss": 0.3051726411186567,
+      "val_top1": 0.9330127371978165,
+      "seconds": 30.19,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 520,
+          "total": 522,
+          "top1": 0.9961685823754789
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1079,
+          "total": 1089,
+          "top1": 0.9908172635445363
+        },
+        "discard": {
+          "correct": 1602,
+          "total": 1735,
+          "top1": 0.923342939481268
+        },
+        "empower": {
+          "correct": 21,
+          "total": 33,
+          "top1": 0.6363636363636364
+        },
+        "end": {
+          "correct": 12255,
+          "total": 12301,
+          "top1": 0.9962604666287294
+        },
+        "equip": {
+          "correct": 674,
+          "total": 680,
+          "top1": 0.9911764705882353
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2012,
+          "total": 2065,
+          "top1": 0.9743341404358353
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1674,
+          "total": 1724,
+          "top1": 0.9709976798143851
+        },
+        "move": {
+          "correct": 15250,
+          "total": 17398,
+          "top1": 0.8765375330497759
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 832,
+          "total": 1538,
+          "top1": 0.540962288686606
+        },
+        "option": {
+          "correct": 7436,
+          "total": 8036,
+          "top1": 0.925335988053758
+        },
+        "pass": {
+          "correct": 2819,
+          "total": 3521,
+          "top1": 0.8006248224936098
+        },
+        "pay_plan": {
+          "correct": 10562,
+          "total": 10700,
+          "top1": 0.9871028037383177
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8836,
+          "total": 9217,
+          "top1": 0.958663339481393
+        },
+        "respond": {
+          "correct": 766,
+          "total": 841,
+          "top1": 0.9108204518430439
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1610,
+          "total": 1695,
+          "top1": 0.9498525073746312
+        }
+      }
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.1103928468412294,
+      "val_loss": 0.31059455176840084,
+      "val_top1": 0.9339225370418508,
+      "seconds": 34.78,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 520,
+          "total": 522,
+          "top1": 0.9961685823754789
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1088,
+          "total": 1089,
+          "top1": 0.9990817263544536
+        },
+        "discard": {
+          "correct": 1606,
+          "total": 1735,
+          "top1": 0.9256484149855908
+        },
+        "empower": {
+          "correct": 16,
+          "total": 33,
+          "top1": 0.48484848484848486
+        },
+        "end": {
+          "correct": 12262,
+          "total": 12301,
+          "top1": 0.9968295260547922
+        },
+        "equip": {
+          "correct": 676,
+          "total": 680,
+          "top1": 0.9941176470588236
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2013,
+          "total": 2065,
+          "top1": 0.974818401937046
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1650,
+          "total": 1724,
+          "top1": 0.95707656612529
+        },
+        "move": {
+          "correct": 15279,
+          "total": 17398,
+          "top1": 0.8782043913093459
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 860,
+          "total": 1538,
+          "top1": 0.5591677503250976
+        },
+        "option": {
+          "correct": 7421,
+          "total": 8036,
+          "top1": 0.923469387755102
+        },
+        "pass": {
+          "correct": 2832,
+          "total": 3521,
+          "top1": 0.8043169554103948
+        },
+        "pay_plan": {
+          "correct": 10577,
+          "total": 10700,
+          "top1": 0.9885046728971962
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8840,
+          "total": 9217,
+          "top1": 0.9590973201692524
+        },
+        "respond": {
+          "correct": 755,
+          "total": 841,
+          "top1": 0.8977407847800237
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1623,
+          "total": 1695,
+          "top1": 0.9575221238938053
+        }
+      }
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.10584161031092737,
+      "val_loss": 0.323014805487047,
+      "val_top1": 0.9329997400571874,
+      "seconds": 33.94,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 520,
+          "total": 522,
+          "top1": 0.9961685823754789
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1087,
+          "total": 1089,
+          "top1": 0.9981634527089073
+        },
+        "discard": {
+          "correct": 1604,
+          "total": 1735,
+          "top1": 0.9244956772334294
+        },
+        "empower": {
+          "correct": 13,
+          "total": 33,
+          "top1": 0.3939393939393939
+        },
+        "end": {
+          "correct": 12259,
+          "total": 12301,
+          "top1": 0.9965856434436224
+        },
+        "equip": {
+          "correct": 670,
+          "total": 680,
+          "top1": 0.9852941176470589
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2007,
+          "total": 2065,
+          "top1": 0.971912832929782
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1659,
+          "total": 1724,
+          "top1": 0.9622969837587007
+        },
+        "move": {
+          "correct": 15235,
+          "total": 17398,
+          "top1": 0.875675364984481
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 874,
+          "total": 1538,
+          "top1": 0.5682704811443433
+        },
+        "option": {
+          "correct": 7395,
+          "total": 8036,
+          "top1": 0.9202339472374316
+        },
+        "pass": {
+          "correct": 2806,
+          "total": 3521,
+          "top1": 0.7969326895768247
+        },
+        "pay_plan": {
+          "correct": 10589,
+          "total": 10700,
+          "top1": 0.989626168224299
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8845,
+          "total": 9217,
+          "top1": 0.9596397960290767
+        },
+        "respond": {
+          "correct": 768,
+          "total": 841,
+          "top1": 0.9131985731272295
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1616,
+          "total": 1695,
+          "top1": 0.9533923303834808
+        }
+      }
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.10192601101031652,
+      "val_loss": 0.32889415384547444,
+      "val_top1": 0.933337665713543,
+      "seconds": 31.2,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 520,
+          "total": 522,
+          "top1": 0.9961685823754789
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1086,
+          "total": 1089,
+          "top1": 0.9972451790633609
+        },
+        "discard": {
+          "correct": 1593,
+          "total": 1735,
+          "top1": 0.9181556195965418
+        },
+        "empower": {
+          "correct": 13,
+          "total": 33,
+          "top1": 0.3939393939393939
+        },
+        "end": {
+          "correct": 12268,
+          "total": 12301,
+          "top1": 0.997317291277132
+        },
+        "equip": {
+          "correct": 670,
+          "total": 680,
+          "top1": 0.9852941176470589
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2010,
+          "total": 2065,
+          "top1": 0.9733656174334141
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1651,
+          "total": 1724,
+          "top1": 0.9576566125290024
+        },
+        "move": {
+          "correct": 15300,
+          "total": 17398,
+          "top1": 0.8794114266007587
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 866,
+          "total": 1538,
+          "top1": 0.5630689206762028
+        },
+        "option": {
+          "correct": 7412,
+          "total": 8036,
+          "top1": 0.9223494275759084
+        },
+        "pass": {
+          "correct": 2829,
+          "total": 3521,
+          "top1": 0.8034649247372906
+        },
+        "pay_plan": {
+          "correct": 10572,
+          "total": 10700,
+          "top1": 0.9880373831775701
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8834,
+          "total": 9217,
+          "top1": 0.9584463491374634
+        },
+        "respond": {
+          "correct": 743,
+          "total": 841,
+          "top1": 0.8834720570749108
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1606,
+          "total": 1695,
+          "top1": 0.9474926253687316
+        }
+      }
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.0981769791844449,
+      "val_loss": 0.3467076304425566,
+      "val_top1": 0.9326878086820899,
+      "seconds": 33.46,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 519,
+          "total": 522,
+          "top1": 0.9942528735632183
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1088,
+          "total": 1089,
+          "top1": 0.9990817263544536
+        },
+        "discard": {
+          "correct": 1596,
+          "total": 1735,
+          "top1": 0.9198847262247839
+        },
+        "empower": {
+          "correct": 15,
+          "total": 33,
+          "top1": 0.45454545454545453
+        },
+        "end": {
+          "correct": 12255,
+          "total": 12301,
+          "top1": 0.9962604666287294
+        },
+        "equip": {
+          "correct": 669,
+          "total": 680,
+          "top1": 0.9838235294117647
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2009,
+          "total": 2065,
+          "top1": 0.9728813559322034
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1670,
+          "total": 1724,
+          "top1": 0.968677494199536
+        },
+        "move": {
+          "correct": 15226,
+          "total": 17398,
+          "top1": 0.8751580641453041
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 882,
+          "total": 1538,
+          "top1": 0.5734720416124838
+        },
+        "option": {
+          "correct": 7414,
+          "total": 8036,
+          "top1": 0.9225983076157293
+        },
+        "pass": {
+          "correct": 2819,
+          "total": 3521,
+          "top1": 0.8006248224936098
+        },
+        "pay_plan": {
+          "correct": 10568,
+          "total": 10700,
+          "top1": 0.9876635514018691
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8828,
+          "total": 9217,
+          "top1": 0.9577953781056743
+        },
+        "respond": {
+          "correct": 758,
+          "total": 841,
+          "top1": 0.901307966706302
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1607,
+          "total": 1695,
+          "top1": 0.9480825958702065
+        }
+      }
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.09506805834027306,
+      "val_loss": 0.35878522101860405,
+      "val_top1": 0.9332336885885105,
+      "seconds": 34.02,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 519,
+          "total": 522,
+          "top1": 0.9942528735632183
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 58,
+          "total": 59,
+          "top1": 0.9830508474576272
+        },
+        "damage_auto": {
+          "correct": 1087,
+          "total": 1089,
+          "top1": 0.9981634527089073
+        },
+        "discard": {
+          "correct": 1599,
+          "total": 1735,
+          "top1": 0.9216138328530259
+        },
+        "empower": {
+          "correct": 13,
+          "total": 33,
+          "top1": 0.3939393939393939
+        },
+        "end": {
+          "correct": 12256,
+          "total": 12301,
+          "top1": 0.9963417608324526
+        },
+        "equip": {
+          "correct": 672,
+          "total": 680,
+          "top1": 0.9882352941176471
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2005,
+          "total": 2065,
+          "top1": 0.9709443099273608
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1656,
+          "total": 1724,
+          "top1": 0.9605568445475638
+        },
+        "move": {
+          "correct": 15261,
+          "total": 17398,
+          "top1": 0.877169789630992
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 892,
+          "total": 1538,
+          "top1": 0.5799739921976593
+        },
+        "option": {
+          "correct": 7422,
+          "total": 8036,
+          "top1": 0.9235938277750124
+        },
+        "pass": {
+          "correct": 2824,
+          "total": 3521,
+          "top1": 0.8020448736154502
+        },
+        "pay_plan": {
+          "correct": 10578,
+          "total": 10700,
+          "top1": 0.9885981308411215
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8821,
+          "total": 9217,
+          "top1": 0.9570359119019204
+        },
+        "respond": {
+          "correct": 754,
+          "total": 841,
+          "top1": 0.896551724137931
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1607,
+          "total": 1695,
+          "top1": 0.9480825958702065
+        }
+      }
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.09236865458337165,
+      "val_loss": 0.3672642937365339,
+      "val_top1": 0.9330777229009618,
+      "seconds": 32.2,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 518,
+          "total": 522,
+          "top1": 0.9923371647509579
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1087,
+          "total": 1089,
+          "top1": 0.9981634527089073
+        },
+        "discard": {
+          "correct": 1590,
+          "total": 1735,
+          "top1": 0.9164265129682997
+        },
+        "empower": {
+          "correct": 17,
+          "total": 33,
+          "top1": 0.5151515151515151
+        },
+        "end": {
+          "correct": 12259,
+          "total": 12301,
+          "top1": 0.9965856434436224
+        },
+        "equip": {
+          "correct": 672,
+          "total": 680,
+          "top1": 0.9882352941176471
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2006,
+          "total": 2065,
+          "top1": 0.9714285714285714
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1669,
+          "total": 1724,
+          "top1": 0.9680974477958236
+        },
+        "move": {
+          "correct": 15240,
+          "total": 17398,
+          "top1": 0.8759627543395793
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 881,
+          "total": 1538,
+          "top1": 0.5728218465539662
+        },
+        "option": {
+          "correct": 7419,
+          "total": 8036,
+          "top1": 0.9232205077152812
+        },
+        "pass": {
+          "correct": 2822,
+          "total": 3521,
+          "top1": 0.801476853166714
+        },
+        "pay_plan": {
+          "correct": 10577,
+          "total": 10700,
+          "top1": 0.9885046728971962
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8838,
+          "total": 9217,
+          "top1": 0.9588803298253228
+        },
+        "respond": {
+          "correct": 755,
+          "total": 841,
+          "top1": 0.8977407847800237
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1603,
+          "total": 1695,
+          "top1": 0.9457227138643067
+        }
+      }
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.09014894819891266,
+      "val_loss": 0.3771925944351735,
+      "val_top1": 0.9330777229009618,
+      "seconds": 39.27,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 519,
+          "total": 522,
+          "top1": 0.9942528735632183
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1087,
+          "total": 1089,
+          "top1": 0.9981634527089073
+        },
+        "discard": {
+          "correct": 1594,
+          "total": 1735,
+          "top1": 0.9187319884726225
+        },
+        "empower": {
+          "correct": 14,
+          "total": 33,
+          "top1": 0.42424242424242425
+        },
+        "end": {
+          "correct": 12256,
+          "total": 12301,
+          "top1": 0.9963417608324526
+        },
+        "equip": {
+          "correct": 673,
+          "total": 680,
+          "top1": 0.9897058823529412
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2005,
+          "total": 2065,
+          "top1": 0.9709443099273608
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1666,
+          "total": 1724,
+          "top1": 0.9663573085846868
+        },
+        "move": {
+          "correct": 15244,
+          "total": 17398,
+          "top1": 0.8761926658236578
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 899,
+          "total": 1538,
+          "top1": 0.5845253576072822
+        },
+        "option": {
+          "correct": 7417,
+          "total": 8036,
+          "top1": 0.9229716276754605
+        },
+        "pass": {
+          "correct": 2823,
+          "total": 3521,
+          "top1": 0.8017608633910821
+        },
+        "pay_plan": {
+          "correct": 10577,
+          "total": 10700,
+          "top1": 0.9885046728971962
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8822,
+          "total": 9217,
+          "top1": 0.9571444070738853
+        },
+        "respond": {
+          "correct": 752,
+          "total": 841,
+          "top1": 0.8941736028537456
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1605,
+          "total": 1695,
+          "top1": 0.9469026548672567
+        }
+      }
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.08820355273298378,
+      "val_loss": 0.3829463907533229,
+      "val_top1": 0.9328437743696387,
+      "seconds": 35.02,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 519,
+          "total": 522,
+          "top1": 0.9942528735632183
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1087,
+          "total": 1089,
+          "top1": 0.9981634527089073
+        },
+        "discard": {
+          "correct": 1594,
+          "total": 1735,
+          "top1": 0.9187319884726225
+        },
+        "empower": {
+          "correct": 17,
+          "total": 33,
+          "top1": 0.5151515151515151
+        },
+        "end": {
+          "correct": 12256,
+          "total": 12301,
+          "top1": 0.9963417608324526
+        },
+        "equip": {
+          "correct": 673,
+          "total": 680,
+          "top1": 0.9897058823529412
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2009,
+          "total": 2065,
+          "top1": 0.9728813559322034
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1665,
+          "total": 1724,
+          "top1": 0.9657772621809745
+        },
+        "move": {
+          "correct": 15244,
+          "total": 17398,
+          "top1": 0.8761926658236578
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 888,
+          "total": 1538,
+          "top1": 0.577373211963589
+        },
+        "option": {
+          "correct": 7413,
+          "total": 8036,
+          "top1": 0.9224738675958188
+        },
+        "pass": {
+          "correct": 2827,
+          "total": 3521,
+          "top1": 0.8028969042885544
+        },
+        "pay_plan": {
+          "correct": 10577,
+          "total": 10700,
+          "top1": 0.9885046728971962
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8819,
+          "total": 9217,
+          "top1": 0.9568189215579906
+        },
+        "respond": {
+          "correct": 749,
+          "total": 841,
+          "top1": 0.8906064209274673
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1598,
+          "total": 1695,
+          "top1": 0.9427728613569322
+        }
+      }
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.0866369204632255,
+      "val_loss": 0.38986180538259796,
+      "val_top1": 0.9327657915258644,
+      "seconds": 32.64,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 520,
+          "total": 522,
+          "top1": 0.9961685823754789
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1088,
+          "total": 1089,
+          "top1": 0.9990817263544536
+        },
+        "discard": {
+          "correct": 1590,
+          "total": 1735,
+          "top1": 0.9164265129682997
+        },
+        "empower": {
+          "correct": 15,
+          "total": 33,
+          "top1": 0.45454545454545453
+        },
+        "end": {
+          "correct": 12251,
+          "total": 12301,
+          "top1": 0.9959352898138363
+        },
+        "equip": {
+          "correct": 674,
+          "total": 680,
+          "top1": 0.9911764705882353
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2006,
+          "total": 2065,
+          "top1": 0.9714285714285714
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1663,
+          "total": 1724,
+          "top1": 0.9646171693735499
+        },
+        "move": {
+          "correct": 15246,
+          "total": 17398,
+          "top1": 0.8763076215656972
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 894,
+          "total": 1538,
+          "top1": 0.5812743823146944
+        },
+        "option": {
+          "correct": 7410,
+          "total": 8036,
+          "top1": 0.9221005475360876
+        },
+        "pass": {
+          "correct": 2821,
+          "total": 3521,
+          "top1": 0.8011928429423459
+        },
+        "pay_plan": {
+          "correct": 10572,
+          "total": 10700,
+          "top1": 0.9880373831775701
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8818,
+          "total": 9217,
+          "top1": 0.9567104263860258
+        },
+        "respond": {
+          "correct": 756,
+          "total": 841,
+          "top1": 0.8989298454221165
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1605,
+          "total": 1695,
+          "top1": 0.9469026548672567
+        }
+      }
+    },
+    {
+      "epoch": 31,
+      "train_loss": 0.08538023308531331,
+      "val_loss": 0.3943976210392014,
+      "val_top1": 0.9325318429945412,
+      "seconds": 34.2,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 519,
+          "total": 522,
+          "top1": 0.9942528735632183
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1087,
+          "total": 1089,
+          "top1": 0.9981634527089073
+        },
+        "discard": {
+          "correct": 1598,
+          "total": 1735,
+          "top1": 0.9210374639769452
+        },
+        "empower": {
+          "correct": 16,
+          "total": 33,
+          "top1": 0.48484848484848486
+        },
+        "end": {
+          "correct": 12253,
+          "total": 12301,
+          "top1": 0.9960978782212828
+        },
+        "equip": {
+          "correct": 672,
+          "total": 680,
+          "top1": 0.9882352941176471
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2007,
+          "total": 2065,
+          "top1": 0.971912832929782
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1664,
+          "total": 1724,
+          "top1": 0.9651972157772621
+        },
+        "move": {
+          "correct": 15231,
+          "total": 17398,
+          "top1": 0.8754454535004024
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 887,
+          "total": 1538,
+          "top1": 0.5767230169050716
+        },
+        "option": {
+          "correct": 7398,
+          "total": 8036,
+          "top1": 0.9206072672971628
+        },
+        "pass": {
+          "correct": 2822,
+          "total": 3521,
+          "top1": 0.801476853166714
+        },
+        "pay_plan": {
+          "correct": 10584,
+          "total": 10700,
+          "top1": 0.9891588785046729
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8827,
+          "total": 9217,
+          "top1": 0.9576868829337094
+        },
+        "respond": {
+          "correct": 747,
+          "total": 841,
+          "top1": 0.8882282996432818
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1599,
+          "total": 1695,
+          "top1": 0.9433628318584071
+        }
+      }
+    },
+    {
+      "epoch": 32,
+      "train_loss": 0.08440036468776145,
+      "val_loss": 0.39699783045997056,
+      "val_top1": 0.9322978944632181,
+      "seconds": 31.76,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 519,
+          "total": 522,
+          "top1": 0.9942528735632183
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1087,
+          "total": 1089,
+          "top1": 0.9981634527089073
+        },
+        "discard": {
+          "correct": 1597,
+          "total": 1735,
+          "top1": 0.9204610951008646
+        },
+        "empower": {
+          "correct": 15,
+          "total": 33,
+          "top1": 0.45454545454545453
+        },
+        "end": {
+          "correct": 12253,
+          "total": 12301,
+          "top1": 0.9960978782212828
+        },
+        "equip": {
+          "correct": 671,
+          "total": 680,
+          "top1": 0.986764705882353
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2003,
+          "total": 2065,
+          "top1": 0.9699757869249395
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1664,
+          "total": 1724,
+          "top1": 0.9651972157772621
+        },
+        "move": {
+          "correct": 15227,
+          "total": 17398,
+          "top1": 0.8752155420163237
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 893,
+          "total": 1538,
+          "top1": 0.5806241872561768
+        },
+        "option": {
+          "correct": 7405,
+          "total": 8036,
+          "top1": 0.9214783474365356
+        },
+        "pass": {
+          "correct": 2817,
+          "total": 3521,
+          "top1": 0.8000568020448736
+        },
+        "pay_plan": {
+          "correct": 10580,
+          "total": 10700,
+          "top1": 0.9887850467289719
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8816,
+          "total": 9217,
+          "top1": 0.9564934360420961
+        },
+        "respond": {
+          "correct": 749,
+          "total": 841,
+          "top1": 0.8906064209274673
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1597,
+          "total": 1695,
+          "top1": 0.9421828908554573
+        }
+      }
+    },
+    {
+      "epoch": 33,
+      "train_loss": 0.08368143368802236,
+      "val_loss": 0.3999898411761577,
+      "val_top1": 0.9322069144788147,
+      "seconds": 34.4,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 519,
+          "total": 522,
+          "top1": 0.9942528735632183
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1087,
+          "total": 1089,
+          "top1": 0.9981634527089073
+        },
+        "discard": {
+          "correct": 1595,
+          "total": 1735,
+          "top1": 0.9193083573487032
+        },
+        "empower": {
+          "correct": 15,
+          "total": 33,
+          "top1": 0.45454545454545453
+        },
+        "end": {
+          "correct": 12253,
+          "total": 12301,
+          "top1": 0.9960978782212828
+        },
+        "equip": {
+          "correct": 672,
+          "total": 680,
+          "top1": 0.9882352941176471
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2004,
+          "total": 2065,
+          "top1": 0.9704600484261501
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1660,
+          "total": 1724,
+          "top1": 0.962877030162413
+        },
+        "move": {
+          "correct": 15225,
+          "total": 17398,
+          "top1": 0.8751005862742844
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 887,
+          "total": 1538,
+          "top1": 0.5767230169050716
+        },
+        "option": {
+          "correct": 7403,
+          "total": 8036,
+          "top1": 0.9212294673967147
+        },
+        "pass": {
+          "correct": 2818,
+          "total": 3521,
+          "top1": 0.8003408122692417
+        },
+        "pay_plan": {
+          "correct": 10581,
+          "total": 10700,
+          "top1": 0.9888785046728972
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8820,
+          "total": 9217,
+          "top1": 0.9569274167299555
+        },
+        "respond": {
+          "correct": 749,
+          "total": 841,
+          "top1": 0.8906064209274673
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1598,
+          "total": 1695,
+          "top1": 0.9427728613569322
+        }
+      }
+    },
+    {
+      "epoch": 34,
+      "train_loss": 0.08315227048185055,
+      "val_loss": 0.40132776634365297,
+      "val_top1": 0.9319599688068625,
+      "seconds": 34.37,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 519,
+          "total": 522,
+          "top1": 0.9942528735632183
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1087,
+          "total": 1089,
+          "top1": 0.9981634527089073
+        },
+        "discard": {
+          "correct": 1596,
+          "total": 1735,
+          "top1": 0.9198847262247839
+        },
+        "empower": {
+          "correct": 15,
+          "total": 33,
+          "top1": 0.45454545454545453
+        },
+        "end": {
+          "correct": 12253,
+          "total": 12301,
+          "top1": 0.9960978782212828
+        },
+        "equip": {
+          "correct": 671,
+          "total": 680,
+          "top1": 0.986764705882353
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2005,
+          "total": 2065,
+          "top1": 0.9709443099273608
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1659,
+          "total": 1724,
+          "top1": 0.9622969837587007
+        },
+        "move": {
+          "correct": 15213,
+          "total": 17398,
+          "top1": 0.8744108518220485
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 887,
+          "total": 1538,
+          "top1": 0.5767230169050716
+        },
+        "option": {
+          "correct": 7398,
+          "total": 8036,
+          "top1": 0.9206072672971628
+        },
+        "pass": {
+          "correct": 2819,
+          "total": 3521,
+          "top1": 0.8006248224936098
+        },
+        "pay_plan": {
+          "correct": 10583,
+          "total": 10700,
+          "top1": 0.9890654205607476
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8817,
+          "total": 9217,
+          "top1": 0.956601931214061
+        },
+        "respond": {
+          "correct": 748,
+          "total": 841,
+          "top1": 0.8894173602853745
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1597,
+          "total": 1695,
+          "top1": 0.9421828908554573
+        }
+      }
+    },
+    {
+      "epoch": 35,
+      "train_loss": 0.08281902956809677,
+      "val_loss": 0.40234022049244456,
+      "val_top1": 0.932063945931895,
+      "seconds": 31.11,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 519,
+          "total": 522,
+          "top1": 0.9942528735632183
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1087,
+          "total": 1089,
+          "top1": 0.9981634527089073
+        },
+        "discard": {
+          "correct": 1596,
+          "total": 1735,
+          "top1": 0.9198847262247839
+        },
+        "empower": {
+          "correct": 15,
+          "total": 33,
+          "top1": 0.45454545454545453
+        },
+        "end": {
+          "correct": 12254,
+          "total": 12301,
+          "top1": 0.9961791724250061
+        },
+        "equip": {
+          "correct": 671,
+          "total": 680,
+          "top1": 0.986764705882353
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2004,
+          "total": 2065,
+          "top1": 0.9704600484261501
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1660,
+          "total": 1724,
+          "top1": 0.962877030162413
+        },
+        "move": {
+          "correct": 15217,
+          "total": 17398,
+          "top1": 0.8746407633061272
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 887,
+          "total": 1538,
+          "top1": 0.5767230169050716
+        },
+        "option": {
+          "correct": 7402,
+          "total": 8036,
+          "top1": 0.9211050273768043
+        },
+        "pass": {
+          "correct": 2820,
+          "total": 3521,
+          "top1": 0.8009088327179779
+        },
+        "pay_plan": {
+          "correct": 10584,
+          "total": 10700,
+          "top1": 0.9891588785046729
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8815,
+          "total": 9217,
+          "top1": 0.9563849408701313
+        },
+        "respond": {
+          "correct": 747,
+          "total": 841,
+          "top1": 0.8882282996432818
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1597,
+          "total": 1695,
+          "top1": 0.9421828908554573
+        }
+      }
+    },
+    {
+      "epoch": 36,
+      "train_loss": 0.08263720580496205,
+      "val_loss": 0.4023956982724413,
+      "val_top1": 0.9319989602287497,
+      "seconds": 33.69,
+      "val_top1_by_type": {
+        "ambush_flip": {
+          "correct": 15,
+          "total": 16,
+          "top1": 0.9375
+        },
+        "ambush_set": {
+          "correct": 519,
+          "total": 522,
+          "top1": 0.9942528735632183
+        },
+        "azir_move_tokens": {
+          "correct": 429,
+          "total": 429,
+          "top1": 1.0
+        },
+        "bounce_enemy_unit": {
+          "correct": 59,
+          "total": 59,
+          "top1": 1.0
+        },
+        "damage_auto": {
+          "correct": 1087,
+          "total": 1089,
+          "top1": 0.9981634527089073
+        },
+        "discard": {
+          "correct": 1595,
+          "total": 1735,
+          "top1": 0.9193083573487032
+        },
+        "empower": {
+          "correct": 15,
+          "total": 33,
+          "top1": 0.45454545454545453
+        },
+        "end": {
+          "correct": 12254,
+          "total": 12301,
+          "top1": 0.9961791724250061
+        },
+        "equip": {
+          "correct": 671,
+          "total": 680,
+          "top1": 0.986764705882353
+        },
+        "finish_multi": {
+          "correct": 75,
+          "total": 75,
+          "top1": 1.0
+        },
+        "gear": {
+          "correct": 2004,
+          "total": 2065,
+          "top1": 0.9704600484261501
+        },
+        "hero": {
+          "correct": 1505,
+          "total": 1505,
+          "top1": 1.0
+        },
+        "legend_t": {
+          "correct": 1660,
+          "total": 1724,
+          "top1": 0.962877030162413
+        },
+        "move": {
+          "correct": 15216,
+          "total": 17398,
+          "top1": 0.8745832854351074
+        },
+        "move_base_own_pick": {
+          "correct": 82,
+          "total": 88,
+          "top1": 0.9318181818181818
+        },
+        "mulligan": {
+          "correct": 887,
+          "total": 1538,
+          "top1": 0.5767230169050716
+        },
+        "option": {
+          "correct": 7401,
+          "total": 8036,
+          "top1": 0.920980587356894
+        },
+        "pass": {
+          "correct": 2819,
+          "total": 3521,
+          "top1": 0.8006248224936098
+        },
+        "pay_plan": {
+          "correct": 10584,
+          "total": 10700,
+          "top1": 0.9891588785046729
+        },
+        "peek2_play": {
+          "correct": 131,
+          "total": 131,
+          "top1": 1.0
+        },
+        "play": {
+          "correct": 8813,
+          "total": 9217,
+          "top1": 0.9561679505262016
+        },
+        "respond": {
+          "correct": 748,
+          "total": 841,
+          "top1": 0.8894173602853745
+        },
+        "sideboard": {
+          "correct": 1542,
+          "total": 1542,
+          "top1": 1.0
+        },
+        "spell": {
+          "correct": 1597,
+          "total": 1695,
+          "top1": 0.9421828908554573
+        }
+      }
+    }
+  ],
+  "best_val_top1": 0.9351312711203535
+}

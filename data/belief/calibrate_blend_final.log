@@ -1,0 +1,21 @@
+rows=273006 train=216886 val=56120
+eval rows=56120
+���� �� ����ʹ��: alpha=1.0 recall=0.474 (model=0.474 freq=0.301)
+���� �� ��˫����: alpha=0.8 recall=0.600 (model=0.592 freq=0.568)
+���� �� ɳĮ����: alpha=0.4 recall=0.606 (model=0.592 freq=0.587)
+���� �� ɳĮ�ʵ�: alpha=0.9 recall=0.684 (model=0.677 freq=0.639)
+���� �� ʹ��֮ӵ: alpha=0.5 recall=0.495 (model=0.470 freq=0.441)
+���� �� ���: alpha=0.7 recall=0.690 (model=0.684 freq=0.681)
+���� �� ��Į����: alpha=0.6 recall=0.616 (model=0.604 freq=0.577)
+���� �� ����Ӷ���: alpha=0.7 recall=0.462 (model=0.461 freq=0.426)
+���� �� ��նݵ���: alpha=0.9 recall=0.588 (model=0.583 freq=0.482)
+���� �� ����ڤ��: alpha=0.6 recall=0.800 (model=0.498 freq=0.772)
+���� �� �ڰ�֮Ů: alpha=0.6 recall=0.644 (model=0.608 freq=0.626)
+��׼ �� ��֮׷����: alpha=0.8 recall=0.585 (model=0.558 freq=0.440)
+��׼ �� ��������: alpha=0.8 recall=0.679 (model=0.675 freq=0.629)
+��׼ �� ɽ��֮��: alpha=0.6 recall=0.684 (model=0.669 freq=0.624)
+��׼ �� �޼���ʥ: alpha=0.8 recall=0.607 (model=0.600 freq=0.523)
+��׼ �� ���Ů��: alpha=0.7 recall=0.536 (model=0.521 freq=0.469)
+��׼ �� ���֮Ů: alpha=1.0 recall=0.510 (model=0.510 freq=0.457)
+��׼ �� ��������: alpha=0.4 recall=0.616 (model=0.593 freq=0.586)
+saved data/belief/belief_blend_final.json

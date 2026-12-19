@@ -1,0 +1,7235 @@
+{
+  "meta": {
+    "set": "VEN",
+    "set_name": "化神争锋",
+    "pool_size": 179,
+    "pool_size_raw": 237,
+    "playable_units": 153,
+    "legal_units": 49,
+    "illegal_units": 104,
+    "by_type": {
+      "Unit": 98,
+      "Spell": 41,
+      "Gear": 15,
+      "Battlefield": 10,
+      "Legend": 9,
+      "Rune": 6
+    },
+    "deck_size": 39,
+    "deck_spells": 8,
+    "deck_gears": 3,
+    "legend_slot": 1,
+    "hero_slot": 1,
+    "deck_total": 41,
+    "deck_rule": "1 张传奇 + 1 张同名英雄（各自独立槽位，不进抽牌堆）+ 39 张主牌 + 12 张符文牌堆",
+    "deck_seed": 20261111,
+    "legend_effect": "legend_ven_191_166",
+    "domain_identity": [
+      "fury",
+      "chaos"
+    ],
+    "domain_identity_labels": [
+      "炽烈",
+      "混沌"
+    ],
+    "domain_palette": {
+      "fury": {
+        "name": "炽烈",
+        "en": "Fury",
+        "hex": "#D9483E",
+        "rgb": [
+          0.85,
+          0.28,
+          0.24
+        ]
+      },
+      "calm": {
+        "name": "翠意",
+        "en": "Calm",
+        "hex": "#48A87A",
+        "rgb": [
+          0.28,
+          0.66,
+          0.48
+        ]
+      },
+      "mind": {
+        "name": "灵光",
+        "en": "Mind",
+        "hex": "#3E9BE0",
+        "rgb": [
+          0.24,
+          0.61,
+          0.88
+        ]
+      },
+      "body": {
+        "name": "摧破",
+        "en": "Body",
+        "hex": "#E0873A",
+        "rgb": [
+          0.88,
+          0.53,
+          0.23
+        ]
+      },
+      "chaos": {
+        "name": "混沌",
+        "en": "Chaos",
+        "hex": "#A45CD6",
+        "rgb": [
+          0.64,
+          0.36,
+          0.84
+        ]
+      },
+      "order": {
+        "name": "序理",
+        "en": "Order",
+        "hex": "#E5C04A",
+        "rgb": [
+          0.9,
+          0.75,
+          0.29
+        ]
+      }
+    },
+    "rune_deck_size": 12,
+    "rune_split": {
+      "fury": 8,
+      "chaos": 4
+    },
+    "rune_power_need": {
+      "fury": 11,
+      "chaos": 5
+    },
+    "cost_rule": "法力 Energy 横置任意已准备符文；符能 Power 回收指定色符文回符文牌库底",
+    "start_hand": 4,
+    "mulligan_max": 2,
+    "draw_per_turn": 1,
+    "runes_per_turn": 2,
+    "rules_note": "VEN 化神争锋：5 种卡型（单位/法术/装备/战场/传奇）+ 符文；法术打出即结算后入废牌堆，装备进装备区可[装配]到单位。",
+    "move_base": 1,
+    "move_mobile": 2,
+    "distance_D": 2,
+    "score_to_win": 8,
+    "turn_based": true
+  },
+  "legend": {
+    "id": "ven-191-166",
+    "name": "影流之主",
+    "code": "VEN-191/166",
+    "description": "当你放逐一张属于你的卡牌时，强化我。\n[迅捷][>] 解除我的强化，[T]：弃置一张手牌，然后抽一张牌。",
+    "thumb": "res://proto/thumbs/ven-191-166.jpg",
+    "image": "res://assets/cards/images/ven-191-166.png",
+    "domains": [
+      "fury",
+      "chaos"
+    ],
+    "domain_labels": [
+      "炽烈",
+      "混沌"
+    ],
+    "domain_colors": [
+      "#D9483E",
+      "#A45CD6"
+    ],
+    "effect_id": "legend_ven_191_166",
+    "impl": "传奇效果已实装（BattleSim.legend_effect 分支）",
+    "name_zh": "影流之主",
+    "name_en": "Master of Shadows",
+    "name_full": "影流之主 (Master of Shadows)"
+  },
+  "hero": {
+    "id": "ven-169-166",
+    "name": "劫",
+    "code": "VEN-169/166",
+    "subtitle": "禁忌之影",
+    "description": "你可以选择弃置一张手牌，作为打出我的额外费用。\n当你打出我时，如果你支付了该额外费用，则打出一名0[S]的“影分身”。",
+    "thumb": "res://proto/thumbs/ven-169-166.jpg",
+    "image": "res://assets/cards/images/ven-169-166.png",
+    "domains": [
+      "fury"
+    ],
+    "domain_labels": [
+      "炽烈"
+    ],
+    "domain_colors": [
+      "#D9483E"
+    ],
+    "energy": 4,
+    "might": 4,
+    "power": 1,
+    "power_domain": "fury",
+    "super_types": [
+      "Champion"
+    ],
+    "tags": [
+      "Zed"
+    ],
+    "slot": "hero",
+    "name_zh": "劫",
+    "name_en": "Zed, From the Shadows",
+    "name_full": "劫 (Zed, From the Shadows)"
+  },
+  "cards": [
+    {
+      "id": "ven-116-166",
+      "name": "龙之形",
+      "code": "VEN-116/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "uncommon",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 0,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "Choose a unit. Its base Might becomes 5 this turn.\n[Flow] [3] (You may play this from your trash for its Flow cost. Then banish it.)",
+      "desc_zh": "选择一名单位。其基础战力在本回合内变为5。\n[流转][3]（你可以选择支付此牌的流转费用，以此将其从你的废牌堆中打出。然后将其放逐。）",
+      "lang": "en",
+      "face": "en",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-116-166.jpg",
+      "image": "res://assets/cards/images/ven-116-166.png",
+      "name_zh": "龙之形",
+      "name_en": "Dragon Form",
+      "name_full": "龙之形 (Dragon Form)"
+    },
+    {
+      "id": "ven-107-166",
+      "name": "不和箴言",
+      "code": "VEN-107/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "rare",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 1,
+      "might": 0,
+      "power": 1,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "将任意数量的具有序理（[Y]）特性的敌方单位返回其所属的手牌，这些单位总计战力不得高于5。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-107-166.jpg",
+      "image": "res://assets/cards/images/ven-107-166.png",
+      "name_zh": "不和箴言",
+      "name_en": "Decree of Discord",
+      "name_full": "不和箴言 (Decree of Discord)"
+    },
+    {
+      "id": "ven-040-166",
+      "name": "专注箴言",
+      "code": "VEN-040/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "rare",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 1,
+      "might": 0,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）\n选择一名正在与具有炽烈（[R]）特性的敌方单位进行战斗、或被敌方具有炽烈特性的法术选为目标的友方单位。给予其在本回合内[S]+4。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "反应"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-040-166.jpg",
+      "image": "res://assets/cards/images/ven-040-166.png",
+      "name_zh": "专注箴言",
+      "name_en": "Decree of Focus",
+      "name_full": "专注箴言 (Decree of Focus)"
+    },
+    {
+      "id": "ven-048-166",
+      "name": "云端亚龙",
+      "code": "VEN-048/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 6,
+      "might": 5,
+      "power": 0,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "当你打出我时，抽一张牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Dragon",
+        "Demacia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-048-166.jpg",
+      "image": "res://assets/cards/images/ven-048-166.png",
+      "name_zh": "云端亚龙",
+      "name_en": "Cloud Drake",
+      "name_full": "云端亚龙 (Cloud Drake)"
+    },
+    {
+      "id": "ven-sp5-006",
+      "name": "伊泽瑞尔",
+      "code": "VEN-SP5/006",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 3,
+      "might": 3,
+      "power": 1,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "当你打出我时，弃置一张手牌，然后抽两张牌。\n你支付的可选额外费用，其费用减少 [1]或[A]。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ezreal",
+        "Piltover"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-sp5-006.jpg",
+      "image": "res://assets/cards/images/ven-sp5-006.png",
+      "name_zh": "伊泽瑞尔",
+      "name_en": "Ezreal, Prodigy",
+      "name_full": "伊泽瑞尔 (Ezreal, Prodigy)"
+    },
+    {
+      "id": "ven-182-166",
+      "name": "俄洛伊",
+      "code": "VEN-182/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 6,
+      "might": 4,
+      "power": 0,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "当你打出我时，或当我得分时，打出一名具有“比尔吉沃特”属性的1[S]“触手”。\n你每控制一名指示物单位，我便获得[S]+1。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Illaoi"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-182-166.jpg",
+      "image": "res://assets/cards/images/ven-182-166.png",
+      "name_zh": "俄洛伊",
+      "name_en": "Illaoi, Prophet of the Great Kraken",
+      "name_full": "俄洛伊 (Illaoi, Prophet of the Great Kraken)"
+    },
+    {
+      "id": "ven-154-166",
+      "name": "公开处刑",
+      "code": "VEN-154/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "epic",
+      "domains": [
+        "body",
+        "order"
+      ],
+      "domain_colors": [
+        "#E0873A",
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "摧破",
+        "序理"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 0,
+      "power": 1,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "选择一名友方单位。摧毁一名战力低于该单位的敌方单位。\n[流转][5][A][A]（你可以选择支付此牌的流转费用，以此将其从你的废牌堆中打出。然后将其放逐。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ambessa"
+      ],
+      "super_types": [
+        "Signature"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "流转"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-154-166.jpg",
+      "image": "res://assets/cards/images/ven-154-166.png",
+      "name_zh": "公开处刑",
+      "name_en": "Public Execution",
+      "name_full": "公开处刑 (Public Execution)"
+    },
+    {
+      "id": "ven-178-166",
+      "name": "内瑟斯",
+      "code": "VEN-178/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 5,
+      "might": 6,
+      "power": 1,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "每回合一次，当此处有一名敌方单位被摧毁时，召出一枚休眠的符文。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Dog",
+        "Nasus"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-178-166.jpg",
+      "image": "res://assets/cards/images/ven-178-166.png",
+      "name_zh": "内瑟斯",
+      "name_en": "Nasus, Guardian of Knowledge",
+      "name_full": "内瑟斯 (Nasus, Guardian of Knowledge)"
+    },
+    {
+      "id": "ven-074-166",
+      "name": "军团掠阵兵",
+      "code": "VEN-074/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 2,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "[强化] — 支付[1]或[C]（支付其中一种费用：强化我。仅在未强化时可用。）\n[已强化][>] 我获得[S]+1。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Trifarian",
+        "Noxus"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-074-166.jpg",
+      "image": "res://assets/cards/images/ven-074-166.png",
+      "name_zh": "军团掠阵兵",
+      "name_en": "Legion Marauder",
+      "name_full": "军团掠阵兵 (Legion Marauder)"
+    },
+    {
+      "id": "ven-125-166",
+      "name": "冰原饿狼",
+      "code": "VEN-125/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 4,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "支付[C]：让我变为活跃状态，给予我在本回合内[S]+1。仅可在你本回合内已选择过敌方单位后使用，且每回合仅限使用一次。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Dog",
+        "Freljord"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-125-166.jpg",
+      "image": "res://assets/cards/images/ven-125-166.png",
+      "name_zh": "冰原饿狼",
+      "name_en": "Hungry Wolf",
+      "name_full": "冰原饿狼 (Hungry Wolf)"
+    },
+    {
+      "id": "ven-135-166",
+      "name": "凯南",
+      "code": "VEN-135/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "rare",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 2,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "[待命]（支付[A]正面朝下放置此牌，之后可支付[0]将其当作反应牌打出。）\n当你打出我时，或当我进攻时，你可以选择支付[2]，以此[眩晕]一名单位。（使其在本回合内无法造成战斗伤害。）\n如果此处有一名被眩晕的敌方单位，则我获得[S]+2。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Yordle",
+        "Ionia",
+        "Kennen"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "待命",
+        "眩晕"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-135-166.jpg",
+      "image": "res://assets/cards/images/ven-135-166.png",
+      "name_zh": "凯南",
+      "name_en": "Kennen, Keeper of Balance",
+      "name_full": "凯南 (Kennen, Keeper of Balance)"
+    },
+    {
+      "id": "ven-185-166",
+      "name": "凯尔",
+      "code": "VEN-185/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 3,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "[强化][3]（支付[3]：强化我。）\n我最多可以拥有3个[已强化]。\n我每拥有1个[已强化]，便获得[S]+2。\n如果我拥有3个[已强化]，则我获得[法盾3]和[游走]。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Kayle"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": true,
+      "kw": [
+        "强化",
+        "已强化",
+        "已强化",
+        "已强化",
+        "法盾3",
+        "游走"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-185-166.jpg",
+      "image": "res://assets/cards/images/ven-185-166.png",
+      "name_zh": "凯尔",
+      "name_en": "Kayle, Justified",
+      "name_full": "凯尔 (Kayle, Justified)"
+    },
+    {
+      "id": "ven-050-166",
+      "name": "凶暴的岩熊",
+      "code": "VEN-050/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 4,
+      "power": 0,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "[强化][12]。你每控制一枚符文，此技能的费用便减少[1]。（支付此费用：强化我。仅在未强化时可用。）\n[已强化][>] 我获得[法盾]和[坚守3]。（对手必须支付[A]才能将我选作法术或技能的目标。如果我是防守方，则[S]+3。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shurima"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化",
+        "法盾",
+        "坚守3"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-050-166.jpg",
+      "image": "res://assets/cards/images/ven-050-166.png",
+      "name_zh": "凶暴的岩熊",
+      "name_en": "Grumpy Rockbear",
+      "name_full": "凶暴的岩熊 (Grumpy Rockbear)"
+    },
+    {
+      "id": "ven-075-166",
+      "name": "剑头蛟的卵",
+      "code": "VEN-075/166",
+      "types": [
+        "Gear"
+      ],
+      "card_type": "Gear",
+      "rarity": "common",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 0,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "此牌以休眠状态进场。\n[强化] — 支付[1]，[T]（支付此费用：强化此牌。仅在未强化时可用。）\n[反应][>] [T]：[获得][1]。如果此牌[已强化]，则改为[获得][2]。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "反应",
+        "获得",
+        "已强化",
+        "获得"
+      ],
+      "impl": "装备效果已实装（进入装备区，支持[装配]/[强化]/主动技能）",
+      "thumb": "res://proto/thumbs/ven-075-166.jpg",
+      "image": "res://assets/cards/images/ven-075-166.png",
+      "name_zh": "剑头蛟的卵",
+      "name_en": "Platewyrm Egg",
+      "name_full": "剑头蛟的卵 (Platewyrm Egg)"
+    },
+    {
+      "id": "ven-085-166",
+      "name": "力量箴言",
+      "code": "VEN-085/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "rare",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 1,
+      "might": 0,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "选择一名对手。让其展示手牌，你从中选择一张具有灵光（[B]）特性的卡牌。让其将该卡牌回收。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-085-166.jpg",
+      "image": "res://assets/cards/images/ven-085-166.png",
+      "name_zh": "力量箴言",
+      "name_en": "Decree of Strength",
+      "name_full": "力量箴言 (Decree of Strength)"
+    },
+    {
+      "id": "ven-150-166",
+      "name": "加速之门",
+      "code": "VEN-150/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "epic",
+      "domains": [
+        "mind",
+        "body"
+      ],
+      "domain_colors": [
+        "#3E9BE0",
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "灵光",
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 0,
+      "power": 1,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "让最多四个单位、装备或符文变为活跃状态。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Jayce"
+      ],
+      "super_types": [
+        "Signature"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-150-166.jpg",
+      "image": "res://assets/cards/images/ven-150-166.png",
+      "name_zh": "加速之门",
+      "name_en": "Acceleration Gate",
+      "name_full": "加速之门 (Acceleration Gate)"
+    },
+    {
+      "id": "ven-169-166",
+      "name": "劫",
+      "code": "VEN-169/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 4,
+      "might": 4,
+      "power": 1,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "你可以选择弃置一张手牌，作为打出我的额外费用。\n当你打出我时，如果你支付了该额外费用，则打出一名0[S]的“影分身”。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Zed"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-169-166.jpg",
+      "image": "res://assets/cards/images/ven-169-166.png",
+      "name_zh": "劫",
+      "name_en": "Zed, From the Shadows",
+      "name_full": "劫 (Zed, From the Shadows)"
+    },
+    {
+      "id": "ven-101-166",
+      "name": "劲风修士",
+      "code": "VEN-101/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 2,
+      "might": 2,
+      "power": 0,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "你可以选择支付[1]，作为打出我的额外费用。\n当你打出我时，如果你支付了该额外费用，则从任意废牌堆中放逐一张牌，以此给予一名单位在本回合内[强攻2]。（如果它是进攻方，则[S]+2。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Yordle",
+        "Bandle City"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强攻2"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-101-166.jpg",
+      "image": "res://assets/cards/images/ven-101-166.png",
+      "name_zh": "劲风修士",
+      "name_en": "Gust Monk",
+      "name_full": "劲风修士 (Gust Monk)"
+    },
+    {
+      "id": "ven-056-166",
+      "name": "千里眼",
+      "code": "VEN-056/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "uncommon",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 7,
+      "might": 0,
+      "power": 0,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）\n[洞察5]。（查看你主牌堆顶部的五张牌。你可以将其中任意卡牌回收，并将其余的卡牌按任意顺序放回原处。）\n抽两张牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "反应",
+        "洞察5"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-056-166.jpg",
+      "image": "res://assets/cards/images/ven-056-166.png",
+      "name_zh": "千里眼",
+      "name_en": "Clairvoyance",
+      "name_full": "千里眼 (Clairvoyance)"
+    },
+    {
+      "id": "ven-180-166",
+      "name": "卡兹克",
+      "code": "VEN-180/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 5,
+      "might": 5,
+      "power": 1,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "[狩猎]\n当我进攻时，你可以选择消耗3经验，以此对此处的一名敌方单位造成等同于我战力的伤害。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Kha'Zix",
+        "The Void"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "狩猎"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-180-166.jpg",
+      "image": "res://assets/cards/images/ven-180-166.png",
+      "name_zh": "卡兹克",
+      "name_en": "Kha'Zix, Evolving Hunter",
+      "name_full": "卡兹克 (Kha'Zix, Evolving Hunter)"
+    },
+    {
+      "id": "ven-114-166",
+      "name": "卡洛克斯",
+      "code": "VEN-114/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "epic",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 6,
+      "might": 5,
+      "power": 0,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "[强化] [6][C][C]（支付[6]和[C][C]：强化我。仅在未强化时可用。）\n当我变为[已强化]时，选择一名对手。该玩家[燃烧3]。然后你可以选择进行一次：从其废牌堆中选择一名单位并打出，无视其费用。（将其主牌堆顶部的三张牌放入其废牌堆，即为燃烧3。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Spirit",
+        "Shadow Isles"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化",
+        "燃烧3"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-114-166.jpg",
+      "image": "res://assets/cards/images/ven-114-166.png",
+      "name_zh": "卡洛克斯",
+      "name_en": "Kharox",
+      "name_full": "卡洛克斯 (Kharox)"
+    },
+    {
+      "id": "ven-sp1-006",
+      "name": "卡莎",
+      "code": "VEN-SP1/006",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 4,
+      "might": 4,
+      "power": 0,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "[急速]\n当我征服一处战场时，抽一张牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Kai'Sa"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "急速"
+      ],
+      "impl": "数值生效；移速档生效；其余技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-sp1-006.jpg",
+      "image": "res://assets/cards/images/ven-sp1-006.png",
+      "name_zh": "卡莎",
+      "name_en": "Kai'Sa, Survivor",
+      "name_full": "卡莎 (Kai'Sa, Survivor)"
+    },
+    {
+      "id": "ven-133-166",
+      "name": "发光石",
+      "code": "VEN-133/166",
+      "types": [
+        "Gear"
+      ],
+      "card_type": "Gear",
+      "rarity": "rare",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 0,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "[强化][A][A]（支付[A][A]：强化我。仅在未强化时可用。）\n解除此牌的强化，[T]：选择一名玩家。该玩家获得此牌的控制权，并将其召回。（将其送到该玩家的基地。）\n在你回合结束时，摧毁此牌，并对你控制的所有单位各造成5点伤害。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化"
+      ],
+      "impl": "装备效果已实装（进入装备区，支持[装配]/[强化]/主动技能）",
+      "thumb": "res://proto/thumbs/ven-133-166.jpg",
+      "image": "res://assets/cards/images/ven-133-166.png",
+      "name_zh": "发光石",
+      "name_en": "Glowstone",
+      "name_full": "发光石 (Glowstone)"
+    },
+    {
+      "id": "ven-054-166",
+      "name": "可疑之书",
+      "code": "VEN-054/166",
+      "types": [
+        "Gear"
+      ],
+      "card_type": "Gear",
+      "rarity": "common",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 0,
+      "power": 0,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "[强化] — [T]（支付此费用：强化我。仅在未强化时可用。）\n解除此牌的强化，支付[1]，[T]：抽一张牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化"
+      ],
+      "impl": "装备效果已实装（进入装备区，支持[装配]/[强化]/主动技能）",
+      "thumb": "res://proto/thumbs/ven-054-166.jpg",
+      "image": "res://assets/cards/images/ven-054-166.png",
+      "name_zh": "可疑之书",
+      "name_en": "Questionable Tome",
+      "name_full": "可疑之书 (Questionable Tome)"
+    },
+    {
+      "id": "ven-137-166",
+      "name": "可疑的眼镜",
+      "code": "VEN-137/166",
+      "types": [
+        "Gear"
+      ],
+      "card_type": "Gear",
+      "rarity": "epic",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 0,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "[装配][1][C]（支付[1]和[C]：将此牌贴附到你控制的一名单位上。）\n此牌贴附到单位上时，选择另一名友方单位。装配此牌的单位在此牌贴附期间变为所选单位的复制体。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Equipment"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "装配"
+      ],
+      "impl": "装备效果已实装（进入装备区，支持[装配]/[强化]/主动技能）",
+      "thumb": "res://proto/thumbs/ven-137-166.jpg",
+      "image": "res://assets/cards/images/ven-137-166.png",
+      "name_zh": "可疑的眼镜",
+      "name_en": "Shady Spectacles",
+      "name_full": "可疑的眼镜 (Shady Spectacles)"
+    },
+    {
+      "id": "ven-034-166",
+      "name": "回音击",
+      "code": "VEN-034/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "uncommon",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 0,
+      "power": 1,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "[待命]（支付[A]正面朝下放置此牌，之后可支付[0]将其当作反应牌打出。）[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）选择一处受你控制的战场，和一名位于其他位置且受你控制的单位。将该单位移动到该战场，并给予其在本回合内[S]+2。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "待命",
+        "反应"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-034-166.jpg",
+      "image": "res://assets/cards/images/ven-034-166.png",
+      "description": "[待命]（支付[A]正面朝下放置此牌，之后可支付[0]将其当作反应牌打出。）[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）选择一处受你控制的战场，和一名位于其他位置且受你控制的单位。将该单位移动到该战场，并给予其在本回合内[S]+2。",
+      "name_zh": "回音击",
+      "name_en": "Resonating Strike",
+      "name_full": "回音击 (Resonating Strike)"
+    },
+    {
+      "id": "ven-131-166",
+      "name": "团结箴言",
+      "code": "VEN-131/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "rare",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 0,
+      "power": 1,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "摧毁一个具有混沌（[P]）特性的敌方单位或装备。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-131-166.jpg",
+      "image": "res://assets/cards/images/ven-131-166.png",
+      "name_zh": "团结箴言",
+      "name_en": "Decree of Unity",
+      "name_full": "团结箴言 (Decree of Unity)"
+    },
+    {
+      "id": "ven-025-166",
+      "name": "圣职尊者",
+      "code": "VEN-025/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 5,
+      "might": 5,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "如果你控制的符文不少于七枚，则抵挡所有敌方法术和技能将对我造成的伤害。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shurima"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-025-166.jpg",
+      "image": "res://assets/cards/images/ven-025-166.png",
+      "name_zh": "圣职尊者",
+      "name_en": "Esteemed Hierophant",
+      "name_full": "圣职尊者 (Esteemed Hierophant)"
+    },
+    {
+      "id": "ven-093-166",
+      "name": "均衡渡命人",
+      "code": "VEN-093/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 4,
+      "might": 4,
+      "power": 0,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "[强化][2]（支付[2]：强化我。仅在未强化时可用。）\n[已强化][>] 我获得[S]+1和[游走]。（我可以向其他战场进行移动。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": true,
+      "kw": [
+        "强化",
+        "已强化",
+        "游走"
+      ],
+      "impl": "数值生效；移速档生效；其余技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-093-166.jpg",
+      "image": "res://assets/cards/images/ven-093-166.png",
+      "name_zh": "均衡渡命人",
+      "name_en": "Kinkou Lifeblade",
+      "name_full": "均衡渡命人 (Kinkou Lifeblade)"
+    },
+    {
+      "id": "ven-132-166",
+      "name": "坠落猫咪",
+      "code": "VEN-132/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "rare",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 3,
+      "power": 1,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "当你打出我时，宣告一个法术。\n如果我位于战场上，则对手无法打出与其同名的法术。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Cat",
+        "Piltover"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-132-166.jpg",
+      "image": "res://assets/cards/images/ven-132-166.png",
+      "name_zh": "坠落猫咪",
+      "name_en": "Fallen Feline",
+      "name_full": "坠落猫咪 (Fallen Feline)"
+    },
+    {
+      "id": "ven-060-166",
+      "name": "天际漫游者",
+      "code": "VEN-060/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 3,
+      "power": 1,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "弃置一张装备牌，支付[1]，[T]：对战场上的一名单位造成4点伤害。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Piltover"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-060-166.jpg",
+      "image": "res://assets/cards/images/ven-060-166.png",
+      "name_zh": "天际漫游者",
+      "name_en": "Sky Cruiser",
+      "name_full": "天际漫游者 (Sky Cruiser)"
+    },
+    {
+      "id": "ven-079-166",
+      "name": "夺魂钩 妲姆",
+      "code": "VEN-079/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 5,
+      "might": 5,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "[强化] [5][C]（支付[5]和[C]：强化我。仅在未强化时可用。）\n[已强化][>] 当我进攻或防守时，选择此处的一名单位。在本回合内将我的战力提升至与其战力相同，然后给予我在本回合内 [S]+1。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Noxus"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-079-166.jpg",
+      "image": "res://assets/cards/images/ven-079-166.png",
+      "description": "[强化] [5][C]（支付[5]和[C]：强化我。仅在未强化时可用。）\n[已强化][>] 当我进攻或防守时，选择此处的一名单位。在本回合内将我的战力提升至与其战力相同，然后给予我在本回合内 [S]+1。",
+      "name_zh": "夺魂钩 妲姆",
+      "name_en": "Dame the Despoiler",
+      "name_full": "夺魂钩 妲姆 (Dame the Despoiler)"
+    },
+    {
+      "id": "ven-105-166",
+      "name": "奥义！幽步",
+      "code": "VEN-105/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "uncommon",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 2,
+      "might": 0,
+      "power": 1,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "移动一名不高于3[S]的单位。\n[流转][4][C]（你可以选择支付此牌的流转费用，以此将其从你的废牌堆中打出。然后将其放逐。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "流转"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-105-166.jpg",
+      "image": "res://assets/cards/images/ven-105-166.png",
+      "name_zh": "奥义！幽步",
+      "name_en": "Twilight Step",
+      "name_full": "奥义！幽步 (Twilight Step)"
+    },
+    {
+      "id": "ven-148-166",
+      "name": "奥义！影缚",
+      "code": "VEN-148/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "epic",
+      "domains": [
+        "calm",
+        "order"
+      ],
+      "domain_colors": [
+        "#48A87A",
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "翠意",
+        "序理"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 0,
+      "power": 1,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "将一名敌方单位移动到一处你有单位的战场。如果你在该处有且仅有两名单位，则这两名单位在本回合内获得[S]+1。\n[流转][5][A][A]（你可以选择支付此牌的流转费用，以此将其从你的废牌堆中打出。然后将其放逐。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shen"
+      ],
+      "super_types": [
+        "Signature"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "流转"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-148-166.jpg",
+      "image": "res://assets/cards/images/ven-148-166.png",
+      "name_zh": "奥义！影缚",
+      "name_en": "Shadow Dash",
+      "name_full": "奥义！影缚 (Shadow Dash)"
+    },
+    {
+      "id": "ven-156-166",
+      "name": "奥义！雷铠",
+      "code": "VEN-156/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "epic",
+      "domains": [
+        "order",
+        "chaos"
+      ],
+      "domain_colors": [
+        "#E5C04A",
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "序理",
+        "混沌"
+      ],
+      "legal": false,
+      "energy": 1,
+      "might": 0,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "查看你主牌堆顶部的三张牌。你可以选择指定其中一张，并抽取该卡牌。将其余卡牌放进你的废牌堆。\n[流转][2][A]（你可以选择支付此牌的流转费用，以此将其从你的废牌堆中打出。然后将其放逐。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Kennen"
+      ],
+      "super_types": [
+        "Signature"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "流转"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-156-166.jpg",
+      "image": "res://assets/cards/images/ven-156-166.png",
+      "name_zh": "奥义！雷铠",
+      "name_en": "Lightning Rush",
+      "name_full": "奥义！雷铠 (Lightning Rush)"
+    },
+    {
+      "id": "ven-130-166",
+      "name": "奥洛克将军",
+      "code": "VEN-130/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "rare",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 5,
+      "might": 5,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "[强化] [3][C]（支付[3]和[C]：强化我。仅在未强化时可用。）\n[已强化][>] 你的[已强化]单位获得[S]+2（包括我在内）。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Trifarian",
+        "Noxus"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化",
+        "已强化"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-130-166.jpg",
+      "image": "res://assets/cards/images/ven-130-166.png",
+      "name_zh": "奥洛克将军",
+      "name_en": "Aurok General",
+      "name_full": "奥洛克将军 (Aurok General)"
+    },
+    {
+      "id": "ven-sp2-006",
+      "name": "娑娜",
+      "code": "VEN-SP2/006",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 4,
+      "power": 1,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "在你的回合结束时，如果我位于战场上，则让最多四枚友方符文变为活跃状态。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Sona"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-sp2-006.jpg",
+      "image": "res://assets/cards/images/ven-sp2-006.png",
+      "name_zh": "娑娜",
+      "name_en": "Sona, Harmonious",
+      "name_full": "娑娜 (Sona, Harmonious)"
+    },
+    {
+      "id": "ven-187-166",
+      "name": "安蓓萨",
+      "code": "VEN-187/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 5,
+      "might": 5,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "[强化] [1][C][C]\n[已强化][>] 我获得[强攻2]。\n[已强化][>] 当我进攻时，摧毁此处一名战力低于我的敌方单位。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ambessa"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化",
+        "强攻2",
+        "已强化"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-187-166.jpg",
+      "image": "res://assets/cards/images/ven-187-166.png",
+      "name_zh": "安蓓萨",
+      "name_en": "Ambessa, Respected and Feared",
+      "name_full": "安蓓萨 (Ambessa, Respected and Feared)"
+    },
+    {
+      "id": "ven-055-166",
+      "name": "实干研究员",
+      "code": "VEN-055/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 4,
+      "power": 0,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "[强化][3]（支付[3]：强化我。仅在未强化时可用。）\n[已强化][>] 你的法术费用减少[1]和[A]，不得低于[1]。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shurima"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-055-166.jpg",
+      "image": "res://assets/cards/images/ven-055-166.png",
+      "name_zh": "实干研究员",
+      "name_en": "Applied Researchers",
+      "name_full": "实干研究员 (Applied Researchers)"
+    },
+    {
+      "id": "ven-097-166",
+      "name": "小蜘蛛",
+      "code": "VEN-097/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 3,
+      "might": 1,
+      "power": 0,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "[待命]（支付[A]正面朝下放置此牌，之后可支付[0]将其当作反应牌打出。）\n你在此处每控制一名和我同名的其他单位，我便获得[S]+1。\n你的卡组中可以包含任意数量名为“小蜘蛛”的卡牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shadow Isles",
+        "Spider"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "待命"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-097-166.jpg",
+      "image": "res://assets/cards/images/ven-097-166.png",
+      "name_zh": "小蜘蛛",
+      "name_en": "Spiderling",
+      "name_full": "小蜘蛛 (Spiderling)"
+    },
+    {
+      "id": "ven-039-166",
+      "name": "崩解之沙",
+      "code": "VEN-039/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "rare",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 1,
+      "might": 0,
+      "power": 1,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）\n如果对手在本回合内打出过其他法术，则无效化一个法术。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "反应"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-039-166.jpg",
+      "image": "res://assets/cards/images/ven-039-166.png",
+      "name_zh": "崩解之沙",
+      "name_en": "Crumbling Sands",
+      "name_full": "崩解之沙 (Crumbling Sands)"
+    },
+    {
+      "id": "ven-009-166",
+      "name": "巴凯收割者",
+      "code": "VEN-009/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 3,
+      "might": 4,
+      "power": 1,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "当我进攻时，你可以选择支付[C]，以此给予我在本回合内[强攻2]。（如果我是进攻方，则[S]+2。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shurima"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强攻2"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-009-166.jpg",
+      "image": "res://assets/cards/images/ven-009-166.png",
+      "name_zh": "巴凯收割者",
+      "name_en": "Baccai Reaper",
+      "name_full": "巴凯收割者 (Baccai Reaper)"
+    },
+    {
+      "id": "ven-001-166",
+      "name": "巴凯旋沙者",
+      "code": "VEN-001/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 6,
+      "might": 6,
+      "power": 0,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "[强化][5]。如果你控制的符文数量不超过四枚，则此技能的费用减少[3]。（支付此费用：强化我。仅在未强化时可用。）\n[已强化][>] 我获得[法盾]和[强攻2]。（对手必须支付[A]才能将我选作法术或技能的目标。如果我是进攻方，则[S]+2。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shurima"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化",
+        "法盾",
+        "强攻2"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-001-166.jpg",
+      "image": "res://assets/cards/images/ven-001-166.png",
+      "name_zh": "巴凯旋沙者",
+      "name_en": "Baccai Sandspinner",
+      "name_full": "巴凯旋沙者 (Baccai Sandspinner)"
+    },
+    {
+      "id": "ven-005-166",
+      "name": "巴凯遗民",
+      "code": "VEN-005/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 2,
+      "might": 2,
+      "power": 0,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "在你的开始阶段开始时，如果你控制的符文数量少于任一对手，则给予我在本回合内[S]+1。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shurima"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-005-166.jpg",
+      "image": "res://assets/cards/images/ven-005-166.png",
+      "name_zh": "巴凯遗民",
+      "name_en": "Forsaken Baccai",
+      "name_full": "巴凯遗民 (Forsaken Baccai)"
+    },
+    {
+      "id": "ven-033-166",
+      "name": "帕卡监护者",
+      "code": "VEN-033/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 5,
+      "might": 4,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "当我移动时，展示你主牌堆顶部的一张牌。如果是一张单位牌，则抽取该卡牌。否则，将其放入你的废牌堆并给予我在本回合内[S]+2。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Cat",
+        "Shurima"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-033-166.jpg",
+      "image": "res://assets/cards/images/ven-033-166.png",
+      "name_zh": "帕卡监护者",
+      "name_en": "Pakaa Protector",
+      "name_full": "帕卡监护者 (Pakaa Protector)"
+    },
+    {
+      "id": "ven-077-166",
+      "name": "帝国工具",
+      "code": "VEN-077/166",
+      "types": [
+        "Gear"
+      ],
+      "card_type": "Gear",
+      "rarity": "common",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 0,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "[强化][2]（支付[2]：强化此牌。仅在未强化时可用。）\n[T]：给予一名单位在本回合内[S]+2。如果此牌[已强化]，则改为给予该单位在本回合内[S]+4。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化"
+      ],
+      "impl": "装备效果已实装（进入装备区，支持[装配]/[强化]/主动技能）",
+      "thumb": "res://proto/thumbs/ven-077-166.jpg",
+      "image": "res://assets/cards/images/ven-077-166.png",
+      "name_zh": "帝国工具",
+      "name_en": "Tools of Empire",
+      "name_full": "帝国工具 (Tools of Empire)"
+    },
+    {
+      "id": "ven-064-166",
+      "name": "广场守卫",
+      "code": "VEN-064/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "rare",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 10,
+      "might": 8,
+      "power": 0,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "你每控制一件装备，我的费用便减少[1]。\n[法盾]（对手必须支付[A]才能将我选作法术或技能的目标。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Mech",
+        "Piltover"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "法盾"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-064-166.jpg",
+      "image": "res://assets/cards/images/ven-064-166.png",
+      "name_zh": "广场守卫",
+      "name_en": "Plaza Guardian",
+      "name_full": "广场守卫 (Plaza Guardian)"
+    },
+    {
+      "id": "ven-096-166",
+      "name": "影刃潜伏者",
+      "code": "VEN-096/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 5,
+      "might": 5,
+      "power": 0,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "你的废牌堆中每有一张和我同名的卡牌，我的费用便减少[2]。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-096-166.jpg",
+      "image": "res://assets/cards/images/ven-096-166.png",
+      "name_zh": "影刃潜伏者",
+      "name_en": "Shadowblade Lurker",
+      "name_full": "影刃潜伏者 (Shadowblade Lurker)"
+    },
+    {
+      "id": "ven-095-166",
+      "name": "影流弟子",
+      "code": "VEN-095/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 2,
+      "might": 2,
+      "power": 0,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "当我移动时，你可以选择[燃烧1]，以此给予我在本回合内[S]+1。（将你主牌堆顶部的一张牌放入你的废牌堆，即为燃烧1。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "燃烧1"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-095-166.jpg",
+      "image": "res://assets/cards/images/ven-095-166.png",
+      "name_zh": "影流弟子",
+      "name_en": "Shadow Order Disciple",
+      "name_full": "影流弟子 (Shadow Order Disciple)"
+    },
+    {
+      "id": "ven-103-166",
+      "name": "往日阴影",
+      "code": "VEN-103/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "uncommon",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 3,
+      "might": 0,
+      "power": 1,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "让最多两名单位从任意废牌堆返回其所属的手牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-103-166.jpg",
+      "image": "res://assets/cards/images/ven-103-166.png",
+      "name_zh": "往日阴影",
+      "name_en": "Shadows of the Past",
+      "name_full": "往日阴影 (Shadows of the Past)"
+    },
+    {
+      "id": "ven-119-166",
+      "name": "律法守护者",
+      "code": "VEN-119/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 5,
+      "might": 5,
+      "power": 1,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "如果你控制着一处有且仅有两名单位的战场，则我的费用减少[2]和[C]。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shurima"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-119-166.jpg",
+      "image": "res://assets/cards/images/ven-119-166.png",
+      "name_zh": "律法守护者",
+      "name_en": "Keeper of Law",
+      "name_full": "律法守护者 (Keeper of Law)"
+    },
+    {
+      "id": "ven-172-166",
+      "name": "德莱文",
+      "code": "VEN-172/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 5,
+      "might": 3,
+      "power": 1,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "把你的分数加到我的战力上。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Draven"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-172-166.jpg",
+      "image": "res://assets/cards/images/ven-172-166.png",
+      "name_zh": "德莱文",
+      "name_en": "Draven, Showboat",
+      "name_full": "德莱文 (Draven, Showboat)"
+    },
+    {
+      "id": "ven-126-166",
+      "name": "忍法！气合盾",
+      "code": "VEN-126/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "uncommon",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 0,
+      "power": 1,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）\n选择一名单位。抵挡该单位在本回合内将受到的7点伤害。（对手可以分配额外战斗伤害来摧毁该单位。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "反应"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-126-166.jpg",
+      "image": "res://assets/cards/images/ven-126-166.png",
+      "name_zh": "忍法！气合盾",
+      "name_en": "Ki Barrier",
+      "name_full": "忍法！气合盾 (Ki Barrier)"
+    },
+    {
+      "id": "ven-035-166",
+      "name": "念化盈虚",
+      "code": "VEN-035/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "uncommon",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 0,
+      "power": 1,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）\n选择一个效果 —\n- 强化一名单位。在回合结束时，解除其强化。\n- 解除一名[已强化]单位的强化。在回合结束时，强化该单位。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "反应",
+        "已强化"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-035-166.jpg",
+      "image": "res://assets/cards/images/ven-035-166.png",
+      "name_zh": "念化盈虚",
+      "name_en": "Sanction",
+      "name_full": "念化盈虚 (Sanction)"
+    },
+    {
+      "id": "ven-018-166",
+      "name": "怒火放大器",
+      "code": "VEN-018/166",
+      "types": [
+        "Gear"
+      ],
+      "card_type": "Gear",
+      "rarity": "rare",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 4,
+      "might": 0,
+      "power": 1,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "[强化][6][C]（支付[6]和[C]：强化此牌。仅在未强化时可用。）\n你的单位获得[S]+1。如果我[已强化]，则改为让其获得[S]+2。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化"
+      ],
+      "impl": "装备效果已实装（进入装备区，支持[装配]/[强化]/主动技能）",
+      "thumb": "res://proto/thumbs/ven-018-166.jpg",
+      "image": "res://assets/cards/images/ven-018-166.png",
+      "name_zh": "怒火放大器",
+      "name_en": "Rage Amplifier",
+      "name_full": "怒火放大器 (Rage Amplifier)"
+    },
+    {
+      "id": "ven-011-166",
+      "name": "悬摆之刃",
+      "code": "VEN-011/166",
+      "types": [
+        "Gear"
+      ],
+      "card_type": "Gear",
+      "rarity": "uncommon",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 3,
+      "might": 1,
+      "power": 0,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "[装配][C]（支付[C]：将此牌贴附到你控制的一名单位上。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Equipment"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "装配"
+      ],
+      "impl": "装备效果已实装（进入装备区，支持[装配]/[强化]/主动技能）",
+      "thumb": "res://proto/thumbs/ven-011-166.jpg",
+      "image": "res://assets/cards/images/ven-011-166.png",
+      "name_zh": "悬摆之刃",
+      "name_en": "Pendulum Blade",
+      "name_full": "悬摆之刃 (Pendulum Blade)"
+    },
+    {
+      "id": "ven-028-166",
+      "name": "悲悯见证者",
+      "code": "VEN-028/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 2,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "当我参与的战斗结束时，强化我。（如果我未被强化，则变为已强化状态。）\n[已强化][>] 我获得[S]+2。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Fae",
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "已强化"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-028-166.jpg",
+      "image": "res://assets/cards/images/ven-028-166.png",
+      "name_zh": "悲悯见证者",
+      "name_en": "Mournful Witness",
+      "name_full": "悲悯见证者 (Mournful Witness)"
+    },
+    {
+      "id": "ven-052-166",
+      "name": "惑心转意",
+      "code": "VEN-052/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "common",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 1,
+      "might": 0,
+      "power": 1,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）\n选择一个效果 —\n- 让一名友方单位返回其所属的手牌。\n- 给予一名敌方单位在本回合内[S]-2。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "反应"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-052-166.jpg",
+      "image": "res://assets/cards/images/ven-052-166.png",
+      "name_zh": "惑心转意",
+      "name_en": "Mesmerize",
+      "name_full": "惑心转意 (Mesmerize)"
+    },
+    {
+      "id": "ven-170-166",
+      "name": "慎",
+      "code": "VEN-170/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 5,
+      "might": 6,
+      "power": 1,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "当我据守一处战场时，如果你在此处控制的其他单位有且仅有一个，则抽一张牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shen"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-170-166.jpg",
+      "image": "res://assets/cards/images/ven-170-166.png",
+      "name_zh": "慎",
+      "name_en": "Shen, Scourge of Shadows",
+      "name_full": "慎 (Shen, Scourge of Shadows)"
+    },
+    {
+      "id": "ven-117-166",
+      "name": "慎的弟子",
+      "code": "VEN-117/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 1,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "[待命]（支付[A]正面朝下放置此牌，之后可支付[0]将其当作反应牌打出。）\n如果我所在的战场上受你控制的其他单位有且仅有一个，则我获得[坚守3]。（如果我是防守方，则[S]+3。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "待命",
+        "坚守3"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-117-166.jpg",
+      "image": "res://assets/cards/images/ven-117-166.png",
+      "name_zh": "慎的弟子",
+      "name_en": "Disciple of Shen",
+      "name_full": "慎的弟子 (Disciple of Shen)"
+    },
+    {
+      "id": "ven-140-166",
+      "name": "我流奥义！隼舞",
+      "code": "VEN-140/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "epic",
+      "domains": [
+        "fury",
+        "calm"
+      ],
+      "domain_colors": [
+        "#D9483E",
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "炽烈",
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 1,
+      "might": 0,
+      "power": 1,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "对战场上最多一名敌方单位造成2点伤害，然后移动一名友方单位。\n[流转][3][A]（你可以选择支付此牌的流转费用，以此将其从你的废牌堆中打出。然后将其放逐。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Akali"
+      ],
+      "super_types": [
+        "Signature"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "流转"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-140-166.jpg",
+      "image": "res://assets/cards/images/ven-140-166.png",
+      "name_zh": "我流奥义！隼舞",
+      "name_en": "Shuriken Flip",
+      "name_full": "我流奥义！隼舞 (Shuriken Flip)"
+    },
+    {
+      "id": "ven-031-166",
+      "name": "我流奥义！霞阵",
+      "code": "VEN-031/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "common",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 1,
+      "might": 0,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "给予一名友方单位在本回合内[S]+1。其在本回合内无法被敌方法术和技能选作目标。\n[流转][2]（你可以选择支付此牌的流转费用，以此将其从你的废牌堆中打出。然后将其放逐。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "流转"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-031-166.jpg",
+      "image": "res://assets/cards/images/ven-031-166.png",
+      "name_zh": "我流奥义！霞阵",
+      "name_en": "Twilight Shroud",
+      "name_full": "我流奥义！霞阵 (Twilight Shroud)"
+    },
+    {
+      "id": "ven-026-166",
+      "name": "战地乐团",
+      "code": "VEN-026/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 3,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "当你打出我时，给予一名单位在本回合内[S]+3。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-026-166.jpg",
+      "image": "res://assets/cards/images/ven-026-166.png",
+      "name_zh": "战地乐团",
+      "name_en": "Field Musicians",
+      "name_full": "战地乐团 (Field Musicians)"
+    },
+    {
+      "id": "ven-045-166",
+      "name": "抑制之盔",
+      "code": "VEN-045/166",
+      "types": [
+        "Gear"
+      ],
+      "card_type": "Gear",
+      "rarity": "epic",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 0,
+      "power": 1,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "[强化][4][C]（支付[4]和[C]：强化此牌。仅在未强化时可用。）\n对手的法术费用增加[1]。如果此牌[已强化]，则改为对手的法术费用增加[1]和[A]。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化"
+      ],
+      "impl": "装备效果已实装（进入装备区，支持[装配]/[强化]/主动技能）",
+      "thumb": "res://proto/thumbs/ven-045-166.jpg",
+      "image": "res://assets/cards/images/ven-045-166.png",
+      "name_zh": "抑制之盔",
+      "name_en": "Helm of Suppression",
+      "name_full": "抑制之盔 (Helm of Suppression)"
+    },
+    {
+      "id": "ven-104-166",
+      "name": "披尾女族长",
+      "code": "VEN-104/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 4,
+      "might": 4,
+      "power": 0,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "[强化][2][C]（支付[2]和[C]：强化我。仅在未强化时可用。）\n当我变为[已强化]时，你可以选择从你的废牌堆中选择一名法力费用不高于[3]且符能费用不高于[A]的单位。将其打出到你的基地，无视其费用。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-104-166.jpg",
+      "image": "res://assets/cards/images/ven-104-166.png",
+      "name_zh": "披尾女族长",
+      "name_en": "Tail-Cloaked Matriarch",
+      "name_full": "披尾女族长 (Tail-Cloaked Matriarch)"
+    },
+    {
+      "id": "ven-sp6-006",
+      "name": "拉克丝",
+      "code": "VEN-SP6/006",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 2,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "[T]：[反应] — [获得][2]。此法力仅能用于打出法术。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Lux"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "反应",
+        "获得"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-sp6-006.jpg",
+      "image": "res://assets/cards/images/ven-sp6-006.png",
+      "name_zh": "拉克丝",
+      "name_en": "Lux, Crownguard",
+      "name_full": "拉克丝 (Lux, Crownguard)"
+    },
+    {
+      "id": "ven-102-166",
+      "name": "拉文布鲁姆级长",
+      "code": "VEN-102/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 3,
+      "might": 3,
+      "power": 0,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "当一名对手打出一件装备时，你可以选择放逐我，以此放逐该装备。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Noxus"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-102-166.jpg",
+      "image": "res://assets/cards/images/ven-102-166.png",
+      "name_zh": "拉文布鲁姆级长",
+      "name_en": "Ravenbloom Prefect",
+      "name_full": "拉文布鲁姆级长 (Ravenbloom Prefect)"
+    },
+    {
+      "id": "ven-007-166",
+      "name": "拳拳魄罗",
+      "code": "VEN-007/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 2,
+      "might": 2,
+      "power": 0,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "[强化] — 弃置一张手牌（支付此费用：强化我。仅在未强化时可用。）\n[已强化][>] 我获得[S]+1。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Poro",
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-007-166.jpg",
+      "image": "res://assets/cards/images/ven-007-166.png",
+      "name_zh": "拳拳魄罗",
+      "name_en": "Punching Poro",
+      "name_full": "拳拳魄罗 (Punching Poro)"
+    },
+    {
+      "id": "ven-058-166",
+      "name": "散装机械魄罗",
+      "code": "VEN-058/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 2,
+      "power": 0,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "（我以休眠状态进场。）\n当你打出我时，如果你控制着不少于三件其他装备，则抽一张牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Mech",
+        "Poro",
+        "Piltover"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-058-166.jpg",
+      "image": "res://assets/cards/images/ven-058-166.png",
+      "name_zh": "散装机械魄罗",
+      "name_en": "Patched Porobot",
+      "name_full": "散装机械魄罗 (Patched Porobot)"
+    },
+    {
+      "id": "ven-173-166",
+      "name": "斯维因",
+      "code": "VEN-173/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 6,
+      "might": 6,
+      "power": 1,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "[预知]\n当我征服一处战场时，如果你在本回合内打出了一名非指示物单位、一件非指示物装备和一个法术，则你获得1分。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Swain"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "预知"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-173-166.jpg",
+      "image": "res://assets/cards/images/ven-173-166.png",
+      "name_zh": "斯维因",
+      "name_en": "Swain, Visionary",
+      "name_full": "斯维因 (Swain, Visionary)"
+    },
+    {
+      "id": "ven-002-166",
+      "name": "旋风剑客",
+      "code": "VEN-002/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 4,
+      "might": 4,
+      "power": 0,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "每回合首次，当我移动时，选择一名玩家。该玩家[燃烧1]。（该玩家将其主牌堆顶部的一张牌放入其废牌堆。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Yordle",
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "燃烧1"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-002-166.jpg",
+      "image": "res://assets/cards/images/ven-002-166.png",
+      "name_zh": "旋风剑客",
+      "name_en": "Blade Twirler",
+      "name_full": "旋风剑客 (Blade Twirler)"
+    },
+    {
+      "id": "ven-099-166",
+      "name": "旋风武者",
+      "code": "VEN-099/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 3,
+      "might": 3,
+      "power": 0,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "[待命]（支付[A]正面朝下放置此牌，之后可支付[0]将其当作反应牌打出。）\n当你将我从正面朝下的状态打出时，你可以选择强化此处的一个物体。在回合结束时，解除其强化。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Yordle",
+        "Bandle City"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "待命"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-099-166.jpg",
+      "image": "res://assets/cards/images/ven-099-166.png",
+      "name_zh": "旋风武者",
+      "name_en": "Tornado Warrior",
+      "name_full": "旋风武者 (Tornado Warrior)"
+    },
+    {
+      "id": "ven-022-166",
+      "name": "无尽秘藏",
+      "code": "VEN-022/166",
+      "types": [
+        "Gear"
+      ],
+      "card_type": "Gear",
+      "rarity": "epic",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 5,
+      "might": 0,
+      "power": 1,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "当你打出此牌时，放逐你的手牌和废牌堆里的卡牌，然后[燃烧7]。\n跳过你的抽牌阶段。\n你可以选择从你的废牌堆中打出卡牌。\n如果一张卡牌将从除你的主牌堆以外的任何位置进入你的废牌堆，则改为将其放逐。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "燃烧7"
+      ],
+      "impl": "装备效果已实装（进入装备区，支持[装配]/[强化]/主动技能）",
+      "thumb": "res://proto/thumbs/ven-022-166.jpg",
+      "image": "res://assets/cards/images/ven-022-166.png",
+      "name_zh": "无尽秘藏",
+      "name_en": "Endless Riches",
+      "name_full": "无尽秘藏 (Endless Riches)"
+    },
+    {
+      "id": "ven-008-166",
+      "name": "无情打击",
+      "code": "VEN-008/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "common",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 3,
+      "might": 0,
+      "power": 0,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n你可以选择弃置一张手牌，作为打出此牌的额外费用。\n对战场上的一名单位造成3点伤害。如果你支付了该额外费用，则改为对其造成5点伤害。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "迅捷"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-008-166.jpg",
+      "image": "res://assets/cards/images/ven-008-166.png",
+      "name_zh": "无情打击",
+      "name_en": "Ruthless Strike",
+      "name_full": "无情打击 (Ruthless Strike)"
+    },
+    {
+      "id": "ven-030-166",
+      "name": "无情苦修者",
+      "code": "VEN-030/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 3,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "[强化][3]（支付[3]：强化我。仅在未强化时可用。）\n[已强化][>] 我获得[法盾]和[坚守3]。（对手必须支付[A]才能将我选作法术或技能的目标。如果我是防守方，则[S]+3。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化",
+        "法盾",
+        "坚守3"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-030-166.jpg",
+      "image": "res://assets/cards/images/ven-030-166.png",
+      "name_zh": "无情苦修者",
+      "name_en": "Serene Ascetic",
+      "name_full": "无情苦修者 (Serene Ascetic)"
+    },
+    {
+      "id": "ven-066-166",
+      "name": "时空裂隙",
+      "code": "VEN-066/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "rare",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 0,
+      "power": 1,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "[待命]（支付[A]正面朝下放置此牌，之后可支付[0]将其当作反应牌打出。）\n放逐一名单位，然后让其拥有者将其打出到同一位置，无视其费用。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "待命"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-066-166.jpg",
+      "image": "res://assets/cards/images/ven-066-166.png",
+      "name_zh": "时空裂隙",
+      "name_en": "Temporal Breach",
+      "name_full": "时空裂隙 (Temporal Breach)"
+    },
+    {
+      "id": "ven-044-166",
+      "name": "星界灵鹭",
+      "code": "VEN-044/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "epic",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 7,
+      "might": 7,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "当你打出每回合你的首张卡牌时，如果我位于战场上，则你在本回合内打出的下一张卡牌的费用减少[2]和[A][A]。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Bird",
+        "Mount Targon"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-044-166.jpg",
+      "image": "res://assets/cards/images/ven-044-166.png",
+      "description": "当你打出每回合你的首张卡牌时，如果我位于战场上，则你在本回合内打出的下一张卡牌的费用减少[2]和[A][A]。",
+      "name_zh": "星界灵鹭",
+      "name_en": "Astral Heron",
+      "name_full": "星界灵鹭 (Astral Heron)"
+    },
+    {
+      "id": "ven-181-166",
+      "name": "普朗克",
+      "code": "VEN-181/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 6,
+      "might": 6,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "[强化] [C][C]（支付[C][C]：强化我。仅在未强化时可用。）[已强化][>] 如果一个将我选作目标的法术或技能将眩晕我、或给予我-[S]、或把我送回手牌，则改为给予我在本回合内[S]+3。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Gangplank"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-181-166.jpg",
+      "image": "res://assets/cards/images/ven-181-166.png",
+      "name_zh": "普朗克",
+      "name_en": "Gangplank, Naval",
+      "name_full": "普朗克 (Gangplank, Naval)"
+    },
+    {
+      "id": "ven-014-166",
+      "name": "暗影之魔",
+      "code": "VEN-014/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 2,
+      "might": 2,
+      "power": 0,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "[强化][2][C]（支付[2]和[C]：强化我。仅在未强化时可用。）\n[已强化][>] 我获得[强攻3]。（如果我是进攻方，则[S]+3。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化",
+        "强攻3"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-014-166.jpg",
+      "image": "res://assets/cards/images/ven-014-166.png",
+      "name_zh": "暗影之魔",
+      "name_en": "Shadow Fiend",
+      "name_full": "暗影之魔 (Shadow Fiend)"
+    },
+    {
+      "id": "ven-013-166",
+      "name": "暗影刺客",
+      "code": "VEN-013/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 5,
+      "might": 5,
+      "power": 0,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "如果你的废牌堆中有一张和我同名的卡牌，则我以活跃状态进场。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-013-166.jpg",
+      "image": "res://assets/cards/images/ven-013-166.png",
+      "name_zh": "暗影刺客",
+      "name_en": "Shadow Assassin",
+      "name_full": "暗影刺客 (Shadow Assassin)"
+    },
+    {
+      "id": "ven-020-166",
+      "name": "暮光狂舞者",
+      "code": "VEN-020/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "rare",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 3,
+      "might": 3,
+      "power": 0,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "当我进攻时，让另一名友方单位变为活跃状态。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-020-166.jpg",
+      "image": "res://assets/cards/images/ven-020-166.png",
+      "name_zh": "暮光狂舞者",
+      "name_en": "Twilight Reveler",
+      "name_full": "暮光狂舞者 (Twilight Reveler)"
+    },
+    {
+      "id": "ven-015-166",
+      "name": "暴怒箴言",
+      "code": "VEN-015/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "rare",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 1,
+      "might": 0,
+      "power": 1,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n此牌无法被无效化。\n对一名具有翠意（[G]）特性的敌方单位造成4点伤害。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "迅捷"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-015-166.jpg",
+      "image": "res://assets/cards/images/ven-015-166.png",
+      "name_zh": "暴怒箴言",
+      "name_en": "Decree of Rage",
+      "name_full": "暴怒箴言 (Decree of Rage)"
+    },
+    {
+      "id": "ven-083-166",
+      "name": "暴走",
+      "code": "VEN-083/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "uncommon",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 0,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "打出此牌时，你可以选择支付[C]作为额外费用。\n选择一名友方单位和一名敌方单位。如果你支付了该额外费用，则给予该友方单位在本回合内[S]+2。这两名单位相互以自身战力给对方造成伤害。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-083-166.jpg",
+      "image": "res://assets/cards/images/ven-083-166.png",
+      "name_zh": "暴走",
+      "name_en": "Rampage",
+      "name_full": "暴走 (Rampage)"
+    },
+    {
+      "id": "ven-090-166",
+      "name": "末日决斗",
+      "code": "VEN-090/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "epic",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 8,
+      "might": 0,
+      "power": 3,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "每名玩家选择一个受自己控制的单位。摧毁其余的单位。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-090-166.jpg",
+      "image": "res://assets/cards/images/ven-090-166.png",
+      "name_zh": "末日决斗",
+      "name_en": "Cataclysmic Duel",
+      "name_full": "末日决斗 (Cataclysmic Duel)"
+    },
+    {
+      "id": "ven-027-166",
+      "name": "杠锤",
+      "code": "VEN-027/166",
+      "types": [
+        "Gear"
+      ],
+      "card_type": "Gear",
+      "rarity": "common",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 1,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "[装配][C]（支付[C]：将此牌贴附到你控制的一名单位上。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Equipment"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "装配"
+      ],
+      "impl": "装备效果已实装（进入装备区，支持[装配]/[强化]/主动技能）",
+      "thumb": "res://proto/thumbs/ven-027-166.jpg",
+      "image": "res://assets/cards/images/ven-027-166.png",
+      "name_zh": "杠锤",
+      "name_en": "Hand Hammer",
+      "name_full": "杠锤 (Hand Hammer)"
+    },
+    {
+      "id": "ven-175-166",
+      "name": "杰斯",
+      "code": "VEN-175/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 4,
+      "power": 0,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "当你打出我时，你可以选择摧毁一件友方装备。若如此做，则在本回合内，你可以选择从手牌中打出一件法力费用不高于[7]的装备，无视其法力费用（仍需支付所有符能费用）。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Jayce",
+        "Piltover"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-175-166.jpg",
+      "image": "res://assets/cards/images/ven-175-166.png",
+      "name_zh": "杰斯",
+      "name_en": "Jayce, Man of Progress",
+      "name_full": "杰斯 (Jayce, Man of Progress)"
+    },
+    {
+      "id": "ven-003-166",
+      "name": "极寒脆化",
+      "code": "VEN-003/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "common",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 2,
+      "might": 0,
+      "power": 1,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "摧毁一件装备。\n[流转][4][C]（你可以选择支付此牌的流转费用，以此将其从你的废牌堆中打出。然后将其放逐。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "流转"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-003-166.jpg",
+      "image": "res://assets/cards/images/ven-003-166.png",
+      "name_zh": "极寒脆化",
+      "name_en": "Brittle Steel",
+      "name_full": "极寒脆化 (Brittle Steel)"
+    },
+    {
+      "id": "ven-078-166",
+      "name": "枯爪巴凯",
+      "code": "VEN-078/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 4,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "[强化] [1][A][A]（支付[1]和[A][A]：强化我。仅在未强化时可用。）\n[已强化][>] 我获得[S]+2。\n[已强化][>][>>][绝念][>] 召出两枚休眠的符文。（当我在已强化状态下被摧毁时，发动此效果。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shurima"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化",
+        "已强化",
+        "绝念"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-078-166.jpg",
+      "image": "res://assets/cards/images/ven-078-166.png",
+      "name_zh": "枯爪巴凯",
+      "name_en": "Baccai Witherclaw",
+      "name_full": "枯爪巴凯 (Baccai Witherclaw)"
+    },
+    {
+      "id": "ven-188-166",
+      "name": "梅尔",
+      "code": "VEN-188/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 5,
+      "might": 4,
+      "power": 0,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "[强化] — 弃置一张法术牌\n当我变为[已强化]时，放逐战场上一名不高于3[S]的敌方单位。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Mel"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-188-166.jpg",
+      "image": "res://assets/cards/images/ven-188-166.png",
+      "name_zh": "梅尔",
+      "name_en": "Mel, Defiant Soul",
+      "name_full": "梅尔 (Mel, Defiant Soul)"
+    },
+    {
+      "id": "ven-070-166",
+      "name": "残暴猎手",
+      "code": "VEN-070/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 4,
+      "power": 1,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "[强化][3]（支付[3]：强化我。仅在未强化时可用。）\n[已强化][>] 我获得[S]+2和[游走]。（我可以向其他战场进行移动。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Noxus"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": true,
+      "kw": [
+        "强化",
+        "已强化",
+        "游走"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-070-166.jpg",
+      "image": "res://assets/cards/images/ven-070-166.png",
+      "name_zh": "残暴猎手",
+      "name_en": "Brutal Hunter",
+      "name_full": "残暴猎手 (Brutal Hunter)"
+    },
+    {
+      "id": "ven-146-166",
+      "name": "汲魂痛击",
+      "code": "VEN-146/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "epic",
+      "domains": [
+        "calm",
+        "mind"
+      ],
+      "domain_colors": [
+        "#48A87A",
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "翠意",
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 0,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "对战场上的一名单位造成4点伤害。如果你控制的符文不少于七枚，则改为对其造成7点伤害。当该单位在本回合内被摧毁时，召出一枚休眠的符文。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Nasus"
+      ],
+      "super_types": [
+        "Signature"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-146-166.jpg",
+      "image": "res://assets/cards/images/ven-146-166.png",
+      "name_zh": "汲魂痛击",
+      "name_en": "Siphoning Strike",
+      "name_full": "汲魂痛击 (Siphoning Strike)"
+    },
+    {
+      "id": "ven-004-166",
+      "name": "沙丘冲浪者",
+      "code": "VEN-004/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 3,
+      "might": 3,
+      "power": 0,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "你在此处的战斗伤害分配无视[壁垒]。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shurima"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "壁垒"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-004-166.jpg",
+      "image": "res://assets/cards/images/ven-004-166.png",
+      "name_zh": "沙丘冲浪者",
+      "name_en": "Dune Surfer",
+      "name_full": "沙丘冲浪者 (Dune Surfer)"
+    },
+    {
+      "id": "ven-061-166",
+      "name": "洞察箴言",
+      "code": "VEN-061/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "rare",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 1,
+      "might": 0,
+      "power": 0,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）\n支付此法术的费用时，无视[法盾]。\n给予一名具有摧破（[O]）特性的敌方单位在本回合内[S]-5。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "反应",
+        "法盾"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-061-166.jpg",
+      "image": "res://assets/cards/images/ven-061-166.png",
+      "name_zh": "洞察箴言",
+      "name_en": "Decree of Insight",
+      "name_full": "洞察箴言 (Decree of Insight)"
+    },
+    {
+      "id": "ven-087-166",
+      "name": "海克斯圆盘",
+      "code": "VEN-087/166",
+      "types": [
+        "Gear"
+      ],
+      "card_type": "Gear",
+      "rarity": "rare",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 0,
+      "power": 1,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "[强化] — [T]（支付此费用：强化此牌。仅在未强化时可用。）\n解除此牌的强化，支付[1]，[T]：打出一名3[S]的“机器人”到你的基地。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化"
+      ],
+      "impl": "装备效果已实装（进入装备区，支持[装配]/[强化]/主动技能）",
+      "thumb": "res://proto/thumbs/ven-087-166.jpg",
+      "image": "res://assets/cards/images/ven-087-166.png",
+      "name_zh": "海克斯圆盘",
+      "name_en": "Hextech Disc",
+      "name_full": "海克斯圆盘 (Hextech Disc)"
+    },
+    {
+      "id": "ven-062-166",
+      "name": "海克斯方程式",
+      "code": "VEN-062/166",
+      "types": [
+        "Gear"
+      ],
+      "card_type": "Gear",
+      "rarity": "rare",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 0,
+      "power": 0,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "此牌以休眠状态进场。\n[T]：强化另一件装备。（如果其未被强化，则变为已强化状态。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "装备效果已实装（进入装备区，支持[装配]/[强化]/主动技能）",
+      "thumb": "res://proto/thumbs/ven-062-166.jpg",
+      "image": "res://assets/cards/images/ven-062-166.png",
+      "name_zh": "海克斯方程式",
+      "name_en": "Hextech Formula",
+      "name_full": "海克斯方程式 (Hextech Formula)"
+    },
+    {
+      "id": "ven-115-166",
+      "name": "海洋亚龙",
+      "code": "VEN-115/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "epic",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 8,
+      "might": 7,
+      "power": 2,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "你可以选择将我打出到一处开放的战场。\n当你打出我时，你可以选择让一名非“龙”属性的单位返回其所属的手牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Dragon",
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-115-166.jpg",
+      "image": "res://assets/cards/images/ven-115-166.png",
+      "name_zh": "海洋亚龙",
+      "name_en": "Ocean Drake",
+      "name_full": "海洋亚龙 (Ocean Drake)"
+    },
+    {
+      "id": "ven-049-166",
+      "name": "深水打捞",
+      "code": "VEN-049/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "common",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 0,
+      "power": 0,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "抽一张牌。\n[流转][2]（你可以选择支付此牌的流转费用，以此将其从你的废牌堆中打出。然后将其放逐。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "流转"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-049-166.jpg",
+      "image": "res://assets/cards/images/ven-049-166.png",
+      "name_zh": "深水打捞",
+      "name_en": "Dredge Up",
+      "name_full": "深水打捞 (Dredge Up)"
+    },
+    {
+      "id": "ven-072-166",
+      "name": "深沉咆哮",
+      "code": "VEN-072/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "common",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 0,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n给予一名单位在本回合内[S]+2。如果该单位[已强化]，则改为给予其在本回合内[S]+4。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "迅捷",
+        "已强化"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-072-166.jpg",
+      "image": "res://assets/cards/images/ven-072-166.png",
+      "name_zh": "深沉咆哮",
+      "name_en": "Guttural Roar",
+      "name_full": "深沉咆哮 (Guttural Roar)"
+    },
+    {
+      "id": "ven-100-166",
+      "name": "深渊之触",
+      "code": "VEN-100/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "common",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 3,
+      "might": 0,
+      "power": 0,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "打出两名具有“比尔吉沃特”属性的1[S]“触手”。\n[流转][3]（你可以选择支付此牌的流转费用，以此将其从你的废牌堆中打出。然后将其放逐。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "流转"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-100-166.jpg",
+      "image": "res://assets/cards/images/ven-100-166.png",
+      "name_zh": "深渊之触",
+      "name_en": "Up from the Deep",
+      "name_full": "深渊之触 (Up from the Deep)"
+    },
+    {
+      "id": "ven-152-166",
+      "name": "灵魂折镜",
+      "code": "VEN-152/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "epic",
+      "domains": [
+        "mind",
+        "chaos"
+      ],
+      "domain_colors": [
+        "#3E9BE0",
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "灵光",
+        "混沌"
+      ],
+      "legal": false,
+      "energy": 1,
+      "might": 0,
+      "power": 1,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）\n选择一个法力费用不高于[4]的法术。你可以选择支付[A]。若如此做，则你获得此法术的控制权，你可以选择为其做出新的选择。否则将其无效化。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Mel"
+      ],
+      "super_types": [
+        "Signature"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "反应"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-152-166.jpg",
+      "image": "res://assets/cards/images/ven-152-166.png",
+      "name_zh": "灵魂折镜",
+      "name_en": "Rebuttal",
+      "name_full": "灵魂折镜 (Rebuttal)"
+    },
+    {
+      "id": "ven-122-166",
+      "name": "烈阳之鹰",
+      "code": "VEN-122/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 3,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "[强化][2]（支付[2]：强化我。仅在未强化时可用。）\n[已强化][>] 我获得[S]+1和[法盾2]。（对手必须支付[A][A]才能将我选作法术或技能的目标。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Bird",
+        "Mount Targon"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化",
+        "法盾2"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-122-166.jpg",
+      "image": "res://assets/cards/images/ven-122-166.png",
+      "name_zh": "烈阳之鹰",
+      "name_en": "Solari Sunhawk",
+      "name_full": "烈阳之鹰 (Solari Sunhawk)"
+    },
+    {
+      "id": "ven-071-166",
+      "name": "焦躁的猫咪",
+      "code": "VEN-071/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 6,
+      "might": 5,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "当我变为活跃状态时，给予我在本回合内[S]+2。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Cat",
+        "Piltover"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-071-166.jpg",
+      "image": "res://assets/cards/images/ven-071-166.png",
+      "name_zh": "焦躁的猫咪",
+      "name_en": "Fretful Feline",
+      "name_full": "焦躁的猫咪 (Fretful Feline)"
+    },
+    {
+      "id": "ven-081-166",
+      "name": "狂袭",
+      "code": "VEN-081/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "uncommon",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 0,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "给予一名单位在本回合内[S]+6。\n[流转][4]（你可以选择支付此牌的流转费用，以此将其从你的废牌堆中打出。然后将其放逐。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "流转"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-081-166.jpg",
+      "image": "res://assets/cards/images/ven-081-166.png",
+      "name_zh": "狂袭",
+      "name_en": "Onslaught",
+      "name_full": "狂袭 (Onslaught)"
+    },
+    {
+      "id": "ven-089-166",
+      "name": "狂野钩爪",
+      "code": "VEN-089/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "rare",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 7,
+      "might": 0,
+      "power": 1,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "查看你主牌堆顶部的五张牌。你可以选择从中放逐一个单位或装备，将其法力费用减少[5]后打出。回收其余的卡牌。然后你可以选择进行一次：强化该牌。（如果其未被强化，则变为已强化状态。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-089-166.jpg",
+      "image": "res://assets/cards/images/ven-089-166.png",
+      "name_zh": "狂野钩爪",
+      "name_en": "Wild Claw",
+      "name_full": "狂野钩爪 (Wild Claw)"
+    },
+    {
+      "id": "ven-sp4-006",
+      "name": "瑟提",
+      "code": "VEN-SP4/006",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 5,
+      "might": 4,
+      "power": 1,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "当你打出我时，或当我征服一处战场时，给予我增益。\n消耗我的增益：给予我在本回合内[S]+4。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Sett"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-sp4-006.jpg",
+      "image": "res://assets/cards/images/ven-sp4-006.png",
+      "name_zh": "瑟提",
+      "name_en": "Sett, Brawler",
+      "name_full": "瑟提 (Sett, Brawler)"
+    },
+    {
+      "id": "ven-067-166",
+      "name": "瓶中星海",
+      "code": "VEN-067/166",
+      "types": [
+        "Gear"
+      ],
+      "card_type": "Gear",
+      "rarity": "epic",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 10,
+      "might": 0,
+      "power": 2,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "在你的主阶段开始时，你可以选择摧毁另外三个友方单位或装备，以此获得1分。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "装备效果已实装（进入装备区，支持[装配]/[强化]/主动技能）",
+      "thumb": "res://proto/thumbs/ven-067-166.jpg",
+      "image": "res://assets/cards/images/ven-067-166.png",
+      "name_zh": "瓶中星海",
+      "name_en": "Bottled Constellation",
+      "name_full": "瓶中星海 (Bottled Constellation)"
+    },
+    {
+      "id": "ven-059-166",
+      "name": "电能震荡",
+      "code": "VEN-059/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "uncommon",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 0,
+      "power": 1,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n如果你控制着[已强化]的物体，则此牌的费用减少[2]。\n对战场上的一名单位造成4点伤害，",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "迅捷",
+        "已强化"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-059-166.jpg",
+      "image": "res://assets/cards/images/ven-059-166.png",
+      "name_zh": "电能震荡",
+      "name_en": "Shock Blast",
+      "name_full": "电能震荡 (Shock Blast)"
+    },
+    {
+      "id": "ven-037-166",
+      "name": "盗墓贼芭芭拉",
+      "code": "VEN-037/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 4,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "当你打出我时，如果你控制的符文不少于七枚，则选择一件敌方装备。如果该装备[已强化]，则解除其强化。否则将其摧毁。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shurima"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "已强化"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-037-166.jpg",
+      "image": "res://assets/cards/images/ven-037-166.png",
+      "name_zh": "盗墓贼芭芭拉",
+      "name_en": "Tomb-Raider Barbara",
+      "name_full": "盗墓贼芭芭拉 (Tomb-Raider Barbara)"
+    },
+    {
+      "id": "ven-036-166",
+      "name": "砂岩奇美拉",
+      "code": "VEN-036/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 7,
+      "might": 8,
+      "power": 2,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "如果我位于战场上，则所有玩家在其召出阶段开始时只能召出一枚符文。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shurima"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-036-166.jpg",
+      "image": "res://assets/cards/images/ven-036-166.png",
+      "name_zh": "砂岩奇美拉",
+      "name_en": "Sandstone Chimera",
+      "name_full": "砂岩奇美拉 (Sandstone Chimera)"
+    },
+    {
+      "id": "ven-129-166",
+      "name": "神圣守护者",
+      "code": "VEN-129/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 6,
+      "power": 1,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "除非我所在的战场上受你控制的其他单位有且仅有一个，否则我无法造成战斗伤害。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Fae",
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-129-166.jpg",
+      "image": "res://assets/cards/images/ven-129-166.png",
+      "name_zh": "神圣守护者",
+      "name_en": "Sacred Protector",
+      "name_full": "神圣守护者 (Sacred Protector)"
+    },
+    {
+      "id": "ven-144-166",
+      "name": "禁奥义！瞬狱影杀阵",
+      "code": "VEN-144/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "epic",
+      "domains": [
+        "fury",
+        "chaos"
+      ],
+      "domain_colors": [
+        "#D9483E",
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "炽烈",
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 2,
+      "might": 0,
+      "power": 1,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "[燃烧3]。（将你主牌堆顶部的三张牌放入你的废牌堆。）\n打出一名0[S]的“影分身”。（其具有“当我进攻时，你可以选择从你的废牌堆中放逐一名单位。若如此做，则给予我在本回合内[强攻4]。”）\n[流转][1][A][A]（你可以选择支付此牌的流转费用，以此将其从你的废牌堆中打出。然后将其放逐。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Zed"
+      ],
+      "super_types": [
+        "Signature"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "燃烧3",
+        "强攻4",
+        "流转"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-144-166.jpg",
+      "image": "res://assets/cards/images/ven-144-166.png",
+      "name_zh": "禁奥义！瞬狱影杀阵",
+      "name_en": "Death Mark",
+      "name_full": "禁奥义！瞬狱影杀阵 (Death Mark)"
+    },
+    {
+      "id": "ven-057-166",
+      "name": "秘密线人",
+      "code": "VEN-057/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 4,
+      "power": 1,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "[强化][3]（支付[3]：强化我。仅在未强化时可用。）\n[已强化][>] 当我移动时，抽一张牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Noxus"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-057-166.jpg",
+      "image": "res://assets/cards/images/ven-057-166.png",
+      "name_zh": "秘密线人",
+      "name_en": "Covert Informant",
+      "name_full": "秘密线人 (Covert Informant)"
+    },
+    {
+      "id": "ven-053-166",
+      "name": "章獭",
+      "code": "VEN-053/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 2,
+      "power": 0,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "如果一名玩家将在其第一或第二个回合期间通过征服或据守获得1分，则改为该玩家抽一张牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Bandle City"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-053-166.jpg",
+      "image": "res://assets/cards/images/ven-053-166.png",
+      "name_zh": "章獭",
+      "name_en": "Otterpus",
+      "name_full": "章獭 (Otterpus)"
+    },
+    {
+      "id": "ven-111-166",
+      "name": "米娜·捷足",
+      "code": "VEN-111/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "rare",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 6,
+      "might": 6,
+      "power": 1,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "当我移动到一处战场时，选择一个效果 —\n- 每名玩家各弃置一张手牌。\n- 每名玩家各抽一张牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-111-166.jpg",
+      "image": "res://assets/cards/images/ven-111-166.png",
+      "name_zh": "米娜·捷足",
+      "name_en": "Minah Swiftfoot",
+      "name_full": "米娜·捷足 (Minah Swiftfoot)"
+    },
+    {
+      "id": "ven-123-166",
+      "name": "织魂者",
+      "code": "VEN-123/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 3,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "[伏击]（你可以选择将我作为[反应]牌，打出到有己方单位的战场。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shadow Isles",
+        "Spider"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "伏击",
+        "反应"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-123-166.jpg",
+      "image": "res://assets/cards/images/ven-123-166.png",
+      "name_zh": "织魂者",
+      "name_en": "Soulspinner",
+      "name_full": "织魂者 (Soulspinner)"
+    },
+    {
+      "id": "ven-142-166",
+      "name": "终极统治",
+      "code": "VEN-142/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "epic",
+      "domains": [
+        "fury",
+        "body"
+      ],
+      "domain_colors": [
+        "#D9483E",
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "炽烈",
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 0,
+      "power": 0,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n在本回合内，让一名单位的战力翻倍，并给予其“[A][A]：让我变为活跃状态。”",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Renekton"
+      ],
+      "super_types": [
+        "Signature"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "迅捷"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-142-166.jpg",
+      "image": "res://assets/cards/images/ven-142-166.png",
+      "name_zh": "终极统治",
+      "name_en": "Dominus",
+      "name_full": "终极统治 (Dominus)"
+    },
+    {
+      "id": "ven-076-166",
+      "name": "维修专家",
+      "code": "VEN-076/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 3,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "我拥有等同于你控制装备数量的[强攻]数值。（如果我是进攻方，则每点强攻提供[S]+1。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Zaun"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强攻"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-076-166.jpg",
+      "image": "res://assets/cards/images/ven-076-166.png",
+      "name_zh": "维修专家",
+      "name_en": "Repair Specialist",
+      "name_full": "维修专家 (Repair Specialist)"
+    },
+    {
+      "id": "ven-176-166",
+      "name": "维克托",
+      "code": "VEN-176/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 3,
+      "power": 1,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "每当你在对手的回合内打出一张卡牌时，额外打出一名1[S]的“随从”到你的基地。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Viktor"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-176-166.jpg",
+      "image": "res://assets/cards/images/ven-176-166.png",
+      "name_zh": "维克托",
+      "name_en": "Viktor, Innovator",
+      "name_full": "维克托 (Viktor, Innovator)"
+    },
+    {
+      "id": "ven-006-166",
+      "name": "绿洲劫掠者",
+      "code": "VEN-006/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 4,
+      "might": 4,
+      "power": 0,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "在你的开始阶段开始时，如果你控制的符文数量少于任一对手，则给予我在本回合内[S]+2和[游走]。（我可以向其他战场进行移动。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shurima"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": true,
+      "kw": [
+        "游走"
+      ],
+      "impl": "数值生效；移速档生效；其余技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-006-166.jpg",
+      "image": "res://assets/cards/images/ven-006-166.png",
+      "name_zh": "绿洲劫掠者",
+      "name_en": "Oasis Raider",
+      "name_full": "绿洲劫掠者 (Oasis Raider)"
+    },
+    {
+      "id": "ven-029-166",
+      "name": "老老魄罗",
+      "code": "VEN-029/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 4,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "我无法在你的第一、第二或第三个回合中被打出。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Poro",
+        "Bandle City"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-029-166.jpg",
+      "image": "res://assets/cards/images/ven-029-166.png",
+      "name_zh": "老老魄罗",
+      "name_en": "Ol' Poro",
+      "name_full": "老老魄罗 (Ol' Poro)"
+    },
+    {
+      "id": "ven-124-166",
+      "name": "脱逃的灰背",
+      "code": "VEN-124/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 3,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "[强化] — 摧毁一名友方单位（支付此费用：强化我。仅在未强化时可用。）\n[已强化][>] 我获得[S]+2。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Noxus"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-124-166.jpg",
+      "image": "res://assets/cards/images/ven-124-166.png",
+      "name_zh": "脱逃的灰背",
+      "name_en": "Escaped Grayback",
+      "name_full": "脱逃的灰背 (Escaped Grayback)"
+    },
+    {
+      "id": "ven-091-166",
+      "name": "腐化巨龙",
+      "code": "VEN-091/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "epic",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 10,
+      "might": 10,
+      "power": 2,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "如果你的得分距离胜利得分超过3分，则我以活跃状态进场。\n当我进攻时，你可以选择将此处任意数量的战力不高于5[S]的敌方单位移动到其基地。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Dragon",
+        "Shadow Isles"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-091-166.jpg",
+      "image": "res://assets/cards/images/ven-091-166.png",
+      "name_zh": "腐化巨龙",
+      "name_en": "Corrupted Dragon",
+      "name_full": "腐化巨龙 (Corrupted Dragon)"
+    },
+    {
+      "id": "ven-174-166",
+      "name": "艾瑞莉娅",
+      "code": "VEN-174/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 5,
+      "might": 4,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "[法盾]\n当你选择我为目标、或让我变为活跃状态时，给予我在本回合内[S]+1。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Irelia",
+        "Ionia"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "法盾"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-174-166.jpg",
+      "image": "res://assets/cards/images/ven-174-166.png",
+      "name_zh": "艾瑞莉娅",
+      "name_en": "Irelia, Fervent",
+      "name_full": "艾瑞莉娅 (Irelia, Fervent)"
+    },
+    {
+      "id": "ven-121-166",
+      "name": "草包队长",
+      "code": "VEN-121/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 3,
+      "power": 1,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "当你打出另一名单位时，给予我在本回合内[S]+2。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-121-166.jpg",
+      "image": "res://assets/cards/images/ven-121-166.png",
+      "name_zh": "草包队长",
+      "name_en": "Reluctant Leader",
+      "name_full": "草包队长 (Reluctant Leader)"
+    },
+    {
+      "id": "ven-186-166",
+      "name": "莫甘娜",
+      "code": "VEN-186/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 5,
+      "might": 5,
+      "power": 1,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "[伏击]\n当你打出我时，对一名单位造成伤害，其数量等同于该单位上已标记的伤害数值。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Morgana"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "伏击"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-186-166.jpg",
+      "image": "res://assets/cards/images/ven-186-166.png",
+      "name_zh": "莫甘娜",
+      "name_en": "Morgana, Vindictive",
+      "name_full": "莫甘娜 (Morgana, Vindictive)"
+    },
+    {
+      "id": "ven-167-166",
+      "name": "蔚",
+      "code": "VEN-167/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 2,
+      "might": 3,
+      "power": 1,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "[游走]（我可以向其他战场进行移动。）\n从你的废牌堆回收一张卡牌：给予我在本回合内 [S]+1。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Vi"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": true,
+      "kw": [
+        "游走"
+      ],
+      "impl": "数值生效；移速档生效；其余技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-167-166.jpg",
+      "image": "res://assets/cards/images/ven-167-166.png",
+      "name_zh": "蔚",
+      "name_en": "Vi, Destructive",
+      "name_full": "蔚 (Vi, Destructive)"
+    },
+    {
+      "id": "ven-184-166",
+      "name": "蕾欧娜",
+      "code": "VEN-184/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 4,
+      "power": 1,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "[坚守]\n当我进攻时，眩晕此处的一名敌方单位。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Leona"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "坚守"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-184-166.jpg",
+      "image": "res://assets/cards/images/ven-184-166.png",
+      "name_zh": "蕾欧娜",
+      "name_en": "Leona, Determined",
+      "name_full": "蕾欧娜 (Leona, Determined)"
+    },
+    {
+      "id": "ven-016-166",
+      "name": "蚀影巨龙",
+      "code": "VEN-016/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "rare",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 8,
+      "might": 8,
+      "power": 0,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "[急速]（你可以选择额外支付[1]和[C]，让我以活跃状态进场。）\n当我移动时，如果你控制的符文数量不超过四枚，则抽一张牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Dragon",
+        "Mount Targon"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "急速"
+      ],
+      "impl": "数值生效；移速档生效；其余技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-016-166.jpg",
+      "image": "res://assets/cards/images/ven-016-166.png",
+      "name_zh": "蚀影巨龙",
+      "name_en": "Eclipse Dragon",
+      "name_full": "蚀影巨龙 (Eclipse Dragon)"
+    },
+    {
+      "id": "ven-010-166",
+      "name": "蚀骨诅咒",
+      "code": "VEN-010/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "uncommon",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 2,
+      "might": 0,
+      "power": 0,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n对战场上的一名单位造成2点伤害。你的废牌堆中每有一张此牌的同名卡牌，此牌便造成1点额外伤害。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "迅捷"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-010-166.jpg",
+      "image": "res://assets/cards/images/ven-010-166.png",
+      "name_zh": "蚀骨诅咒",
+      "name_en": "Consuming Curse",
+      "name_full": "蚀骨诅咒 (Consuming Curse)"
+    },
+    {
+      "id": "ven-127-166",
+      "name": "血戮",
+      "code": "VEN-127/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "common",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 0,
+      "power": 1,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "选择一名单位。如果该单位[已强化]，则解除其强化。然后如果其战力不高于3[S]，则将其摧毁。\n[流转][4][C][C]（你可以选择支付此牌的流转费用，以此将其从你的废牌堆中打出。然后将其放逐。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "已强化",
+        "流转"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-127-166.jpg",
+      "image": "res://assets/cards/images/ven-127-166.png",
+      "name_zh": "血戮",
+      "name_en": "Lacerate",
+      "name_full": "血戮 (Lacerate)"
+    },
+    {
+      "id": "ven-012-166",
+      "name": "表里杀缭乱",
+      "code": "VEN-012/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "uncommon",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 3,
+      "might": 0,
+      "power": 1,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "让一名单位变为活跃状态，并给予其在本回合内[强攻3]。（如果其为进攻方，则[S]+3。）\n[流转][3][C]（你可以选择支付此牌的流转费用，以此将其从你的废牌堆中打出。然后将其放逐。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强攻3",
+        "流转"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-012-166.jpg",
+      "image": "res://assets/cards/images/ven-012-166.png",
+      "name_zh": "表里杀缭乱",
+      "name_en": "Perfect Execution",
+      "name_full": "表里杀缭乱 (Perfect Execution)"
+    },
+    {
+      "id": "ven-047-166",
+      "name": "见习法师",
+      "code": "VEN-047/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 3,
+      "power": 0,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "[强化][2]（支付[2]：强化我。仅在未强化时可用。）\n当我变为[已强化]时，进行[洞察2]。（查看你主牌堆顶部的两张牌。你可以将其中任意卡牌回收，并将其余的卡牌按任意顺序放回原处。）\n[已强化][>] 我获得[S]+1。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Bilgewater"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化",
+        "洞察2",
+        "已强化"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-047-166.jpg",
+      "image": "res://assets/cards/images/ven-047-166.png",
+      "name_zh": "见习法师",
+      "name_en": "Apprentice Mage",
+      "name_full": "见习法师 (Apprentice Mage)"
+    },
+    {
+      "id": "ven-098-166",
+      "name": "观星者",
+      "code": "VEN-098/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 5,
+      "might": 4,
+      "power": 0,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "你从你的废牌堆中打出的[流转]法术费用减少[2]，不得低于[1]。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Mount Targon"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "流转"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-098-166.jpg",
+      "image": "res://assets/cards/images/ven-098-166.png",
+      "name_zh": "观星者",
+      "name_en": "Stargazer",
+      "name_full": "观星者 (Stargazer)"
+    },
+    {
+      "id": "ven-128-166",
+      "name": "诺克萨斯使节",
+      "code": "VEN-128/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 2,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "[强化] [1][C]（支付[1]和[C]：强化我。仅在未强化时可用。）\n[已强化][>][>>][绝念][>] 打出两名1[S]的“随从”到你的基地。（当我在已强化状态下被摧毁时，发动此效果。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Noxus"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化",
+        "绝念"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-128-166.jpg",
+      "image": "res://assets/cards/images/ven-128-166.png",
+      "name_zh": "诺克萨斯使节",
+      "name_en": "Noxian Emissary",
+      "name_full": "诺克萨斯使节 (Noxian Emissary)"
+    },
+    {
+      "id": "ven-080-166",
+      "name": "诺克萨斯爆破手",
+      "code": "VEN-080/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 2,
+      "might": 1,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "当我征服一处战场时，你可以选择摧毁一件法力费用不高于我的战力的装备。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Noxus"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-080-166.jpg",
+      "image": "res://assets/cards/images/ven-080-166.png",
+      "name_zh": "诺克萨斯爆破手",
+      "name_en": "Noxian Demolitionist",
+      "name_full": "诺克萨斯爆破手 (Noxian Demolitionist)"
+    },
+    {
+      "id": "ven-024-166",
+      "name": "贴贴魄罗",
+      "code": "VEN-024/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 3,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "当我参与的战斗结束时，如果我在本回合内未受到伤害，则抽一张牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Poro",
+        "Noxus"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-024-166.jpg",
+      "image": "res://assets/cards/images/ven-024-166.png",
+      "name_zh": "贴贴魄罗",
+      "name_en": "Affectionate Poro",
+      "name_full": "贴贴魄罗 (Affectionate Poro)"
+    },
+    {
+      "id": "ven-051-166",
+      "name": "迭代式设计",
+      "code": "VEN-051/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "common",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 0,
+      "power": 0,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "打出一名3[S]的“机器人”。\n[流转][2][C]（你可以选择支付此牌的流转费用，以此将其从你的废牌堆中打出。然后将其放逐。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "流转"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-051-166.jpg",
+      "image": "res://assets/cards/images/ven-051-166.png",
+      "name_zh": "迭代式设计",
+      "name_en": "Iterative Design",
+      "name_full": "迭代式设计 (Iterative Design)"
+    },
+    {
+      "id": "ven-108-166",
+      "name": "遗落圣物",
+      "code": "VEN-108/166",
+      "types": [
+        "Gear"
+      ],
+      "card_type": "Gear",
+      "rarity": "rare",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 5,
+      "might": 0,
+      "power": 0,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "当你打出此牌时，或在你的开始阶段开始时，[燃烧1]。当你以此方式燃烧一张单位牌时，进行一次：给予一名友方单位在本回合内等同于被燃烧卡牌战力的+[S]加成。（将你主牌堆顶部的一张牌放入你的废牌堆，即为燃烧1。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "燃烧1"
+      ],
+      "impl": "装备效果已实装（进入装备区，支持[装配]/[强化]/主动技能）",
+      "thumb": "res://proto/thumbs/ven-108-166.jpg",
+      "image": "res://assets/cards/images/ven-108-166.png",
+      "name_zh": "遗落圣物",
+      "name_en": "Forgotten Relic",
+      "name_full": "遗落圣物 (Forgotten Relic)"
+    },
+    {
+      "id": "ven-168-166",
+      "name": "金克丝",
+      "code": "VEN-168/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "fury"
+      ],
+      "domain_colors": [
+        "#D9483E"
+      ],
+      "domain_labels": [
+        "炽烈"
+      ],
+      "legal": true,
+      "energy": 3,
+      "might": 4,
+      "power": 1,
+      "power_domain": "fury",
+      "power_label": "炽烈",
+      "desc": "[急速]\n[强攻2]\n当你打出我时，弃置两张手牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Jinx"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "急速",
+        "强攻2"
+      ],
+      "impl": "数值生效；移速档生效；其余技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-168-166.jpg",
+      "image": "res://assets/cards/images/ven-168-166.png",
+      "name_zh": "金克丝",
+      "name_en": "Jinx, Demolitionist",
+      "name_full": "金克丝 (Jinx, Demolitionist)"
+    },
+    {
+      "id": "ven-043-166",
+      "name": "钢爪",
+      "code": "VEN-043/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "rare",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 1,
+      "might": 0,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "[法盾]（对手必须支付[A]才能将我选作法术或技能的目标。）\n[强化][7]（支付[7]：强化我。仅在未强化时可用。）\n[已强化][>] 我获得[S]+7。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Cat",
+        "Piltover"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "法盾",
+        "强化",
+        "已强化"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-043-166.jpg",
+      "image": "res://assets/cards/images/ven-043-166.png",
+      "name_zh": "钢爪",
+      "name_en": "Steel Paws",
+      "name_full": "钢爪 (Steel Paws)"
+    },
+    {
+      "id": "ven-171-166",
+      "name": "锐雯",
+      "code": "VEN-171/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 3,
+      "power": 1,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "[百炼]\n当我进攻时，选择此处的一名敌方单位。我身上每贴附一件武装，便对其造成2点伤害。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Riven"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "百炼"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-171-166.jpg",
+      "image": "res://assets/cards/images/ven-171-166.png",
+      "name_zh": "锐雯",
+      "name_en": "Riven, Shattered",
+      "name_full": "锐雯 (Riven, Shattered)"
+    },
+    {
+      "id": "ven-073-166",
+      "name": "锯齿弯刀",
+      "code": "VEN-073/166",
+      "types": [
+        "Gear"
+      ],
+      "card_type": "Gear",
+      "rarity": "common",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 2,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "装配[C]（支付[C]：将此牌贴附到你控制的一名单位上。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Equipment"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "装备效果已实装（进入装备区，支持[装配]/[强化]/主动技能）",
+      "thumb": "res://proto/thumbs/ven-073-166.jpg",
+      "image": "res://assets/cards/images/ven-073-166.png",
+      "name_zh": "锯齿弯刀",
+      "name_en": "Jagged Cutlass",
+      "name_full": "锯齿弯刀 (Jagged Cutlass)"
+    },
+    {
+      "id": "ven-038-166",
+      "name": "阿卡丽",
+      "code": "VEN-038/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "rare",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 4,
+      "power": 1,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "除非我处于战斗中，否则我无法被敌方法术和技能选作目标。\n当我移动到一处战场时，给予我在本回合内[S]+2。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ionia",
+        "Akali"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-038-166.jpg",
+      "image": "res://assets/cards/images/ven-038-166.png",
+      "name_zh": "阿卡丽",
+      "name_en": "Akali, Silent",
+      "name_full": "阿卡丽 (Akali, Silent)"
+    },
+    {
+      "id": "ven-sp3-006",
+      "name": "阿狸",
+      "code": "VEN-SP3/006",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "mind"
+      ],
+      "domain_colors": [
+        "#3E9BE0"
+      ],
+      "domain_labels": [
+        "灵光"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 3,
+      "power": 1,
+      "power_domain": "mind",
+      "power_label": "灵光",
+      "desc": "当我进攻或防守时，给予此处的一名敌方单位在本回合内[S]-2，不得低于1[S]。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ahri",
+        "Ionia"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-sp3-006.jpg",
+      "image": "res://assets/cards/images/ven-sp3-006.png",
+      "name_zh": "阿狸",
+      "name_en": "Ahri, Inquisitive",
+      "name_full": "阿狸 (Ahri, Inquisitive)"
+    },
+    {
+      "id": "ven-177-166",
+      "name": "雷克顿",
+      "code": "VEN-177/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 5,
+      "might": 4,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "支付[1]：给予我在本回合内[S]+1。\n当我的战力变为10或以上时，强化我。\n[已强化][>] 我获得[法盾]和[游走]。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Renekton"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": true,
+      "kw": [
+        "已强化",
+        "法盾",
+        "游走"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-177-166.jpg",
+      "image": "res://assets/cards/images/ven-177-166.png",
+      "name_zh": "雷克顿",
+      "name_en": "Renekton, Brute",
+      "name_full": "雷克顿 (Renekton, Brute)"
+    },
+    {
+      "id": "ven-179-166",
+      "name": "雷恩加尔",
+      "code": "VEN-179/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 5,
+      "might": 6,
+      "power": 1,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "[伏击]（你可以选择将我作为[反应]牌，打出到有己方单位的战场。）\n我可以[伏击]到有敌方单位的战场，即使你在该处没有单位。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Cat",
+        "Rengar",
+        "Ixtal"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "伏击",
+        "伏击"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-179-166.jpg",
+      "image": "res://assets/cards/images/ven-179-166.png",
+      "name_zh": "雷恩加尔",
+      "name_en": "Rengar, Trophy Hunter",
+      "name_full": "雷恩加尔 (Rengar, Trophy Hunter)"
+    },
+    {
+      "id": "ven-120-166",
+      "name": "雷霆之怒 玛萨",
+      "code": "VEN-120/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 4,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "你可以选择支付[C]，作为打出我的额外费用。 \n当你打出我时，如果你支付了该额外费用，则[眩晕]战场上的一名敌方单位。（使其在本回合内无法造成战斗伤害。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Yordle",
+        "Bandle City"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "眩晕"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-120-166.jpg",
+      "image": "res://assets/cards/images/ven-120-166.png",
+      "name_zh": "雷霆之怒 玛萨",
+      "name_en": "Masa, Crashing Thunder",
+      "name_full": "雷霆之怒 玛萨 (Masa, Crashing Thunder)"
+    },
+    {
+      "id": "ven-032-166",
+      "name": "霜衣狼母",
+      "code": "VEN-032/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "calm"
+      ],
+      "domain_colors": [
+        "#48A87A"
+      ],
+      "domain_labels": [
+        "翠意"
+      ],
+      "legal": false,
+      "energy": 3,
+      "might": 3,
+      "power": 0,
+      "power_domain": "calm",
+      "power_label": "翠意",
+      "desc": "[强化][12]。你每控制一枚符文，此技能的费用便减少[1]。（支付此费用：强化我。仅在未强化时可用。）\n[已强化][>] 我获得[S]+3。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Dog",
+        "Freljord"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "强化",
+        "已强化"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-032-166.jpg",
+      "image": "res://assets/cards/images/ven-032-166.png",
+      "name_zh": "霜衣狼母",
+      "name_en": "Frostcoat Mother",
+      "name_full": "霜衣狼母 (Frostcoat Mother)"
+    },
+    {
+      "id": "ven-094-166",
+      "name": "面具之母",
+      "code": "VEN-094/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 3,
+      "might": 3,
+      "power": 0,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "当你弃置我时，你可以选择支付[1]，以此给予一名友方单位在本回合内[S]+2。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Spirit",
+        "Shadow Isles"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-094-166.jpg",
+      "image": "res://assets/cards/images/ven-094-166.png",
+      "name_zh": "面具之母",
+      "name_en": "Mask Mother",
+      "name_full": "面具之母 (Mask Mother)"
+    },
+    {
+      "id": "ven-106-166",
+      "name": "风灵瞬转",
+      "code": "VEN-106/166",
+      "types": [
+        "Spell"
+      ],
+      "card_type": "Spell",
+      "rarity": "uncommon",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 3,
+      "might": 0,
+      "power": 1,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n选择战场上的一名单位。如果其战力不高于3[S]，则将其放逐。否则让其返回其所属的手牌。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "迅捷"
+      ],
+      "impl": "法术效果已实装（结算逻辑见 BattleSim.EFFECTS）",
+      "thumb": "res://proto/thumbs/ven-106-166.jpg",
+      "image": "res://assets/cards/images/ven-106-166.png",
+      "name_zh": "风灵瞬转",
+      "name_en": "Wind and Ghosts",
+      "name_full": "风灵瞬转 (Wind and Ghosts)"
+    },
+    {
+      "id": "ven-082-166",
+      "name": "黑心商人",
+      "code": "VEN-082/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "uncommon",
+      "domains": [
+        "body"
+      ],
+      "domain_colors": [
+        "#E0873A"
+      ],
+      "domain_labels": [
+        "摧破"
+      ],
+      "legal": false,
+      "energy": 4,
+      "might": 4,
+      "power": 0,
+      "power_domain": "body",
+      "power_label": "摧破",
+      "desc": "当你打出我时，你可以选择解除一个受你控制的物体的强化，以此强化一个传奇、单位或装备。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Shurima"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-082-166.jpg",
+      "image": "res://assets/cards/images/ven-082-166.png",
+      "name_zh": "黑心商人",
+      "name_en": "Profiteer",
+      "name_full": "黑心商人 (Profiteer)"
+    },
+    {
+      "id": "ven-183-166",
+      "name": "黛安娜",
+      "code": "VEN-183/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "showcase",
+      "domains": [
+        "chaos"
+      ],
+      "domain_colors": [
+        "#A45CD6"
+      ],
+      "domain_labels": [
+        "混沌"
+      ],
+      "legal": true,
+      "energy": 4,
+      "might": 3,
+      "power": 1,
+      "power_domain": "chaos",
+      "power_label": "混沌",
+      "desc": "[伏击]\n当你打出一个法术时，给予我在本回合内[S]+2。",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Diana",
+        "Mount Targon"
+      ],
+      "super_types": [
+        "Champion"
+      ],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "伏击"
+      ],
+      "impl": "数值生效；技能文本已实装",
+      "thumb": "res://proto/thumbs/ven-183-166.jpg",
+      "image": "res://assets/cards/images/ven-183-166.png",
+      "name_zh": "黛安娜",
+      "name_en": "Diana, No Longer Human",
+      "name_full": "黛安娜 (Diana, No Longer Human)"
+    },
+    {
+      "id": "ven-118-166",
+      "name": "龙角勇士",
+      "code": "VEN-118/166",
+      "types": [
+        "Unit"
+      ],
+      "card_type": "Unit",
+      "rarity": "common",
+      "domains": [
+        "order"
+      ],
+      "domain_colors": [
+        "#E5C04A"
+      ],
+      "domain_labels": [
+        "序理"
+      ],
+      "legal": false,
+      "energy": 6,
+      "might": 6,
+      "power": 0,
+      "power_domain": "order",
+      "power_label": "序理",
+      "desc": "[壁垒]（我在战斗中首先承担伤害。）",
+      "desc_zh": "",
+      "lang": "zh",
+      "face": "zh",
+      "tags": [
+        "Ionia"
+      ],
+      "super_types": [],
+      "play": true,
+      "move": 1,
+      "wander": false,
+      "kw": [
+        "壁垒"
+      ],
+      "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+      "thumb": "res://proto/thumbs/ven-118-166.jpg",
+      "image": "res://assets/cards/images/ven-118-166.png",
+      "name_zh": "龙角勇士",
+      "name_en": "Horns of the Dragon",
+      "name_full": "龙角勇士 (Horns of the Dragon)"
+    }
+  ],
+  "deck": [
+    "ven-016-166",
+    "ven-sp1-006",
+    "ven-168-166",
+    "ven-167-166",
+    "ven-006-166",
+    "ven-093-166",
+    "ven-015-166",
+    "ven-107-166",
+    "ven-003-166",
+    "ven-010-166",
+    "ven-105-166",
+    "ven-144-166",
+    "ven-008-166",
+    "ven-012-166",
+    "ven-011-166",
+    "ven-018-166",
+    "ven-022-166",
+    "ven-097-166",
+    "ven-sp5-006",
+    "ven-009-166",
+    "ven-183-166",
+    "ven-104-166",
+    "ven-002-166",
+    "ven-096-166",
+    "ven-186-166",
+    "ven-172-166",
+    "ven-188-166",
+    "ven-013-166",
+    "ven-098-166",
+    "ven-111-166",
+    "ven-182-166",
+    "ven-114-166",
+    "ven-001-166",
+    "ven-005-166",
+    "ven-007-166",
+    "ven-014-166",
+    "ven-095-166",
+    "ven-101-166",
+    "ven-004-166"
+  ],
+  "rune_deck": [
+    {
+      "id": "ven-r01",
+      "name": "炽烈符文",
+      "domain": "fury",
+      "label": "炽烈",
+      "thumb": "res://proto/thumbs/ven-r01.jpg"
+    },
+    {
+      "id": "ven-r01",
+      "name": "炽烈符文",
+      "domain": "fury",
+      "label": "炽烈",
+      "thumb": "res://proto/thumbs/ven-r01.jpg"
+    },
+    {
+      "id": "ven-r01",
+      "name": "炽烈符文",
+      "domain": "fury",
+      "label": "炽烈",
+      "thumb": "res://proto/thumbs/ven-r01.jpg"
+    },
+    {
+      "id": "ven-r01",
+      "name": "炽烈符文",
+      "domain": "fury",
+      "label": "炽烈",
+      "thumb": "res://proto/thumbs/ven-r01.jpg"
+    },
+    {
+      "id": "ven-r01",
+      "name": "炽烈符文",
+      "domain": "fury",
+      "label": "炽烈",
+      "thumb": "res://proto/thumbs/ven-r01.jpg"
+    },
+    {
+      "id": "ven-r01",
+      "name": "炽烈符文",
+      "domain": "fury",
+      "label": "炽烈",
+      "thumb": "res://proto/thumbs/ven-r01.jpg"
+    },
+    {
+      "id": "ven-r01",
+      "name": "炽烈符文",
+      "domain": "fury",
+      "label": "炽烈",
+      "thumb": "res://proto/thumbs/ven-r01.jpg"
+    },
+    {
+      "id": "ven-r01",
+      "name": "炽烈符文",
+      "domain": "fury",
+      "label": "炽烈",
+      "thumb": "res://proto/thumbs/ven-r01.jpg"
+    },
+    {
+      "id": "ven-r05",
+      "name": "混沌符文",
+      "domain": "chaos",
+      "label": "混沌",
+      "thumb": "res://proto/thumbs/ven-r05.jpg"
+    },
+    {
+      "id": "ven-r05",
+      "name": "混沌符文",
+      "domain": "chaos",
+      "label": "混沌",
+      "thumb": "res://proto/thumbs/ven-r05.jpg"
+    },
+    {
+      "id": "ven-r05",
+      "name": "混沌符文",
+      "domain": "chaos",
+      "label": "混沌",
+      "thumb": "res://proto/thumbs/ven-r05.jpg"
+    },
+    {
+      "id": "ven-r05",
+      "name": "混沌符文",
+      "domain": "chaos",
+      "label": "混沌",
+      "thumb": "res://proto/thumbs/ven-r05.jpg"
+    }
+  ],
+  "battlefields": [
+    {
+      "id": "ven-158-166",
+      "name": "世界之壳 亥宿",
+      "description": "玩家为将此处的物体选为目标的法术或技能支付费用时，无视[法盾]。",
+      "thumb": "res://proto/thumbs/ven-158-166.jpg"
+    },
+    {
+      "id": "ven-163-166",
+      "name": "升格圣坛",
+      "description": "你在此处的单位的[强化]费用减少[1]或[A]。",
+      "thumb": "res://proto/thumbs/ven-163-166.jpg"
+    }
+  ]
+}

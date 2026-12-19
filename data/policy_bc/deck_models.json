@@ -1,0 +1,167 @@
+{
+  "version": 2,
+  "_comment": "训练成果按主牌签名归属。签名 = 每张主牌归一化到印刷组基卡身份后排序的 SHA-256 前 16 位（异画/异名不换签名）。训练 actor 直接读 user://decks.json 的记录，因此这里登记的就是训练时那几套记录的签名。未登记签名 = 该卡组只有入门档。",
+  "normal": {
+    "2c9a3a9486a9def5": {
+      "label": "腕豪",
+      "legend": "ogn-310-298",
+      "bc": "res://data/policy_bc/model_bc_std.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "77c3eae3f4d49186": {
+      "label": "虚空遁地兽",
+      "legend": "sfd-187-221",
+      "bc": "res://data/policy_bc/model_bc_std.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "425d5df8172cc15b": {
+      "label": "沙漠死神",
+      "legend": "ven-192-166",
+      "bc": "res://data/policy_bc/model_bc_std.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "82b39a2821e4bc56": {
+      "label": "皎月女神",
+      "legend": "unl-234s-219",
+      "bc": "res://data/policy_bc/model_bc_std_night_20261203.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "82ee454903e9f8da": {
+      "label": "无极剑圣",
+      "legend": "ogs-019-024",
+      "bc": "res://data/policy_bc/model_bc_std.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "86c753dc9b74cc9c": {
+      "label": "黑暗之女",
+      "legend": "ogs-017-024",
+      "bc": "res://data/policy_bc/model_bc_std.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "f22520fde5cf69d2": {
+      "label": "无双剑姬",
+      "legend": "sfd-205-221",
+      "bc": "res://data/policy_bc/model_bc_std.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "34a1f4d53b891f4a": {
+      "label": "诡术妖姬",
+      "legend": "unl-199-219",
+      "bc": "res://data/policy_bc/model_bc_std.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "cc2c85c7a294a91a": {
+      "label": "虚空掠夺者",
+      "legend": "unl-236s-219",
+      "bc": "res://data/policy_bc/model_bc_std_night_20261203.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "098d88eebe59fefe": {
+      "label": "荒漠屠夫",
+      "legend": "ven-190s-166",
+      "bc": "res://data/policy_bc/model_bc_std.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "7b805e2a65abf910": {
+      "label": "傲之追猎者",
+      "legend": "unl-183-219",
+      "bc": "res://data/policy_bc/model_bc_std.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "3515079e092e8f52": {
+      "label": "山隐之焰",
+      "legend": "sfd-189-221",
+      "bc": "res://data/policy_bc/model_bc_std_night_20261203.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "48dd284114a96e5f": {
+      "label": "含羞蓓蕾",
+      "legend": "unl-189-219",
+      "bc": "res://data/policy_bc/model_bc_std.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "4b89c31830422c90": {
+      "label": "虚空之女",
+      "legend": "ogn-247-298",
+      "bc": "res://data/policy_bc/model_bc_std.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "9c82a75f9e525829": {
+      "label": "沙漠皇帝",
+      "legend": "sfd-247-221",
+      "bc": "res://data/policy_bc/model_bc_std.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "8fda3230392aec8b": {
+      "label": "愁云使者",
+      "legend": "unl-193-219",
+      "bc": "res://data/policy_bc/model_bc_std.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "7983424c3e84c3be": {
+      "label": "痛苦之拥",
+      "legend": "rad-153-167",
+      "bc": "res://data/policy_bc/model_bc_std.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    },
+    "a77af764a5e54d42": {
+      "label": "导入 · 铁铠冥魂",
+      "legend": "rad-170-167",
+      "bc": "res://data/policy_bc/model_bc_std_morde_20261208.json",
+      "ppo": "res://data/policy_bc/model_ppo_std.json"
+    }
+  },
+  "wild": {
+    "926f364bc91fdcff": {
+      "label": "虚空之女",
+      "legend": "ogn-247-298",
+      "bc": "res://data/policy_bc/model.json",
+      "ppo": "res://data/policy_bc/model_ppo.json"
+    },
+    "2c9a3a9486a9def5": {
+      "label": "腕豪",
+      "legend": "ogn-310-298",
+      "bc": "res://data/policy_bc/model.json",
+      "ppo": "res://data/policy_bc/model_ppo.json"
+    },
+    "4a57f5c9674c3c65": {
+      "label": "无极剑圣",
+      "legend": "ogs-019-024",
+      "bc": "res://data/policy_bc/model.json",
+      "ppo": "res://data/policy_bc/model_ppo.json"
+    },
+    "27c9f4edbdc3a04b": {
+      "label": "诡术妖姬",
+      "legend": "unl-199-219",
+      "bc": "res://data/policy_bc/model.json",
+      "ppo": "res://data/policy_bc/model_ppo.json"
+    },
+    "77c3eae3f4d49186": {
+      "label": "虚空遁地兽",
+      "legend": "sfd-187-221",
+      "bc": "res://data/policy_bc/model.json",
+      "ppo": "res://data/policy_bc/model_ppo.json"
+    },
+    "432813521981f168": {
+      "label": "刀锋舞者",
+      "legend": "sfd-195a-221",
+      "bc": "res://data/policy_bc/model.json",
+      "ppo": "res://data/policy_bc/model_ppo.json"
+    },
+    "425d5df8172cc15b": {
+      "label": "沙漠死神",
+      "legend": "ven-192-166",
+      "ppo": "res://data/policy_bc/model_ppo.json"
+    },
+    "cc2c85c7a294a91a": {
+      "label": "虚空掠夺者",
+      "legend": "unl-236s-219",
+      "ppo": "res://data/policy_bc/model_ppo.json"
+    },
+    "d19ccfaec2eb2c8d": {
+      "label": "放逐之刃",
+      "legend": "rad-173-167",
+      "bc": "res://data/policy_bc/model_bc_std.json"
+    }
+  }
+}

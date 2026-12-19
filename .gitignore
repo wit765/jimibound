@@ -1,0 +1,43 @@
+# Godot 缓存 / 导入中间产物
+.godot/
+/android/
+
+# 构建产物 / 本地工具
+build/
+_trash_*/
+_work/
+work/
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+
+# ---- 不随仓库分发的素材：音乐音频（官方/商业音乐已全部移除）----
+assets/audio/music/*.mp3
+assets/audio/music/*.ogg
+assets/audio/music/*.wav
+
+# ---- 本地中间产物 ----
+proto/*
+!proto/thumbs/
+assets/_art_v1/
+assets/_sources/
+
+# ---- 大体积训练中间产物 / 个人日志 ----
+reports/
+.claude/
+data/_*/
+data/bc/std17*/
+data/bc/std_morde*/
+data/bc/wild_*/
+data/ppo/
+data/ppo_std/
+data/cf/
+data/selfplay*/
+data/belief/shards_*/
+data/policy_bc/_backup_*.json
+data/policy_bc/model_bc_std_*_*.json
+data/policy_bc/model_ppo_std_*_*.json
+data/policy/
+*.keystore
+*.jks

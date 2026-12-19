@@ -1,0 +1,138 @@
+{
+  "rows": 4000,
+  "avg_hand": 3.824,
+  "uniform_hits_per_hand": 0.711,
+  "belief_hits_per_hand": 1.225,
+  "pos_mean_p": 0.324,
+  "neg_mean_p": 0.1416,
+  "pos_rate": 0.169,
+  "hit_ratio": 1.722,
+  "by_deck": {
+    "���� �� ����ʹ��": {
+      "rows": 136,
+      "avg_hand": 4.14,
+      "uniform_hits": 0.588,
+      "belief_hits": 0.779,
+      "ratio": 1.325
+    },
+    "���� �� ��˫����": {
+      "rows": 240,
+      "avg_hand": 3.51,
+      "uniform_hits": 0.592,
+      "belief_hits": 1.058,
+      "ratio": 1.789
+    },
+    "���� �� ɳĮ����": {
+      "rows": 217,
+      "avg_hand": 4.06,
+      "uniform_hits": 0.719,
+      "belief_hits": 1.286,
+      "ratio": 1.788
+    },
+    "���� �� ɳĮ�ʵ�": {
+      "rows": 327,
+      "avg_hand": 3.57,
+      "uniform_hits": 0.682,
+      "belief_hits": 1.321,
+      "ratio": 1.937
+    },
+    "���� �� ʹ��֮ӵ": {
+      "rows": 118,
+      "avg_hand": 3.56,
+      "uniform_hits": 0.602,
+      "belief_hits": 1.102,
+      "ratio": 1.831
+    },
+    "���� �� ���": {
+      "rows": 125,
+      "avg_hand": 4.0,
+      "uniform_hits": 0.832,
+      "belief_hits": 1.336,
+      "ratio": 1.606
+    },
+    "���� �� ��Į����": {
+      "rows": 300,
+      "avg_hand": 3.81,
+      "uniform_hits": 0.807,
+      "belief_hits": 1.217,
+      "ratio": 1.508
+    },
+    "���� �� ����Ӷ���": {
+      "rows": 226,
+      "avg_hand": 4.17,
+      "uniform_hits": 0.69,
+      "belief_hits": 1.274,
+      "ratio": 1.846
+    },
+    "���� �� ��նݵ���": {
+      "rows": 260,
+      "avg_hand": 2.95,
+      "uniform_hits": 0.562,
+      "belief_hits": 0.788,
+      "ratio": 1.404
+    },
+    "���� �� ����ڤ��": {
+      "rows": 176,
+      "avg_hand": 4.57,
+      "uniform_hits": 0.79,
+      "belief_hits": 1.375,
+      "ratio": 1.741
+    },
+    "���� �� �ڰ�֮Ů": {
+      "rows": 261,
+      "avg_hand": 3.11,
+      "uniform_hits": 0.571,
+      "belief_hits": 1.031,
+      "ratio": 1.805
+    },
+    "��׼ �� ��֮׷����": {
+      "rows": 274,
+      "avg_hand": 3.88,
+      "uniform_hits": 0.825,
+      "belief_hits": 1.31,
+      "ratio": 1.588
+    },
+    "��׼ �� ��������": {
+      "rows": 299,
+      "avg_hand": 4.35,
+      "uniform_hits": 0.689,
+      "belief_hits": 1.475,
+      "ratio": 2.141
+    },
+    "��׼ �� ɽ��֮��": {
+      "rows": 328,
+      "avg_hand": 3.76,
+      "uniform_hits": 0.671,
+      "belief_hits": 1.515,
+      "ratio": 2.259
+    },
+    "��׼ �� �޼���ʥ": {
+      "rows": 140,
+      "avg_hand": 4.27,
+      "uniform_hits": 0.779,
+      "belief_hits": 1.236,
+      "ratio": 1.587
+    },
+    "��׼ �� ���Ů��": {
+      "rows": 178,
+      "avg_hand": 4.08,
+      "uniform_hits": 0.787,
+      "belief_hits": 1.348,
+      "ratio": 1.714
+    },
+    "��׼ �� ���֮Ů": {
+      "rows": 208,
+      "avg_hand": 5.14,
+      "uniform_hits": 1.255,
+      "belief_hits": 1.587,
+      "ratio": 1.264
+    },
+    "��׼ �� ��������": {
+      "rows": 187,
+      "avg_hand": 2.47,
+      "uniform_hits": 0.401,
+      "belief_hits": 0.652,
+      "ratio": 1.627
+    }
+  }
+}

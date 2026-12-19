@@ -1,0 +1,13 @@
+target rows=17398 train=10408 val=6990
+global_freq_recall=0.219
+matchup_freq_recall=0.236
+  actor=ogn-310-298 n=81 global=0.373 matchup=0.768
+  actor=ogs-017-024 n=6030 global=0.201 matchup=0.201
+  actor=rad-170-star-167 n=75 global=0.210 matchup=0.543
+  actor=sfd-187-221 n=33 global=0.487 matchup=0.336
+  actor=sfd-205-221 n=80 global=0.373 matchup=0.522
+  actor=sfd-247-221 n=219 global=0.346 matchup=0.605
+  actor=unl-183-219 n=230 global=0.545 matchup=0.642
+  actor=unl-193-219 n=101 global=0.432 matchup=0.416
+  actor=unl-230-star-219 n=35 global=0.277 matchup=0.851
+  actor=ven-192-166 n=106 global=0.348 matchup=0.330

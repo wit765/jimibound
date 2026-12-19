@@ -1,0 +1,138 @@
+{
+  "rows": 4000,
+  "avg_hand": 3.873,
+  "uniform_hits_per_hand": 0.759,
+  "belief_hits_per_hand": 1.244,
+  "pos_mean_p": 0.3131,
+  "neg_mean_p": 0.1417,
+  "pos_rate": 0.17,
+  "hit_ratio": 1.639,
+  "by_deck": {
+    "导入 · 愁云使者": {
+      "rows": 194,
+      "avg_hand": 4.22,
+      "uniform_hits": 0.686,
+      "belief_hits": 0.995,
+      "ratio": 1.451
+    },
+    "导入 · 无双剑姬": {
+      "rows": 218,
+      "avg_hand": 3.71,
+      "uniform_hits": 0.739,
+      "belief_hits": 1.294,
+      "ratio": 1.752
+    },
+    "导入 · 沙漠死神": {
+      "rows": 204,
+      "avg_hand": 4.25,
+      "uniform_hits": 0.833,
+      "belief_hits": 1.431,
+      "ratio": 1.718
+    },
+    "导入 · 沙漠皇帝": {
+      "rows": 251,
+      "avg_hand": 3.48,
+      "uniform_hits": 0.582,
+      "belief_hits": 1.375,
+      "ratio": 2.363
+    },
+    "导入 · 痛苦之拥": {
+      "rows": 112,
+      "avg_hand": 3.62,
+      "uniform_hits": 0.562,
+      "belief_hits": 0.902,
+      "ratio": 1.603
+    },
+    "导入 · 腕豪": {
+      "rows": 319,
+      "avg_hand": 3.98,
+      "uniform_hits": 0.803,
+      "belief_hits": 1.386,
+      "ratio": 1.727
+    },
+    "导入 · 荒漠屠夫": {
+      "rows": 212,
+      "avg_hand": 3.64,
+      "uniform_hits": 0.854,
+      "belief_hits": 1.146,
+      "ratio": 1.343
+    },
+    "导入 · 虚空掠夺者": {
+      "rows": 158,
+      "avg_hand": 3.59,
+      "uniform_hits": 0.576,
+      "belief_hits": 1.07,
+      "ratio": 1.857
+    },
+    "导入 · 虚空遁地兽": {
+      "rows": 272,
+      "avg_hand": 2.91,
+      "uniform_hits": 0.537,
+      "belief_hits": 0.89,
+      "ratio": 1.658
+    },
+    "导入 · 铁铠冥魂": {
+      "rows": 289,
+      "avg_hand": 3.86,
+      "uniform_hits": 0.668,
+      "belief_hits": 1.003,
+      "ratio": 1.503
+    },
+    "导入 · 黑暗之女": {
+      "rows": 100,
+      "avg_hand": 2.9,
+      "uniform_hits": 0.43,
+      "belief_hits": 0.96,
+      "ratio": 2.233
+    },
+    "标准 · 傲之追猎者": {
+      "rows": 240,
+      "avg_hand": 3.85,
+      "uniform_hits": 0.783,
+      "belief_hits": 1.317,
+      "ratio": 1.681
+    },
+    "标准 · 含羞蓓蕾": {
+      "rows": 244,
+      "avg_hand": 4.05,
+      "uniform_hits": 0.779,
+      "belief_hits": 1.533,
+      "ratio": 1.968
+    },
+    "标准 · 山隐之焰": {
+      "rows": 175,
+      "avg_hand": 3.97,
+      "uniform_hits": 0.846,
+      "belief_hits": 1.497,
+      "ratio": 1.77
+    },
+    "标准 · 无极剑圣": {
+      "rows": 367,
+      "avg_hand": 4.59,
+      "uniform_hits": 1.068,
+      "belief_hits": 1.398,
+      "ratio": 1.309
+    },
+    "标准 · 皎月女神": {
+      "rows": 188,
+      "avg_hand": 3.88,
+      "uniform_hits": 0.649,
+      "belief_hits": 1.101,
+      "ratio": 1.697
+    },
+    "标准 · 虚空之女": {
+      "rows": 292,
+      "avg_hand": 4.96,
+      "uniform_hits": 1.14,
+      "belief_hits": 1.678,
+      "ratio": 1.471
+    },
+    "标准 · 诡术妖姬": {
+      "rows": 165,
+      "avg_hand": 2.7,
+      "uniform_hits": 0.485,
+      "belief_hits": 0.727,
+      "ratio": 1.5
+    }
+  }
+}

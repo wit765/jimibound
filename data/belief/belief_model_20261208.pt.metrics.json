@@ -1,0 +1,20 @@
+{
+  "state": "running",
+  "rows": 173757,
+  "train_rows": 133208,
+  "val_rows": 40549,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.019300678426393787,
+      "val_loss": 0.0642090399893057,
+      "recall_at_k": 0.3973260174531947,
+      "brier": 0.003010951681062579,
+      "opp_recall": {
+        "?": 0.3973
+      },
+      "seconds": 21.6
+    }
+  ],
+  "best_recall_at_k": 0.3973260174531947
+}

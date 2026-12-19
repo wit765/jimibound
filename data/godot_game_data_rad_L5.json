@@ -1,0 +1,6818 @@
+{
+ "meta": {
+  "set": "RAD",
+  "set_name": "辉耀群星",
+  "pool_size": 169,
+  "pool_size_raw": 219,
+  "playable_units": 127,
+  "legal_units": 43,
+  "illegal_units": 84,
+  "by_type": {
+   "Unit": 92,
+   "Spell": 32,
+   "Gear": 20,
+   "Battlefield": 10,
+   "Legend": 9,
+   "Rune": 6
+  },
+  "deck_size": 39,
+  "deck_spells": 9,
+  "deck_gears": 6,
+  "legend_slot": 1,
+  "hero_slot": 1,
+  "deck_total": 41,
+  "deck_rule": "1 张传奇 + 1 张同名英雄（各自独立槽位，不进抽牌堆）+ 39 张主牌 + 12 张符文牌堆",
+  "deck_seed": 20261110,
+  "legend_effect": "legend_rad_172_167",
+  "domain_identity": [
+   "calm",
+   "body"
+  ],
+  "domain_identity_labels": [
+   "翠意",
+   "摧破"
+  ],
+  "domain_palette": {
+   "fury": {
+    "name": "炽烈",
+    "en": "Fury",
+    "hex": "#D9483E",
+    "rgb": [
+     0.85,
+     0.28,
+     0.24
+    ]
+   },
+   "calm": {
+    "name": "翠意",
+    "en": "Calm",
+    "hex": "#48A87A",
+    "rgb": [
+     0.28,
+     0.66,
+     0.48
+    ]
+   },
+   "mind": {
+    "name": "灵光",
+    "en": "Mind",
+    "hex": "#3E9BE0",
+    "rgb": [
+     0.24,
+     0.61,
+     0.88
+    ]
+   },
+   "body": {
+    "name": "摧破",
+    "en": "Body",
+    "hex": "#E0873A",
+    "rgb": [
+     0.88,
+     0.53,
+     0.23
+    ]
+   },
+   "chaos": {
+    "name": "混沌",
+    "en": "Chaos",
+    "hex": "#A45CD6",
+    "rgb": [
+     0.64,
+     0.36,
+     0.84
+    ]
+   },
+   "order": {
+    "name": "序理",
+    "en": "Order",
+    "hex": "#E5C04A",
+    "rgb": [
+     0.9,
+     0.75,
+     0.29
+    ]
+   }
+  },
+  "rune_deck_size": 12,
+  "rune_split": {
+   "calm": 5,
+   "body": 7
+  },
+  "rune_power_need": {
+   "calm": 7,
+   "body": 11
+  },
+  "cost_rule": "法力 Energy 横置任意已准备符文；符能 Power 回收指定色符文回符文牌库底",
+  "start_hand": 4,
+  "mulligan_max": 2,
+  "draw_per_turn": 1,
+  "runes_per_turn": 2,
+  "rules_note": "RAD 辉耀群星（第五弹 / Set 5）：6 种卡型 + 符文；新关键词 [部署]（装备打向任意战场，对手据守时被摧毁）、[缴械]（进攻触发，敌方单位本回合[S]-1，可叠加）、[亮出]（揭示手牌/挑选友方对象，参照信息锁定）；新衍生物「炸弹」为具有[部署]的装备衍生物。",
+  "move_base": 1,
+  "move_mobile": 2,
+  "distance_D": 2,
+  "score_to_win": 8,
+  "turn_based": true,
+  "legend_name": "纳祖芒荣耀",
+  "pool_label": "RAD·纳祖芒荣耀",
+  "legend_variant": 5
+ },
+ "legend": {
+  "id": "rad-172-167",
+  "name": "纳祖芒荣耀",
+  "code": "RAD-172/167",
+  "description": "支付[1]，[T]：给予一名友方单位在本回合内“我具有等同于自身[坚守]的[强攻]。”",
+  "thumb": "res://proto/thumbs/rad-172-167.jpg",
+  "image": "res://assets/cards/images/rad-172-167.png",
+  "domains": [
+   "calm",
+   "body"
+  ],
+  "domain_labels": [
+   "翠意",
+   "摧破"
+  ],
+  "domain_colors": [
+   "#48A87A",
+   "#E0873A"
+  ],
+  "effect_id": "legend_rad_172_167",
+  "impl": "传奇效果已实装（BattleSim.legend_effect 分支）",
+  "name_zh": "纳祖芒荣耀",
+  "name_en": "Pride of Nazumah",
+  "name_full": "纳祖芒荣耀 (Pride of Nazumah)"
+ },
+ "hero": {
+  "id": "rad-178-167",
+  "name": "奎桑提",
+  "code": "RAD-178/167",
+  "subtitle": "骄勇无敌",
+  "description": "[急速]\n[坚守2]\n当我据守一处战场时，召出一枚符文。",
+  "thumb": "res://proto/thumbs/rad-178-167.jpg",
+  "image": "res://assets/cards/images/rad-178-167.png",
+  "domains": [
+   "body"
+  ],
+  "domain_labels": [
+   "摧破"
+  ],
+  "domain_colors": [
+   "#E0873A"
+  ],
+  "energy": 5,
+  "might": 4,
+  "power": 0,
+  "power_domain": "body",
+  "super_types": [
+   "Champion"
+  ],
+  "tags": [
+   "Shurima",
+   "奎桑提"
+  ],
+  "slot": "hero",
+  "name_zh": "奎桑提",
+  "name_en": "K'Sante, Courageous",
+  "name_full": "奎桑提 (K'Sante, Courageous)"
+ },
+ "cards": [
+  {
+   "id": "rad-135-167",
+   "name": "不朽铭记",
+   "code": "RAD-135/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "rare",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 8,
+   "might": 0,
+   "power": 2,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "从你的废牌堆中打出最多三个法力费用不高于[3]且符能费用不高于[A]的单位和/或装备，无视其费用。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-135-167.jpg",
+   "image": "res://assets/cards/images/rad-135-167.png",
+   "name_zh": "不朽铭记",
+   "name_en": "Remember the Fallen",
+   "name_full": "不朽铭记 (Remember the Fallen)"
+  },
+  {
+   "id": "rad-122-167",
+   "name": "不速之客",
+   "code": "RAD-122/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 9,
+   "might": 6,
+   "power": 1,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "你每控制一名休眠的单位，我的费用便减少[1]。\n[壁垒]（必须先为我分配战斗伤害。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "壁垒"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-122-167.jpg",
+   "image": "res://assets/cards/images/rad-122-167.png",
+   "name_zh": "不速之客",
+   "name_en": "Party Crasher",
+   "name_full": "不速之客 (Party Crasher)"
+  },
+  {
+   "id": "rad-001-167",
+   "name": "业余爆破狂",
+   "code": "RAD-001/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 1,
+   "power": 0,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "当你打出我时，将一个“炸弹”装备指示物打出到一处战场。（其具有[部署]。当其被摧毁时，对该处的一名敌方单位造成2点伤害，并摧毁你在该处的其他“炸弹”。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "部署"
+   ],
+   "rad": {
+    "deploy": true,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-001-167.jpg",
+   "image": "res://assets/cards/images/rad-001-167.png",
+   "name_zh": "业余爆破狂",
+   "name_en": "Amateur Demolitionist",
+   "name_full": "业余爆破狂 (Amateur Demolitionist)"
+  },
+  {
+   "id": "rad-064-167",
+   "name": "严审透镜",
+   "code": "RAD-064/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "rare",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 0,
+   "power": 0,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "支付[1]，[T]：选择一名对手。让其猜测一种卡牌类型。展示你主牌堆顶部的一张牌。如果该卡牌属于该类型，则将其回收，否则抽取该卡牌。（卡牌类型包括：单位、装备和法术。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-064-167.jpg",
+   "image": "res://assets/cards/images/rad-064-167.png",
+   "name_zh": "严审透镜",
+   "name_en": "Scrutinizing Scope",
+   "name_full": "严审透镜 (Scrutinizing Scope)"
+  },
+  {
+   "id": "rad-095-167",
+   "name": "临时舞伴",
+   "code": "RAD-095/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 4,
+   "might": 4,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "[待命]（支付[A]正面朝下放置此牌，之后可支付[0]将其当作反应牌打出。）\n当你打出我时，如果此时不是你的回合，则给予我[瞬息]。（在我控制者的开始阶段开始时，结算得分之前将我摧毁。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "待命",
+    "瞬息"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-095-167.jpg",
+   "image": "res://assets/cards/images/rad-095-167.png",
+   "name_zh": "临时舞伴",
+   "name_en": "Momentary Companion",
+   "name_full": "临时舞伴 (Momentary Companion)"
+  },
+  {
+   "id": "rad-069-167",
+   "name": "临界零点",
+   "code": "RAD-069/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "epic",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 9,
+   "might": 0,
+   "power": 2,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "当你打出一张卡牌时，抽两张牌。 \n当你抽至少一张牌且有至少九张其他手牌时，弃置你的手牌、摧毁此牌、并选择一名对手。该对手获得1分。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-069-167.jpg",
+   "image": "res://assets/cards/images/rad-069-167.png",
+   "name_zh": "临界零点",
+   "name_en": "Zero Point Inflection",
+   "name_full": "临界零点 (Zero Point Inflection)"
+  },
+  {
+   "id": "rad-117-167",
+   "name": "为了德玛西亚！",
+   "code": "RAD-117/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "common",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 0,
+   "power": 0,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）\n选择一处战场。给予该处的友方单位在本回合内[坚守2]。（只要他们是防守方，便[S]+2。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "反应",
+    "坚守2"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-117-167.jpg",
+   "image": "res://assets/cards/images/rad-117-167.png",
+   "name_zh": "为了德玛西亚！",
+   "name_en": "For Demacia!",
+   "name_full": "为了德玛西亚！ (For Demacia!)"
+  },
+  {
+   "id": "rad-004-167",
+   "name": "乱殴",
+   "code": "RAD-004/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "common",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 0,
+   "power": 1,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n给予一名单位在本回合内等同于其战力的[强攻]。（只要它是进攻方，每点强攻便提供[S]+1。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "迅捷",
+    "强攻"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-004-167.jpg",
+   "image": "res://assets/cards/images/rad-004-167.png",
+   "name_zh": "乱殴",
+   "name_en": "Brawl",
+   "name_full": "乱殴 (Brawl)"
+  },
+  {
+   "id": "rad-180-167",
+   "name": "伊泽瑞尔",
+   "code": "RAD-180/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "showcase",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 4,
+   "might": 3,
+   "power": 1,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "当我进攻或防守时，对此处的一名敌方单位造成等同于我战力的伤害。\n我无法造成战斗伤害。\n支付[C]：[迅捷] — 将我移动到你的基地。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Ezreal",
+    "Piltover"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "迅捷"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-180-167.jpg",
+   "image": "res://assets/cards/images/rad-180-167.png",
+   "name_zh": "伊泽瑞尔",
+   "name_en": "Ezreal, Dashing",
+   "name_full": "伊泽瑞尔 (Ezreal, Dashing)"
+  },
+  {
+   "id": "rad-109-167",
+   "name": "伊芙琳",
+   "code": "RAD-109/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "rare",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 4,
+   "might": 4,
+   "power": 1,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "[缴械]（当我进攻时，给予此处的一名敌方单位在本回合内[S]-1。）\n当我据守一处战场时，如果你在此处控制着正面朝下的卡牌，则获得1分。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Evelynn"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "缴械"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": true,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-109-167.jpg",
+   "image": "res://assets/cards/images/rad-109-167.png",
+   "name_zh": "伊芙琳",
+   "name_en": "Evelynn, In Control",
+   "name_full": "伊芙琳 (Evelynn, In Control)"
+  },
+  {
+   "id": "rad-070-167",
+   "name": "先打再跟",
+   "code": "RAD-070/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "common",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 3,
+   "might": 0,
+   "power": 0,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n如果你已在本回合内将单位或装备打出过到战场，则此牌的费用减少[2]。\n给予一名单位在本回合内[S]+3。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "迅捷"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-070-167.jpg",
+   "image": "res://assets/cards/images/rad-070-167.png",
+   "name_zh": "先打再跟",
+   "name_en": "Hold 'Em",
+   "name_full": "先打再跟 (Hold 'Em)"
+  },
+  {
+   "id": "rad-131-167",
+   "name": "光照者教团",
+   "code": "RAD-131/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "rare",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 3,
+   "power": 1,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "当至少一名友方单位被摧毁时，给予一名友方单位[增益]。（如果其未拥有增益，则获得一个[S]+1增益。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "增益"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-131-167.jpg",
+   "image": "res://assets/cards/images/rad-131-167.png",
+   "name_zh": "光照者教团",
+   "name_en": "Demacian Illuminators",
+   "name_full": "光照者教团 (Demacian Illuminators)"
+  },
+  {
+   "id": "rad-124-167",
+   "name": "冥火销魂",
+   "code": "RAD-124/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "uncommon",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 0,
+   "power": 1,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "放逐一名不高于3[S]的单位或一件装备。[燃烧2]。（将你主牌堆顶部的两张牌放入你的废牌堆。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "燃烧2"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-124-167.jpg",
+   "image": "res://assets/cards/images/rad-124-167.png",
+   "name_zh": "冥火销魂",
+   "name_en": "Burn Away",
+   "name_full": "冥火销魂 (Burn Away)"
+  },
+  {
+   "id": "rad-011-167",
+   "name": "冥顽构装体",
+   "code": "RAD-011/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 4,
+   "might": 4,
+   "power": 0,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "[亮出]一个“机械”。（打出我时，你可以选择从手牌中展示一个“机械”，或挑选另一个友方“机械”。）\n如果你亮出，则我以活跃状态进场。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "亮出"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": true,
+    "bomb": false,
+    "mech": true
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-011-167.jpg",
+   "image": "res://assets/cards/images/rad-011-167.png",
+   "name_zh": "冥顽构装体",
+   "name_en": "Incorrigible Construct",
+   "name_full": "冥顽构装体 (Incorrigible Construct)"
+  },
+  {
+   "id": "rad-031-167",
+   "name": "冷面摆渡人",
+   "code": "RAD-031/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "calm"
+   ],
+   "domain_colors": [
+    "#48A87A"
+   ],
+   "domain_labels": [
+    "翠意"
+   ],
+   "legal": true,
+   "energy": 4,
+   "might": 2,
+   "power": 0,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "[坚守3]（只要我是防守方，便[S]+3。）\n当你将我打出到一处战场时，你可以选择将此处你控制的另一名单位移动到你的基地。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "坚守3"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-031-167.jpg",
+   "image": "res://assets/cards/images/rad-031-167.png",
+   "name_zh": "冷面摆渡人",
+   "name_en": "Stoic Ferryman",
+   "name_full": "冷面摆渡人 (Stoic Ferryman)"
+  },
+  {
+   "id": "rad-182-167",
+   "name": "凯隐",
+   "code": "RAD-182/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "showcase",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 6,
+   "might": 6,
+   "power": 1,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "[游走]\n如果我已在本回合内移动了两次，则我无法受到伤害。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Kayn",
+    "Ionia"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": true,
+   "kw": [
+    "游走"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-182-167.jpg",
+   "image": "res://assets/cards/images/rad-182-167.png",
+   "name_zh": "凯隐",
+   "name_en": "Kayn, Unleashed",
+   "name_full": "凯隐 (Kayn, Unleashed)"
+  },
+  {
+   "id": "rad-009-167",
+   "name": "分裂强袭机",
+   "code": "RAD-009/167",
+   "types": [],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 6,
+   "might": 3,
+   "power": 1,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "我以活跃状态进场。\n当你打出我时，在此处打出一个活跃的3[S]“机器人”单位指示物。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": true
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-009-167.jpg",
+   "image": "res://assets/cards/images/rad-009-167.png",
+   "name_zh": "分裂强袭机",
+   "name_en": "Antagonistic Apparatus",
+   "name_full": "分裂强袭机 (Antagonistic Apparatus)"
+  },
+  {
+   "id": "rad-049-167",
+   "name": "勤勉的机械匠",
+   "code": "RAD-049/167",
+   "types": [],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 4,
+   "might": 1,
+   "power": 0,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "当你打出我时，在此处打出一名3[S]的“机器人”单位指示物。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": true
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-049-167.jpg",
+   "image": "res://assets/cards/images/rad-049-167.png",
+   "name_zh": "勤勉的机械匠",
+   "name_en": "Industrious Mechsmith",
+   "name_full": "勤勉的机械匠 (Industrious Mechsmith)"
+  },
+  {
+   "id": "rad-063-167",
+   "name": "卡莎",
+   "code": "RAD-063/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "rare",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 5,
+   "might": 5,
+   "power": 1,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "[缴械]（当我进攻时，给予此处的一名敌方单位在本回合内[S]-1。）\n只要我处于法术对决中，你的法术便具有[反应]。（可在任意时机打出，甚至先于其他法术和技能的结算。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Kai'Sa",
+    "The Void"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "缴械",
+    "反应"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": true,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-063-167.jpg",
+   "image": "res://assets/cards/images/rad-063-167.png",
+   "name_zh": "卡莎",
+   "name_en": "Kai'Sa, Rebel",
+   "name_full": "卡莎 (Kai'Sa, Rebel)"
+  },
+  {
+   "id": "rad-081-167",
+   "name": "厄努克牛群",
+   "code": "RAD-081/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 6,
+   "might": 5,
+   "power": 0,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "[待命]（支付[A]正面朝下放置此牌，之后可支付[0]将其当作反应牌打出。）\n当你打出我时，给予一名友方单位在本回合内[S]+3，然后，如果我从正面朝下的状态被打出，则将我回收。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "待命"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-081-167.jpg",
+   "image": "res://assets/cards/images/rad-081-167.png",
+   "description": "[待命]（支付[A]正面朝下放置此牌，之后可支付[0]将其当作反应牌打出。）\n当你打出我时，给予一名友方单位在本回合内[S]+3，然后，如果我从正面朝下的状态被打出，则将我回收。",
+   "name_zh": "厄努克牛群",
+   "name_en": "Elnuk Herd",
+   "name_full": "厄努克牛群 (Elnuk Herd)"
+  },
+  {
+   "id": "rad-179-167",
+   "name": "厄斐琉斯",
+   "code": "RAD-179/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "showcase",
+   "domains": [
+    "calm"
+   ],
+   "domain_colors": [
+    "#48A87A"
+   ],
+   "domain_labels": [
+    "翠意"
+   ],
+   "legal": true,
+   "energy": 4,
+   "might": 4,
+   "power": 1,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "当你为我贴附一件武装时，选择一个在本回合内未选过的效果 —\n- 让两枚符文变为活跃状态。\n- 召出一枚休眠的符文。\n- 给予一名友方单位[增益]。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Aphelios",
+    "Mount Targon"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "增益"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-179-167.jpg",
+   "image": "res://assets/cards/images/rad-179-167.png",
+   "name_zh": "厄斐琉斯",
+   "name_en": "Aphelios, Exalted",
+   "name_full": "厄斐琉斯 (Aphelios, Exalted)"
+  },
+  {
+   "id": "rad-076-167",
+   "name": "古灵翼兽",
+   "code": "RAD-076/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 2,
+   "might": 1,
+   "power": 0,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "当我征服一处战场时，[获得][A]。（获得费用资源的技能无法成为其他法术的反应目标。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "获得"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-076-167.jpg",
+   "image": "res://assets/cards/images/rad-076-167.png",
+   "name_zh": "古灵翼兽",
+   "name_en": "Sneaky Zeebles",
+   "name_full": "古灵翼兽 (Sneaky Zeebles)"
+  },
+  {
+   "id": "rad-055-167",
+   "name": "叮响巡警",
+   "code": "RAD-055/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 2,
+   "power": 0,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "你的“机械”具有[缴械]。（当每个此类单位进攻时，给予该处的一名敌方单位在本回合内[S]-1。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "缴械"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": true,
+    "showoff": false,
+    "bomb": false,
+    "mech": true
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-055-167.jpg",
+   "image": "res://assets/cards/images/rad-055-167.png",
+   "name_zh": "叮响巡警",
+   "name_en": "Clanging Sentry",
+   "name_full": "叮响巡警 (Clanging Sentry)"
+  },
+  {
+   "id": "rad-112a-167",
+   "name": "吉格斯",
+   "code": "RAD-112a/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "showcase",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 4,
+   "might": 4,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "支付[1]，[T]：将一个“炸弹”装备指示物打出到一处战场。\n当我防守时，你可以选择摧毁一件友方装备，以此给予我在本回合内[S]+2。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Bandle City",
+    "吉格斯"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-112a-167.jpg",
+   "image": "res://assets/cards/images/rad-112a-167.png",
+   "name_zh": "吉格斯",
+   "name_en": "Ziggs, Explosive",
+   "name_full": "吉格斯 (Ziggs, Explosive)"
+  },
+  {
+   "id": "rad-126-167",
+   "name": "哀戚悲灵",
+   "code": "RAD-126/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 4,
+   "might": 1,
+   "power": 0,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "[绝念][>] 你可以选择摧毁此处的一个单位或装备。（当我被摧毁后，发动此效果。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Spirit"
+   ],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "绝念"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-126-167.jpg",
+   "image": "res://assets/cards/images/rad-126-167.png",
+   "name_zh": "哀戚悲灵",
+   "name_en": "Mournful Spirit",
+   "name_full": "哀戚悲灵 (Mournful Spirit)"
+  },
+  {
+   "id": "rad-133-167",
+   "name": "嘉文四世",
+   "code": "RAD-133/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "rare",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 7,
+   "might": 7,
+   "power": 1,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "[强攻]（只要我是进攻方，便[S]+1。） \n[壁垒]（必须先为我分配战斗伤害。） \n当我进攻时，你可以选择将你控制的一名单位移动到我所在的战场。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Demacia",
+    "嘉文四世"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "强攻",
+    "壁垒"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-133-167.jpg",
+   "image": "res://assets/cards/images/rad-133-167.png",
+   "name_zh": "嘉文四世",
+   "name_en": "Jarvan IV, Royal Heir",
+   "name_full": "嘉文四世 (Jarvan IV, Royal Heir)"
+  },
+  {
+   "id": "rad-030-167",
+   "name": "圣所保管员",
+   "code": "RAD-030/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "calm"
+   ],
+   "domain_colors": [
+    "#48A87A"
+   ],
+   "domain_labels": [
+    "翠意"
+   ],
+   "legal": true,
+   "energy": 5,
+   "might": 5,
+   "power": 0,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "当你打出一张法力费用不低于[7]的卡牌时，让我变为活跃状态。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-030-167.jpg",
+   "image": "res://assets/cards/images/rad-030-167.png",
+   "name_zh": "圣所保管员",
+   "name_en": "Sanctum Conservator",
+   "name_full": "圣所保管员 (Sanctum Conservator)"
+  },
+  {
+   "id": "rad-128-167",
+   "name": "坚定游骑",
+   "code": "RAD-128/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 4,
+   "might": 3,
+   "power": 0,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "[壁垒]（必须先为我分配战斗伤害。）\n只要我所在的战场有不少于两个其他友方单位和/或装备，我便具有[S]+2。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "壁垒"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-128-167.jpg",
+   "image": "res://assets/cards/images/rad-128-167.png",
+   "name_zh": "坚定游骑",
+   "name_en": "Steadfast Outrider",
+   "name_full": "坚定游骑 (Steadfast Outrider)"
+  },
+  {
+   "id": "rad-083-167",
+   "name": "坚毅牧羊人",
+   "code": "RAD-083/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 4,
+   "might": 2,
+   "power": 0,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "[坚守2]（只要我是防守方，便[S]+2。）\n当你打出我时，你可以选择摧毁一件法力费用不高于[4]的装备。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "坚守2"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-083-167.jpg",
+   "image": "res://assets/cards/images/rad-083-167.png",
+   "name_zh": "坚毅牧羊人",
+   "name_en": "Stalwart Goatherd",
+   "name_full": "坚毅牧羊人 (Stalwart Goatherd)"
+  },
+  {
+   "id": "rad-088-167",
+   "name": "坚毅生还者",
+   "code": "RAD-088/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "rare",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 2,
+   "might": 2,
+   "power": 1,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "[强攻2]，[坚守2]（只要我是进攻方或防守方，便[S]+2。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "强攻2",
+    "坚守2"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-088-167.jpg",
+   "image": "res://assets/cards/images/rad-088-167.png",
+   "name_zh": "坚毅生还者",
+   "name_en": "Staunch Survivor",
+   "name_full": "坚毅生还者 (Staunch Survivor)"
+  },
+  {
+   "id": "rad-093-167",
+   "name": "处置专家",
+   "code": "RAD-093/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 4,
+   "might": 3,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "如果你没有控制其他单位，则我以活跃状态进场。\n[缴械2]（当我进攻时，给予此处的一名敌方单位在本回合内[S]-2。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "缴械2"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": true,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-093-167.jpg",
+   "image": "res://assets/cards/images/rad-093-167.png",
+   "name_zh": "处置专家",
+   "name_en": "Disposal Expert",
+   "name_full": "处置专家 (Disposal Expert)"
+  },
+  {
+   "id": "rad-084-167",
+   "name": "天崩地裂",
+   "code": "RAD-084/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "rare",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 4,
+   "might": 0,
+   "power": 1,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "对手在本回合内无法打出法术。 \n将一名友方单位移动到一处敌方占领的战场。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-084-167.jpg",
+   "image": "res://assets/cards/images/rad-084-167.png",
+   "name_zh": "天崩地裂",
+   "name_en": "Cataclysm",
+   "name_full": "天崩地裂 (Cataclysm)"
+  },
+  {
+   "id": "rad-092-167",
+   "name": "天界双足龙",
+   "code": "RAD-092/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "epic",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 7,
+   "might": 7,
+   "power": 0,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "如果你将召出符文，则改为召出同等数量的符文，外加一枚休眠的符文。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Dragon"
+   ],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-092-167.jpg",
+   "image": "res://assets/cards/images/rad-092-167.png",
+   "name_zh": "天界双足龙",
+   "name_en": "Seraphic Wyvern",
+   "name_full": "天界双足龙 (Seraphic Wyvern)"
+  },
+  {
+   "id": "rad-178-167",
+   "name": "奎桑提",
+   "code": "RAD-178/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "showcase",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 5,
+   "might": 4,
+   "power": 0,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "[急速]\n[坚守2]\n当我据守一处战场时，召出一枚符文。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Shurima",
+    "奎桑提"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "急速",
+    "坚守2"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效；移速档生效",
+   "thumb": "res://proto/thumbs/rad-178-167.jpg",
+   "image": "res://assets/cards/images/rad-178-167.png",
+   "name_zh": "奎桑提",
+   "name_en": "K'Sante, Courageous",
+   "name_full": "奎桑提 (K'Sante, Courageous)"
+  },
+  {
+   "id": "rad-068a-167",
+   "name": "奥莉安娜",
+   "code": "RAD-068a/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "showcase",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 5,
+   "might": 5,
+   "power": 0,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "每回合限一次，只要我位于战场上，你便可以选择减少支付[1]和[A]来打出一件装备。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Piltover",
+    "奥莉安娜"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-068a-167.jpg",
+   "image": "res://assets/cards/images/rad-068a-167.png",
+   "name_zh": "奥莉安娜",
+   "name_en": "Orianna, Mechanical Marvel",
+   "name_full": "奥莉安娜 (Orianna, Mechanical Marvel)"
+  },
+  {
+   "id": "rad-106-167",
+   "name": "好东西",
+   "code": "RAD-106/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "uncommon",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 0,
+   "power": 1,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "[部署]（仅能将此牌打出到战场上。当对手据守此处时，摧毁此牌。）\n当你打出此牌时，弃置一张手牌，然后抽三张牌。\n当你据守此处时，让此牌返回其所属的手牌。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Device"
+   ],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "部署"
+   ],
+   "rad": {
+    "deploy": true,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-106-167.jpg",
+   "image": "res://assets/cards/images/rad-106-167.png",
+   "name_zh": "好东西",
+   "name_en": "The Good Stuff",
+   "name_full": "好东西 (The Good Stuff)"
+  },
+  {
+   "id": "rad-167-167",
+   "name": "妮蔻",
+   "code": "RAD-167/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "epic",
+   "domains": [
+    "colorless"
+   ],
+   "domain_colors": [],
+   "domain_labels": [],
+   "legal": true,
+   "energy": 6,
+   "might": 4,
+   "power": 1,
+   "power_domain": "",
+   "power_label": "",
+   "desc": "（中立卡牌可放入任意特性的卡组。）如果你的卡组中包含妮蔻，则在起始传奇之外，选择最多三名不同的传奇。（“不同”指的是卡牌名称各不相同。）当你打出我时，选择所选传奇中的其中一名，并于我在场上期间，将其加入你的传奇区域。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Ixtal",
+    "妮蔻"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-167-167.jpg",
+   "image": "res://assets/cards/images/rad-167-167.png",
+   "description": "（中立卡牌可放入任意特性的卡组。）如果你的卡组中包含妮蔻，则在起始传奇之外，选择最多三名不同的传奇。（“不同”指的是卡牌名称各不相同。）当你打出我时，选择所选传奇中的其中一名，并于我在场上期间，将其加入你的传奇区域。",
+   "name_zh": "妮蔻",
+   "name_en": "Neeko, Blending In",
+   "name_full": "妮蔻 (Neeko, Blending In)"
+  },
+  {
+   "id": "rad-123-167",
+   "name": "守护者之盾",
+   "code": "RAD-123/167",
+   "types": [],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 1,
+   "power": 1,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "[灵便]（此牌具有[反应]。当你打出此牌时，将其贴附到你控制的一名单位上。）\n[装配][1]（支付[1]：将此牌贴附到你控制的一名单位上。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "灵便",
+    "反应",
+    "装配"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-123-167.jpg",
+   "image": "res://assets/cards/images/rad-123-167.png",
+   "name_zh": "守护者之盾",
+   "name_en": "Protector's Shield",
+   "name_full": "守护者之盾 (Protector's Shield)"
+  },
+  {
+   "id": "rad-096-167",
+   "name": "定点爆破",
+   "code": "RAD-096/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "common",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 0,
+   "power": 1,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n移动一名友方单位，然后将一个“炸弹”装备指示物打出到一处战场。（其具有[部署]。当其被摧毁时，对该处的一名敌方单位造成2点伤害，并摧毁你在该处的其他“炸弹”。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "迅捷",
+    "部署"
+   ],
+   "rad": {
+    "deploy": true,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-096-167.jpg",
+   "image": "res://assets/cards/images/rad-096-167.png",
+   "name_zh": "定点爆破",
+   "name_en": "Satchel Charge",
+   "name_full": "定点爆破 (Satchel Charge)"
+  },
+  {
+   "id": "rad-129-167",
+   "name": "崔法利队长",
+   "code": "RAD-129/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 1,
+   "power": 0,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "当你打出我时，查看你主牌堆顶部的四张牌。你可以从中展示一张法力费用不高于[3]且符能费用不高于[A]的单位或装备牌，并抽取该卡牌。回收其余的卡牌。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-129-167.jpg",
+   "image": "res://assets/cards/images/rad-129-167.png",
+   "name_zh": "崔法利队长",
+   "name_en": "Trifarian Captain",
+   "name_full": "崔法利队长 (Trifarian Captain)"
+  },
+  {
+   "id": "rad-099-167",
+   "name": "巧言说客",
+   "code": "RAD-099/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 3,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "当你打出我时，选择一名对手。你与该玩家各抽一张牌。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-099-167.jpg",
+   "image": "res://assets/cards/images/rad-099-167.png",
+   "name_zh": "巧言说客",
+   "name_en": "Suave Negotiator",
+   "name_full": "巧言说客 (Suave Negotiator)"
+  },
+  {
+   "id": "rad-118-167",
+   "name": "帝皇令使",
+   "code": "RAD-118/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 5,
+   "might": 3,
+   "power": 0,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "当你打出我时，选择一名友方单位。其基础战力在本回合内变为5。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-118-167.jpg",
+   "image": "res://assets/cards/images/rad-118-167.png",
+   "name_zh": "帝皇令使",
+   "name_en": "Herald of the Emperor",
+   "name_full": "帝皇令使 (Herald of the Emperor)"
+  },
+  {
+   "id": "rad-027-167",
+   "name": "幻彩飞禽",
+   "code": "RAD-027/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "calm"
+   ],
+   "domain_colors": [
+    "#48A87A"
+   ],
+   "domain_labels": [
+    "翠意"
+   ],
+   "legal": true,
+   "energy": 3,
+   "might": 3,
+   "power": 0,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "[T]：给予一名单位[增益]。如果该单位已拥有增益，则改为给予其在本回合内[S]+2。（给予一名单位增益，即让未拥有增益的单位获得一个[S]+1增益。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "增益"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-027-167.jpg",
+   "image": "res://assets/cards/images/rad-027-167.png",
+   "name_zh": "幻彩飞禽",
+   "name_en": "Iridescent Avian",
+   "name_full": "幻彩飞禽 (Iridescent Avian)"
+  },
+  {
+   "id": "rad-024-167",
+   "name": "幻梦之根",
+   "code": "RAD-024/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "common",
+   "domains": [
+    "calm"
+   ],
+   "domain_colors": [
+    "#48A87A"
+   ],
+   "domain_labels": [
+    "翠意"
+   ],
+   "legal": true,
+   "energy": 2,
+   "might": 0,
+   "power": 0,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "[部署]（仅能将此牌打出到战场上。当对手据守此处时，摧毁此牌。）\n当你在此处赢得一场战斗时，抽一张牌。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Device"
+   ],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "部署"
+   ],
+   "rad": {
+    "deploy": true,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-024-167.jpg",
+   "image": "res://assets/cards/images/rad-024-167.png",
+   "name_zh": "幻梦之根",
+   "name_en": "Blossoming Dreamroot",
+   "name_full": "幻梦之根 (Blossoming Dreamroot)"
+  },
+  {
+   "id": "rad-077-167",
+   "name": "弗雷尔卓德之怒",
+   "code": "RAD-077/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 9,
+   "might": 7,
+   "power": 0,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "我以活跃状态进场。\n[坚守3]（只要我是防守方，便[S]+3。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "坚守3"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-077-167.jpg",
+   "image": "res://assets/cards/images/rad-077-167.png",
+   "name_zh": "弗雷尔卓德之怒",
+   "name_en": "Wrath of the Freljord",
+   "name_full": "弗雷尔卓德之怒 (Wrath of the Freljord)"
+  },
+  {
+   "id": "rad-005-167",
+   "name": "弥留之灵",
+   "code": "RAD-005/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 2,
+   "power": 0,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "如果本回合内有友方单位或装备被摧毁，则我以活跃状态进场。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-005-167.jpg",
+   "image": "res://assets/cards/images/rad-005-167.png",
+   "name_zh": "弥留之灵",
+   "name_en": "Lingering Animus",
+   "name_full": "弥留之灵 (Lingering Animus)"
+  },
+  {
+   "id": "rad-002-167",
+   "name": "征服之旗",
+   "code": "RAD-002/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "common",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 1,
+   "might": 0,
+   "power": 1,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "[部署]（仅能将此牌打出到战场上。当对手据守此处时，摧毁此牌。）\n此处的友方单位具有[强攻]。（只要他们是进攻方，便[S]+1。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Device"
+   ],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "部署",
+    "强攻"
+   ],
+   "rad": {
+    "deploy": true,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-002-167.jpg",
+   "image": "res://assets/cards/images/rad-002-167.png",
+   "name_zh": "征服之旗",
+   "name_en": "Banner of Conquest",
+   "name_full": "征服之旗 (Banner of Conquest)"
+  },
+  {
+   "id": "rad-014-167",
+   "name": "微光泳者",
+   "code": "RAD-014/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 3,
+   "power": 0,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "你可以选择摧毁一个友方单位或装备，作为打出我的额外费用。\n当你打出我时，如果你支付了该额外费用，则对一名单位造成2点伤害。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-014-167.jpg",
+   "image": "res://assets/cards/images/rad-014-167.png",
+   "name_zh": "微光泳者",
+   "name_en": "Shimmering Swimmer",
+   "name_full": "微光泳者 (Shimmering Swimmer)"
+  },
+  {
+   "id": "rad-156-167",
+   "name": "德邦军旗",
+   "code": "RAD-156/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "epic",
+   "domains": [
+    "body",
+    "order"
+   ],
+   "domain_colors": [
+    "#E0873A",
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "摧破",
+    "序理"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 0,
+   "power": 1,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "[部署]（仅能将此牌打出到战场上。当对手据守此处时，摧毁此牌。）\n当至少一名友方单位进攻此处时，给予其中一名在本回合内[S]+2。\n当你据守此处时，你可以选择让此牌返回其所属的手牌。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Device",
+    "嘉文四世"
+   ],
+   "super_types": [
+    "Signature"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "部署"
+   ],
+   "rad": {
+    "deploy": true,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-156-167.jpg",
+   "image": "res://assets/cards/images/rad-156-167.png",
+   "name_zh": "德邦军旗",
+   "name_en": "Demacian Standard",
+   "name_full": "德邦军旗 (Demacian Standard)"
+  },
+  {
+   "id": "rad-058-167",
+   "name": "怒海法师",
+   "code": "RAD-058/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 4,
+   "might": 3,
+   "power": 1,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "[急速]（你可以选择额外支付[1]和[C]，让我以活跃状态进场。）\n当你打出我时，给予一名敌方单位在本回合内[S]-3。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "急速"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-058-167.jpg",
+   "image": "res://assets/cards/images/rad-058-167.png",
+   "name_zh": "怒海法师",
+   "name_en": "Riptide Mage",
+   "name_full": "怒海法师 (Riptide Mage)"
+  },
+  {
+   "id": "rad-102-167",
+   "name": "恶魔魅影",
+   "code": "RAD-102/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "uncommon",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 0,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "[待命]（支付[A]正面朝下放置此牌，之后可支付[0]将其当作反应牌打出。）\n选择一名友方单位，然后选择一个效果 —\n- 将其移动到一处开放战场。 \n- 如果没有开放战场，则给予其在本回合内[游走]。（它可以从战场移动到其他战场。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": true,
+   "kw": [
+    "待命",
+    "游走"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-102-167.jpg",
+   "image": "res://assets/cards/images/rad-102-167.png",
+   "name_zh": "恶魔魅影",
+   "name_en": "Demon Shade",
+   "name_full": "恶魔魅影 (Demon Shade)"
+  },
+  {
+   "id": "rad-008-167",
+   "name": "战争斥候",
+   "code": "RAD-008/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 2,
+   "power": 0,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "[急速]（你可以选择额外支付[1]和[C]，让我以活跃状态进场。）\n当你打出我时，给予一名单位在本回合内[S]+2。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "急速"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-008-167.jpg",
+   "image": "res://assets/cards/images/rad-008-167.png",
+   "name_zh": "战争斥候",
+   "name_en": "War Scout",
+   "name_full": "战争斥候 (War Scout)"
+  },
+  {
+   "id": "rad-007-167",
+   "name": "战争集结",
+   "code": "RAD-007/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "common",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 0,
+   "power": 1,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "选择一处敌方占领的战场。在该处打出三名1[S]的“随从”单位指示物。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-007-167.jpg",
+   "image": "res://assets/cards/images/rad-007-167.png",
+   "name_zh": "战争集结",
+   "name_en": "Rally for War",
+   "name_full": "战争集结 (Rally for War)"
+  },
+  {
+   "id": "rad-032-167",
+   "name": "战前仪式",
+   "code": "RAD-032/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "uncommon",
+   "domains": [
+    "calm"
+   ],
+   "domain_colors": [
+    "#48A87A"
+   ],
+   "domain_labels": [
+    "翠意"
+   ],
+   "legal": true,
+   "energy": 2,
+   "might": 0,
+   "power": 0,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）\n[亮出]一件装备。（打出此牌时，你可以选择从手牌中展示一件装备，或挑选一件友方装备。）\n给予一名单位在本回合内[S]+2。如果你亮出，则让最多两枚符文变为活跃状态。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "反应",
+    "亮出"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": true,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-032-167.jpg",
+   "image": "res://assets/cards/images/rad-032-167.png",
+   "name_zh": "战前仪式",
+   "name_en": "Battle Preparations",
+   "name_full": "战前仪式 (Battle Preparations)"
+  },
+  {
+   "id": "rad-130-167",
+   "name": "战地甲胄师",
+   "code": "RAD-130/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "rare",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 3,
+   "power": 0,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "当战场上的一件友方装备被摧毁时，你可以选择支付[1]，以此让其返回其所属的手牌。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-130-167.jpg",
+   "image": "res://assets/cards/images/rad-130-167.png",
+   "name_zh": "战地甲胄师",
+   "name_en": "Battlefield Armorer",
+   "name_full": "战地甲胄师 (Battlefield Armorer)"
+  },
+  {
+   "id": "rad-033-167",
+   "name": "指令：攻击",
+   "code": "RAD-033/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "uncommon",
+   "domains": [
+    "calm"
+   ],
+   "domain_colors": [
+    "#48A87A"
+   ],
+   "domain_labels": [
+    "翠意"
+   ],
+   "legal": true,
+   "energy": 1,
+   "might": 0,
+   "power": 1,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "选择一个效果 —\n- 将一件拥有[部署]的友方装备移动到一处战场。\n- 查看你主牌堆顶部的五张牌。你可以选择从中展示一件装备，并抽取该卡牌。回收其余的卡牌。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "部署"
+   ],
+   "rad": {
+    "deploy": true,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-033-167.jpg",
+   "image": "res://assets/cards/images/rad-033-167.png",
+   "name_zh": "指令：攻击",
+   "name_en": "Command: Attack",
+   "name_full": "指令：攻击 (Command: Attack)"
+  },
+  {
+   "id": "rad-113-167",
+   "name": "提灯亚龙",
+   "code": "RAD-113/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "epic",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 8,
+   "might": 8,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "[法盾]（对手必须支付[A]才能将我选作法术或技能的目标。）\n[T]：选择一名对手。该对手必须将其控制的一名单位移动到我所在的战场。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "法盾"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-113-167.jpg",
+   "image": "res://assets/cards/images/rad-113-167.png",
+   "name_zh": "提灯亚龙",
+   "name_en": "Angler Wyrm",
+   "name_full": "提灯亚龙 (Angler Wyrm)"
+  },
+  {
+   "id": "rad-073-167",
+   "name": "搜刮来的武器堆",
+   "code": "RAD-073/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "common",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 1,
+   "might": 0,
+   "power": 0,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "[部署]（仅能将此牌打出到战场上。当对手据守此处时，摧毁此牌。）\n当你打出此牌时，或当你征服此处时，给予一名友方单位[增益]。（如果其未拥有增益，则获得一个[S]+1增益。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Device"
+   ],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "部署",
+    "增益"
+   ],
+   "rad": {
+    "deploy": true,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-073-167.jpg",
+   "image": "res://assets/cards/images/rad-073-167.png",
+   "name_zh": "搜刮来的武器堆",
+   "name_en": "Pillaged Armory",
+   "name_full": "搜刮来的武器堆 (Pillaged Armory)"
+  },
+  {
+   "id": "rad-150-167",
+   "name": "放逐之锋",
+   "code": "RAD-150/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "epic",
+   "domains": [
+    "calm",
+    "chaos"
+   ],
+   "domain_colors": [
+    "#48A87A",
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "翠意",
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 3,
+   "power": 1,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "[装配] — 支付[A]或让一名友方单位变为休眠状态。（支付此费用：将此牌贴附到你控制的一名单位上。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Equipment",
+    "Riven"
+   ],
+   "super_types": [
+    "Signature"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "装配"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-150-167.jpg",
+   "image": "res://assets/cards/images/rad-150-167.png",
+   "name_zh": "放逐之锋",
+   "name_en": "Blade of the Exile",
+   "name_full": "放逐之锋 (Blade of the Exile)"
+  },
+  {
+   "id": "rad-104-167",
+   "name": "无情潜伏者",
+   "code": "RAD-104/167",
+   "types": [],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 5,
+   "might": 5,
+   "power": 1,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "[T]：[眩晕]一名敌方单位。（使其在本回合内无法造成战斗伤害。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "眩晕"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-104-167.jpg",
+   "image": "res://assets/cards/images/rad-104-167.png",
+   "name_zh": "无情潜伏者",
+   "name_en": "Pitiless Stalker",
+   "name_full": "无情潜伏者 (Pitiless Stalker)"
+  },
+  {
+   "id": "rad-101-167",
+   "name": "无法拒绝的提议",
+   "code": "RAD-101/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "uncommon",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 0,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n摧毁一件装备。其控制者打出一个休眠的“金币”装备指示物。（其具有“[反应][>] 摧毁此牌，[T]：[获得][A]。”）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "迅捷",
+    "反应",
+    "获得"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-101-167.jpg",
+   "image": "res://assets/cards/images/rad-101-167.png",
+   "name_zh": "无法拒绝的提议",
+   "name_en": "An Offer You Can't Refuse",
+   "name_full": "无法拒绝的提议 (An Offer You Can't Refuse)"
+  },
+  {
+   "id": "rad-051-167",
+   "name": "时光交错",
+   "code": "RAD-051/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "common",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 0,
+   "power": 1,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "让一名友方单位返回其所属的手牌，作为打出此牌的额外费用。\n对战场上的一名单位造成5点伤害。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-051-167.jpg",
+   "image": "res://assets/cards/images/rad-051-167.png",
+   "name_zh": "时光交错",
+   "name_en": "Parallel Convergence",
+   "name_full": "时光交错 (Parallel Convergence)"
+  },
+  {
+   "id": "rad-140-167",
+   "name": "时空断裂",
+   "code": "RAD-140/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "epic",
+   "domains": [
+    "fury",
+    "mind"
+   ],
+   "domain_colors": [
+    "#D9483E",
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "炽烈",
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 0,
+   "power": 0,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "支付任意数量的符能，作为打出此牌的额外费用。\n放逐同样数量的你所控制的单位，然后，于每个所放逐的单位，其所属者将其打出回到相同位置或到其基地，无视其费用。（顺序由你决定。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Ekko"
+   ],
+   "super_types": [
+    "Signature"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-140-167.jpg",
+   "image": "res://assets/cards/images/rad-140-167.png",
+   "name_zh": "时空断裂",
+   "name_en": "Chronobreak",
+   "name_full": "时空断裂 (Chronobreak)"
+  },
+  {
+   "id": "rad-115-167",
+   "name": "易位法师",
+   "code": "RAD-115/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "epic",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 6,
+   "might": 4,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "支付[C]，[T]：让一名友方单位返回其所属的手牌。你可以选择打出一名战力低于该单位的单位，无视其费用。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-115-167.jpg",
+   "image": "res://assets/cards/images/rad-115-167.png",
+   "name_zh": "易位法师",
+   "name_en": "Transpositionist",
+   "name_full": "易位法师 (Transpositionist)"
+  },
+  {
+   "id": "rad-103-167",
+   "name": "暗巷守护者",
+   "code": "RAD-103/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 3,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "[待命]（支付[A]正面朝下放置此牌，之后可支付[0]将其当作反应牌打出。）\n[亮出]一张拥有[待命]的卡牌。（打出我时，你可以选择从手牌中展示一张此类卡牌，或挑选场上另一张友方的此类卡牌。）\n当你打出我时，如果你亮出，则[获得][A]。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "待命",
+    "亮出",
+    "待命",
+    "获得"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": true,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-103-167.jpg",
+   "image": "res://assets/cards/images/rad-103-167.png",
+   "name_zh": "暗巷守护者",
+   "name_en": "Gutter Guardian",
+   "name_full": "暗巷守护者 (Gutter Guardian)"
+  },
+  {
+   "id": "rad-154-167",
+   "name": "最终抚慰",
+   "code": "RAD-154/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "epic",
+   "domains": [
+    "body",
+    "chaos"
+   ],
+   "domain_colors": [
+    "#E0873A",
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "摧破",
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 0,
+   "power": 0,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）你在本回合内打出的下一名单位，包括从正面朝下的状态打出的，可被打出到任意战场。当你打出该单位时，给予其[增益]。（如果其未拥有增益，则获得一个[S]+1 增益。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Evelynn"
+   ],
+   "super_types": [
+    "Signature"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "反应",
+    "增益"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-154-167.jpg",
+   "image": "res://assets/cards/images/rad-154-167.png",
+   "description": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）你在本回合内打出的下一名单位，包括从正面朝下的状态打出的，可被打出到任意战场。当你打出该单位时，给予其[增益]。（如果其未拥有增益，则获得一个[S]+1 增益。）",
+   "name_zh": "最终抚慰",
+   "name_en": "Last Caress",
+   "name_full": "最终抚慰 (Last Caress)"
+  },
+  {
+   "id": "rad-085-167",
+   "name": "格雷福斯",
+   "code": "RAD-085/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "rare",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 5,
+   "might": 4,
+   "power": 1,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "当我进攻或防守时，对此处的所有敌方单位各造成等同于我战力的伤害。\n我无法造成战斗伤害。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Bilgewater",
+    "格雷福斯"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-085-167.jpg",
+   "image": "res://assets/cards/images/rad-085-167.png",
+   "name_zh": "格雷福斯",
+   "name_en": "Graves, Blasting Through",
+   "name_full": "格雷福斯 (Graves, Blasting Through)"
+  },
+  {
+   "id": "rad-003-167",
+   "name": "比港追捕者",
+   "code": "RAD-003/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 3,
+   "power": 0,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "当你打出我时，对最多两名单位各造成1点伤害。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-003-167.jpg",
+   "image": "res://assets/cards/images/rad-003-167.png",
+   "name_zh": "比港追捕者",
+   "name_en": "Bilgewater Tracker",
+   "name_full": "比港追捕者 (Bilgewater Tracker)"
+  },
+  {
+   "id": "rad-181-167",
+   "name": "永恩",
+   "code": "RAD-181/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "showcase",
+   "domains": [
+    "calm",
+    "body"
+   ],
+   "domain_colors": [
+    "#48A87A",
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "翠意",
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 5,
+   "might": 5,
+   "power": 1,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "[百炼]（当你打出我时，你可以选择为我[装配]你的一件武装，其装配费用减少[A]。可选择已贴附的武装。）当我征服一处未受控制的战场时，对基地中的一名敌方单位造成等同于我战力的伤害。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Yone",
+    "Ionia",
+    "Demon"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "百炼"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-181-167.jpg",
+   "image": "res://assets/cards/images/rad-181-167.png",
+   "name_zh": "永恩",
+   "name_en": "Yone, Blademaster",
+   "name_full": "永恩 (Yone, Blademaster)"
+  },
+  {
+   "id": "rad-125-167",
+   "name": "沙丘吞噬者",
+   "code": "RAD-125/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 7,
+   "might": 7,
+   "power": 1,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "你可以选择摧毁一名友方单位，作为打出我的额外费用。若如此做，则我的费用减少[2]。\n[法盾]（对手必须支付[A]才能将我选作法术或技能的目标。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "法盾"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-125-167.jpg",
+   "image": "res://assets/cards/images/rad-125-167.png",
+   "name_zh": "沙丘吞噬者",
+   "name_en": "Dune Devourer",
+   "name_full": "沙丘吞噬者 (Dune Devourer)"
+  },
+  {
+   "id": "rad-089-167",
+   "name": "泰坦圣祠",
+   "code": "RAD-089/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "rare",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 3,
+   "might": 0,
+   "power": 0,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "当你打出一名战力高于场上其他所有单位的单位时，让我变为休眠状态，以此抽一张牌。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Device"
+   ],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-089-167.jpg",
+   "image": "res://assets/cards/images/rad-089-167.png",
+   "name_zh": "泰坦圣祠",
+   "name_en": "Titanic Shrine",
+   "name_full": "泰坦圣祠 (Titanic Shrine)"
+  },
+  {
+   "id": "rad-082-167",
+   "name": "洪荒咆哮",
+   "code": "RAD-082/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "uncommon",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 4,
+   "might": 0,
+   "power": 2,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "[亮出]一名单位。（打出此牌时，你可以选择从手牌中展示一名单位，或挑选一名友方单位。）\n如果你亮出了一名单位，则对一名单位造成等同于你所亮出单位战力的伤害。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "亮出"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": true,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-082-167.jpg",
+   "image": "res://assets/cards/images/rad-082-167.png",
+   "name_zh": "洪荒咆哮",
+   "name_en": "Primordial Roar",
+   "name_full": "洪荒咆哮 (Primordial Roar)"
+  },
+  {
+   "id": "rad-097-167",
+   "name": "浅滩海妖",
+   "code": "RAD-097/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "common",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 1,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "[缴械]（当我进攻时，给予此处的一名敌方单位在本回合内[S]-1。）\n[游走]（我可以从战场移动到其他战场。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": true,
+   "kw": [
+    "缴械",
+    "游走"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": true,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-097-167.jpg",
+   "image": "res://assets/cards/images/rad-097-167.png",
+   "name_zh": "浅滩海妖",
+   "name_en": "Siren of the Shallows",
+   "name_full": "浅滩海妖 (Siren of the Shallows)"
+  },
+  {
+   "id": "rad-142-167",
+   "name": "海克斯爆破雷区",
+   "code": "RAD-142/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "epic",
+   "domains": [
+    "fury",
+    "chaos"
+   ],
+   "domain_colors": [
+    "#D9483E",
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "炽烈",
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 0,
+   "power": 1,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n摧毁任意数量的友方“炸弹”指示物。在回合结束时，将同样数量的“炸弹”指示物打出到一处单一战场。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "吉格斯"
+   ],
+   "super_types": [
+    "Signature"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "迅捷"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-142-167.jpg",
+   "image": "res://assets/cards/images/rad-142-167.png",
+   "name_zh": "海克斯爆破雷区",
+   "name_en": "Hexplosive Minefield",
+   "name_full": "海克斯爆破雷区 (Hexplosive Minefield)"
+  },
+  {
+   "id": "rad-098-167",
+   "name": "海妖之歌",
+   "code": "RAD-098/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "common",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 0,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）\n移动一名在本回合内移动过的敌方单位。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "反应"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-098-167.jpg",
+   "image": "res://assets/cards/images/rad-098-167.png",
+   "name_zh": "海妖之歌",
+   "name_en": "Siren's Song",
+   "name_full": "海妖之歌 (Siren's Song)"
+  },
+  {
+   "id": "rad-048-167",
+   "name": "清籁穿云",
+   "code": "RAD-048/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "common",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 0,
+   "power": 0,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）\n给予一名单位在本回合内-[S]，其数值等同于你所控制的休眠单位数量。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "反应"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-048-167.jpg",
+   "image": "res://assets/cards/images/rad-048-167.png",
+   "name_zh": "清籁穿云",
+   "name_en": "High Note",
+   "name_full": "清籁穿云 (High Note)"
+  },
+  {
+   "id": "rad-072-167",
+   "name": "满载的旅人",
+   "code": "RAD-072/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "common",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 2,
+   "might": 2,
+   "power": 0,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "只要我所在的战场上有拥有[部署]的友方装备，我便具有[S]+1。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "部署"
+   ],
+   "rad": {
+    "deploy": true,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-072-167.jpg",
+   "image": "res://assets/cards/images/rad-072-167.png",
+   "name_zh": "满载的旅人",
+   "name_en": "Overloaded Traveler",
+   "name_full": "满载的旅人 (Overloaded Traveler)"
+  },
+  {
+   "id": "rad-116-167",
+   "name": "演出海报",
+   "code": "RAD-116/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "common",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 1,
+   "might": 0,
+   "power": 0,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "[部署]（仅能将此牌打出到战场上。当对手据守此处时，摧毁此牌。）\n当你打出此牌时，或当你征服此处时，你可以选择支付[1]，以此打出一名1[S]的“随从”单位指示物到你的基地。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Device"
+   ],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "部署"
+   ],
+   "rad": {
+    "deploy": true,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-116-167.jpg",
+   "image": "res://assets/cards/images/rad-116-167.png",
+   "name_zh": "演出海报",
+   "name_en": "Concert Poster",
+   "name_full": "演出海报 (Concert Poster)"
+  },
+  {
+   "id": "rad-152-167",
+   "name": "炫音返场",
+   "code": "RAD-152/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "epic",
+   "domains": [
+    "mind",
+    "order"
+   ],
+   "domain_colors": [
+    "#3E9BE0",
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "灵光",
+    "序理"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 0,
+   "power": 1,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "选择两个效果 —\n- 对一名单位造成2点伤害。\n- 打出两名1[S]的“随从”单位指示物。\n- 给予最多两名单位在本回合内[S]+1。\n- 查看你主牌堆顶部的两张牌，抽取其中一张，并将另一张回收。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "萨勒芬妮"
+   ],
+   "super_types": [
+    "Signature"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-152-167.jpg",
+   "image": "res://assets/cards/images/rad-152-167.png",
+   "name_zh": "炫音返场",
+   "name_en": "Encore",
+   "name_full": "炫音返场 (Encore)"
+  },
+  {
+   "id": "rad-019-167",
+   "name": "焰烙劫掠者",
+   "code": "RAD-019/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "rare",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 6,
+   "might": 6,
+   "power": 1,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "我以活跃状态进场。\n当你打出我时，让所有敌方单位变为活跃状态。\n其他单位以活跃状态进场。\n所有单位无法在唤醒阶段变为活跃状态。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-019-167.jpg",
+   "image": "res://assets/cards/images/rad-019-167.png",
+   "name_zh": "焰烙劫掠者",
+   "name_en": "Firebrand Raider",
+   "name_full": "焰烙劫掠者 (Firebrand Raider)"
+  },
+  {
+   "id": "rad-066-167",
+   "name": "熔炉之灵",
+   "code": "RAD-066/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "rare",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 6,
+   "might": 4,
+   "power": 1,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "你可以选择让一件友方装备返回其所属的手牌，作为打出我的额外费用。\n当你打出我时，如果你支付了该额外费用，则让我变为活跃状态，并给予我在本回合内等同于你所返回的装备法力费用的+[S]。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-066-167.jpg",
+   "image": "res://assets/cards/images/rad-066-167.png",
+   "name_zh": "熔炉之灵",
+   "name_en": "Spirit of the Forge",
+   "name_full": "熔炉之灵 (Spirit of the Forge)"
+  },
+  {
+   "id": "rad-017-167",
+   "name": "爆破增幅器",
+   "code": "RAD-017/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "rare",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 4,
+   "might": 0,
+   "power": 1,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "[部署]（仅能将此牌打出到战场上。当对手据守此处时，摧毁此牌。）\n当你打出此牌时，你可以选择摧毁另一个友方单位或装备，以此抽一张牌。\n此处所有友方的[绝念]效果额外触发一次。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Device"
+   ],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "部署",
+    "绝念"
+   ],
+   "rad": {
+    "deploy": true,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-017-167.jpg",
+   "image": "res://assets/cards/images/rad-017-167.png",
+   "name_zh": "爆破增幅器",
+   "name_en": "Detonation Amplifier",
+   "name_full": "爆破增幅器 (Detonation Amplifier)"
+  },
+  {
+   "id": "rad-094-167",
+   "name": "爆破猿",
+   "code": "RAD-094/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 6,
+   "might": 6,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "当我据守一处战场时，打出三个“炸弹”装备指示物到一处单一战场。（它们具有[部署]。当每个“炸弹”被摧毁时，对该处的一名敌方单位造成2点伤害，并摧毁你在该处的其他“炸弹”。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "部署"
+   ],
+   "rad": {
+    "deploy": true,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-094-167.jpg",
+   "image": "res://assets/cards/images/rad-094-167.png",
+   "name_zh": "爆破猿",
+   "name_en": "Explosimian",
+   "name_full": "爆破猿 (Explosimian)"
+  },
+  {
+   "id": "rad-074-167",
+   "name": "狂热目击者",
+   "code": "RAD-074/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 3,
+   "might": 3,
+   "power": 0,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "当我移动时，展示你主牌堆顶部的一张牌。如果其为[强力]单位，则抽取该卡牌。否则将其回收。（只要战力达到5或以上，即为强力单位。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "强力"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-074-167.jpg",
+   "image": "res://assets/cards/images/rad-074-167.png",
+   "name_zh": "狂热目击者",
+   "name_en": "Raving Witness",
+   "name_full": "狂热目击者 (Raving Witness)"
+  },
+  {
+   "id": "rad-119-167",
+   "name": "狩猎犬",
+   "code": "RAD-119/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 3,
+   "power": 0,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "[绝念][>] 打出一名1[S]的“战鹰”单位指示物到你的基地，它拥有[法盾]。（当我被摧毁后，发动此效果。对手必须支付[A]才能将拥有[法盾]的目标选作法术或技能的目标。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "绝念",
+    "法盾",
+    "法盾"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-119-167.jpg",
+   "image": "res://assets/cards/images/rad-119-167.png",
+   "name_zh": "狩猎犬",
+   "name_en": "Hunting Dog",
+   "name_full": "狩猎犬 (Hunting Dog)"
+  },
+  {
+   "id": "rad-183-167",
+   "name": "瑟提",
+   "code": "RAD-183/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "showcase",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 4,
+   "might": 5,
+   "power": 1,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "[壁垒]\n我所处的战场每有一名拥有增益的友方单位，我便获得[S]+1。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Sett",
+    "Ionia"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "壁垒"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-183-167.jpg",
+   "image": "res://assets/cards/images/rad-183-167.png",
+   "name_zh": "瑟提",
+   "name_en": "Sett, Kingpin",
+   "name_full": "瑟提 (Sett, Kingpin)"
+  },
+  {
+   "id": "rad-110-167",
+   "name": "璐璐",
+   "code": "RAD-110/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "rare",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 3,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "当我移动时，你可以选择让另一名单位的基础战力在本回合内变为4。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Yordle",
+    "Bandle City",
+    "璐璐"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-110-167.jpg",
+   "image": "res://assets/cards/images/rad-110-167.png",
+   "name_zh": "璐璐",
+   "name_en": "Lulu, Whimsical",
+   "name_full": "璐璐 (Lulu, Whimsical)"
+  },
+  {
+   "id": "rad-057-167",
+   "name": "皮城向导机器人",
+   "code": "RAD-057/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 4,
+   "might": 3,
+   "power": 0,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "当你打出一张卡牌时，你可以选择让我的基础战力在本回合内变为等同于该卡牌的法力费用。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": true
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-057-167.jpg",
+   "image": "res://assets/cards/images/rad-057-167.png",
+   "name_zh": "皮城向导机器人",
+   "name_en": "Piltovan Guidebot",
+   "name_full": "皮城向导机器人 (Piltovan Guidebot)"
+  },
+  {
+   "id": "rad-026-167",
+   "name": "盘踞野猪",
+   "code": "RAD-026/167",
+   "types": [],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "calm"
+   ],
+   "domain_colors": [
+    "#48A87A"
+   ],
+   "domain_labels": [
+    "翠意"
+   ],
+   "legal": true,
+   "energy": 2,
+   "might": 2,
+   "power": 0,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "你可以选择让我以活跃状态进场。若如此做，则我在本回合内无法移动。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-026-167.jpg",
+   "image": "res://assets/cards/images/rad-026-167.png",
+   "name_zh": "盘踞野猪",
+   "name_en": "Entrenched Boar",
+   "name_full": "盘踞野猪 (Entrenched Boar)"
+  },
+  {
+   "id": "rad-029-167",
+   "name": "破厄新生",
+   "code": "RAD-029/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "common",
+   "domains": [
+    "calm"
+   ],
+   "domain_colors": [
+    "#48A87A"
+   ],
+   "domain_labels": [
+    "翠意"
+   ],
+   "legal": true,
+   "energy": 1,
+   "might": 0,
+   "power": 0,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）\n让一名友方单位变为休眠状态，作为打出此牌的额外费用。\n抽一张牌并召出一枚休眠的符文。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "反应"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-029-167.jpg",
+   "image": "res://assets/cards/images/rad-029-167.png",
+   "name_zh": "破厄新生",
+   "name_en": "Life from Stone",
+   "name_full": "破厄新生 (Life from Stone)"
+  },
+  {
+   "id": "rad-050-167",
+   "name": "神秘的时间法师",
+   "code": "RAD-050/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 5,
+   "might": 4,
+   "power": 0,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "当你打出我时，[洞察2]。（查看你主牌堆顶部的两张牌。你可以将其中任意卡牌回收，并将其余的卡牌按任意顺序放回原处。）\n[缴械2]（当我进攻时，给予此处的一名敌方单位在本回合内[S]-2。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "洞察2",
+    "缴械2"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": true,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-050-167.jpg",
+   "image": "res://assets/cards/images/rad-050-167.png",
+   "name_zh": "神秘的时间法师",
+   "name_en": "Mysterious Chronomancer",
+   "name_full": "神秘的时间法师 (Mysterious Chronomancer)"
+  },
+  {
+   "id": "rad-107-167",
+   "name": "祸心陌客",
+   "code": "RAD-107/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "rare",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 2,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "[待命]（支付[A]正面朝下放置此牌，之后可支付[0]将其当作反应牌打出。）\n当你打出我时，选择一处战场。如果该处有不少于四名单位，则你可以选择让该处的一名敌方单位返回其所属的手牌。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "待命"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-107-167.jpg",
+   "image": "res://assets/cards/images/rad-107-167.png",
+   "name_zh": "祸心陌客",
+   "name_en": "Bedeviling Stranger",
+   "name_full": "祸心陌客 (Bedeviling Stranger)"
+  },
+  {
+   "id": "rad-010-167",
+   "name": "禁忌秘术",
+   "code": "RAD-010/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "uncommon",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 0,
+   "power": 0,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "让一名单位变为活跃状态。当你打出一张法力费用不低于[7]的卡牌时，你可以选择从你的废牌堆中以[1]和[C][C]的费用打出此牌。然后将此牌放逐。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-010-167.jpg",
+   "image": "res://assets/cards/images/rad-010-167.png",
+   "description": "让一名单位变为活跃状态。当你打出一张法力费用不低于[7]的卡牌时，你可以选择从你的废牌堆中以[1]和[C][C]的费用打出此牌。然后将此牌放逐。",
+   "name_zh": "禁忌秘术",
+   "name_en": "Forbidden Technique",
+   "name_full": "禁忌秘术 (Forbidden Technique)"
+  },
+  {
+   "id": "rad-071-167",
+   "name": "纳祖芒陀斧",
+   "code": "RAD-071/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "common",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 1,
+   "might": 0,
+   "power": 0,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "装配[1]（支付[1]：将此牌贴附到你控制的一名单位上。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-071-167.jpg",
+   "image": "res://assets/cards/images/rad-071-167.png",
+   "name_zh": "纳祖芒陀斧",
+   "name_en": "Nazuman Ntofo",
+   "name_full": "纳祖芒陀斧 (Nazuman Ntofo)"
+  },
+  {
+   "id": "rad-120-167",
+   "name": "细心的修复师",
+   "code": "RAD-120/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "common",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 2,
+   "power": 0,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "当你打出一张法力费用不低于[7]的卡牌时，你可以选择从你的废牌堆中以[C]的费用将我打出。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Device"
+   ],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-120-167.jpg",
+   "image": "res://assets/cards/images/rad-120-167.png",
+   "name_zh": "细心的修复师",
+   "name_en": "Meticulous Restorationist",
+   "name_full": "细心的修复师 (Meticulous Restorationist)"
+  },
+  {
+   "id": "rad-053-167",
+   "name": "翼之神谕者",
+   "code": "RAD-053/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 2,
+   "power": 0,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "当我变为休眠状态时，[洞察]。（查看你主牌堆顶部的一张牌。你可以选择将其回收。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "洞察"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-053-167.jpg",
+   "image": "res://assets/cards/images/rad-053-167.png",
+   "name_zh": "翼之神谕者",
+   "name_en": "Strigian Oracle",
+   "name_full": "翼之神谕者 (Strigian Oracle)"
+  },
+  {
+   "id": "rad-016-167",
+   "name": "能量聚合体",
+   "code": "RAD-016/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "rare",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 4,
+   "might": 4,
+   "power": 2,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "在你的回合结束时，回收你的所有符文，然后召出四枚休眠的符文。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-016-167.jpg",
+   "image": "res://assets/cards/images/rad-016-167.png",
+   "name_zh": "能量聚合体",
+   "name_en": "Coalesced Energy",
+   "name_full": "能量聚合体 (Coalesced Energy)"
+  },
+  {
+   "id": "rad-111-167",
+   "name": "自走角子机",
+   "code": "RAD-111/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "rare",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 4,
+   "might": 0,
+   "power": 1,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "在你的开始阶段开始时，每名玩家展示其主牌堆顶部的一张牌。如果你展示的卡牌为法力费用最低的一张，则抽取该卡牌。回收其余的卡牌。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Device"
+   ],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-111-167.jpg",
+   "image": "res://assets/cards/images/rad-111-167.png",
+   "name_zh": "自走角子机",
+   "name_en": "Mechanical Bandit",
+   "name_full": "自走角子机 (Mechanical Bandit)"
+  },
+  {
+   "id": "rad-177-167",
+   "name": "艾克",
+   "code": "RAD-177/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "showcase",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 5,
+   "might": 4,
+   "power": 1,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "我以活跃状态进场。\n[强攻]\n[迅捷][>] 弃置一张手牌，支付[1]和[C]：放逐我，然后将我打出到你的基地，无视我的费用。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Ekko",
+    "Zaun"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "强攻",
+    "迅捷"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-177-167.jpg",
+   "image": "res://assets/cards/images/rad-177-167.png",
+   "name_zh": "艾克",
+   "name_en": "Ekko, Revolutionary",
+   "name_full": "艾克 (Ekko, Revolutionary)"
+  },
+  {
+   "id": "rad-060-167",
+   "name": "苍穹腾蛟",
+   "code": "RAD-060/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 8,
+   "might": 8,
+   "power": 0,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "[亮出]一张卡牌。（打出我时，你可以选择展示一张手牌，或挑选另一张友方卡牌。）\n当你打出我时，如果你亮出了一张卡牌，则[洞察]等同于其符能费用数量的牌，然后抽两张牌。（查看你主牌堆中同等数量的卡牌。你可以将其中任意卡牌回收，并将其余的卡牌按任意顺序放回原处。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Dragon"
+   ],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "亮出",
+    "洞察"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": true,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-060-167.jpg",
+   "image": "res://assets/cards/images/rad-060-167.png",
+   "name_zh": "苍穹腾蛟",
+   "name_en": "The Empyrean",
+   "name_full": "苍穹腾蛟 (The Empyrean)"
+  },
+  {
+   "id": "rad-137-167",
+   "name": "莫德凯撒",
+   "code": "RAD-137/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "epic",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 9,
+   "might": 8,
+   "power": 2,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "当你打出我时，或当我进攻时，你可以选择弃置一张手牌，以此摧毁一个单位或装备。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Noxus",
+    "莫德凯撒"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-137-167.jpg",
+   "image": "res://assets/cards/images/rad-137-167.png",
+   "name_zh": "莫德凯撒",
+   "name_en": "Mordekaiser, Dominating",
+   "name_full": "莫德凯撒 (Mordekaiser, Dominating)"
+  },
+  {
+   "id": "rad-138-167",
+   "name": "萨勒芬妮",
+   "code": "RAD-138/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "epic",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 5,
+   "might": 1,
+   "power": 1,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "当你打出我时，或当我变为休眠状态时，打出一名1[S]的“随从”单位指示物到你的基地。\n你每控制一名其他休眠的单位，我便具有[S]+1。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Piltover",
+    "萨勒芬妮"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-138-167.jpg",
+   "image": "res://assets/cards/images/rad-138-167.png",
+   "name_zh": "萨勒芬妮",
+   "name_en": "Seraphine, Not Alone",
+   "name_full": "萨勒芬妮 (Seraphine, Not Alone)"
+  },
+  {
+   "id": "rad-013-167",
+   "name": "葬身沙海",
+   "code": "RAD-013/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "uncommon",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 0,
+   "power": 1,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n选择一个效果 —\n- 对战场上的一名单位造成4点伤害。\n- 摧毁一件装备。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "迅捷"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-013-167.jpg",
+   "image": "res://assets/cards/images/rad-013-167.png",
+   "name_zh": "葬身沙海",
+   "name_en": "Lost to the Sands",
+   "name_full": "葬身沙海 (Lost to the Sands)"
+  },
+  {
+   "id": "rad-080-167",
+   "name": "觅血虫群",
+   "code": "RAD-080/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 8,
+   "might": 8,
+   "power": 2,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "你在本回合内每征服过一处战场，我的费用便减少[2]。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-080-167.jpg",
+   "image": "res://assets/cards/images/rad-080-167.png",
+   "name_zh": "觅血虫群",
+   "name_en": "Bloodscent Swarm",
+   "name_full": "觅血虫群 (Bloodscent Swarm)"
+  },
+  {
+   "id": "rad-037-167",
+   "name": "警觉的收藏家",
+   "code": "RAD-037/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "calm"
+   ],
+   "domain_colors": [
+    "#48A87A"
+   ],
+   "domain_labels": [
+    "翠意"
+   ],
+   "legal": true,
+   "energy": 3,
+   "might": 4,
+   "power": 1,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "你的装备具有[法盾]。（对手必须支付[A]才能将其选作法术或技能的目标。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "法盾"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-037-167.jpg",
+   "image": "res://assets/cards/images/rad-037-167.png",
+   "name_zh": "警觉的收藏家",
+   "name_en": "Watchful Curator",
+   "name_full": "警觉的收藏家 (Watchful Curator)"
+  },
+  {
+   "id": "rad-052-167",
+   "name": "资源开采器",
+   "code": "RAD-052/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "common",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 1,
+   "might": 0,
+   "power": 0,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "[部署]（仅能将此牌打出到战场上。当对手据守此处时，摧毁此牌。）\n在你回合结束时，如果此战场受你控制，则打出一个休眠的“金币”装备指示物。（其具有“[反应][>] 摧毁此牌，[T]：[获得][A]。”）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Device"
+   ],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "部署",
+    "反应",
+    "获得"
+   ],
+   "rad": {
+    "deploy": true,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-052-167.jpg",
+   "image": "res://assets/cards/images/rad-052-167.png",
+   "name_zh": "资源开采器",
+   "name_en": "Resource Extractor",
+   "name_full": "资源开采器 (Resource Extractor)"
+  },
+  {
+   "id": "rad-144-167",
+   "name": "轮回绝境",
+   "code": "RAD-144/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "epic",
+   "domains": [
+    "fury",
+    "order"
+   ],
+   "domain_colors": [
+    "#D9483E",
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "炽烈",
+    "序理"
+   ],
+   "legal": false,
+   "energy": 2,
+   "might": 0,
+   "power": 1,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "给予一名敌方单位在本回合内[S]-2，并给予一名友方单位在本回合内[S]+2。让这两名单位相互以自身战力给对方造成伤害。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "莫德凯撒"
+   ],
+   "super_types": [
+    "Signature"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-144-167.jpg",
+   "image": "res://assets/cards/images/rad-144-167.png",
+   "name_zh": "轮回绝境",
+   "name_en": "Realm of Death",
+   "name_full": "轮回绝境 (Realm of Death)"
+  },
+  {
+   "id": "rad-046-167",
+   "name": "辉映圣坛",
+   "code": "RAD-046/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "epic",
+   "domains": [
+    "calm"
+   ],
+   "domain_colors": [
+    "#48A87A"
+   ],
+   "domain_labels": [
+    "翠意"
+   ],
+   "legal": true,
+   "energy": 8,
+   "might": 0,
+   "power": 1,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "[T]：抽一张牌并召出一枚休眠的符文。\n当我变为休眠状态时，给予一名友方单位在本回合内[S]+3。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-046-167.jpg",
+   "image": "res://assets/cards/images/rad-046-167.png",
+   "name_zh": "辉映圣坛",
+   "name_en": "Resplendent Rostrum",
+   "name_full": "辉映圣坛 (Resplendent Rostrum)"
+  },
+  {
+   "id": "rad-100-167",
+   "name": "过海费",
+   "code": "RAD-100/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "common",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 1,
+   "might": 0,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "[待命]（支付[A]正面朝下放置此牌，之后可支付[0]将其当作反应牌打出。）\n打出一个休眠的“金币”装备指示物。如果此时是你的回合，且你是从正面朝下的状态打出此牌，则改为打出三个活跃的“金币”装备指示物。（“金币”指示物具有“[反应][>] 摧毁此牌，[T]：[获得][A]。”）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "待命",
+    "反应",
+    "获得"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-100-167.jpg",
+   "image": "res://assets/cards/images/rad-100-167.png",
+   "name_zh": "过海费",
+   "name_en": "The Waters' Wage",
+   "name_full": "过海费 (The Waters' Wage)"
+  },
+  {
+   "id": "rad-062-167",
+   "name": "重力场",
+   "code": "RAD-062/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "rare",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 5,
+   "might": 0,
+   "power": 1,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "[部署]（仅能将此牌打出到战场上。当对手据守此处时，摧毁此牌。）\n对手必须支付[1]和[A]，才能将一名或多名单位移动到此战场。\n[绝念][>] 抽一张牌。（当我被摧毁后，发动此效果。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Device"
+   ],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "部署",
+    "绝念"
+   ],
+   "rad": {
+    "deploy": true,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-062-167.jpg",
+   "image": "res://assets/cards/images/rad-062-167.png",
+   "name_zh": "重力场",
+   "name_en": "Gravity Field",
+   "name_full": "重力场 (Gravity Field)"
+  },
+  {
+   "id": "rad-078-167",
+   "name": "重甲象骑",
+   "code": "RAD-078/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 6,
+   "might": 4,
+   "power": 1,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "[坚守3]（只要我是防守方，便[S]+3。）\n[壁垒]（必须先为我分配战斗伤害。）\n当我移动时，你可以选择对战场上的一名单位造成等同于我[坚守]数值的伤害。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "坚守3",
+    "壁垒",
+    "坚守"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-078-167.jpg",
+   "image": "res://assets/cards/images/rad-078-167.png",
+   "name_zh": "重甲象骑",
+   "name_en": "Armored Tusker",
+   "name_full": "重甲象骑 (Armored Tusker)"
+  },
+  {
+   "id": "rad-067-167",
+   "name": "钟塔守护者",
+   "code": "RAD-067/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "epic",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 8,
+   "might": 8,
+   "power": 2,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "当你打出我时，或当我据守一处战场时，[洞察3]。\n[绝念][>] 放逐你主牌堆顶部的一张牌。你可以选择将其打出，无视其法力费用。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Mech"
+   ],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "洞察3",
+    "绝念"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": true
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-067-167.jpg",
+   "image": "res://assets/cards/images/rad-067-167.png",
+   "name_zh": "钟塔守护者",
+   "name_en": "Clocktower Guardian",
+   "name_full": "钟塔守护者 (Clocktower Guardian)"
+  },
+  {
+   "id": "rad-114a-167",
+   "name": "锐雯",
+   "code": "RAD-114a/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "showcase",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 5,
+   "might": 5,
+   "power": 1,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "当另一名友方单位变为休眠状态时，给予我在本回合内[S]+1。\n让一名友方单位变为休眠状态：让一名单位变为活跃状态。此技能每回合仅能使用一次。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Riven"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-114a-167.jpg",
+   "image": "res://assets/cards/images/rad-114a-167.png",
+   "name_zh": "锐雯",
+   "name_en": "Riven, Deserter",
+   "name_full": "锐雯 (Riven, Deserter)"
+  },
+  {
+   "id": "rad-015-167",
+   "name": "阿卡丽",
+   "code": "RAD-015/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "rare",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 5,
+   "might": 5,
+   "power": 1,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "当我每回合首次移动时，[获得][1]和[A]。\n当我每回合第二次移动时，放逐你主牌堆顶部的一张牌。直到你的下一个回合结束阶段，你可以选择打出该牌。（仍须支付卡牌费用。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Ionia",
+    "Akali"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "获得"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-015-167.jpg",
+   "image": "res://assets/cards/images/rad-015-167.png",
+   "name_zh": "阿卡丽",
+   "name_en": "Akali, Brash",
+   "name_full": "阿卡丽 (Akali, Brash)"
+  },
+  {
+   "id": "rad-038-167",
+   "name": "阿狸",
+   "code": "RAD-038/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "rare",
+   "domains": [
+    "calm"
+   ],
+   "domain_colors": [
+    "#48A87A"
+   ],
+   "domain_labels": [
+    "翠意"
+   ],
+   "legal": true,
+   "energy": 4,
+   "might": 4,
+   "power": 1,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "[缴械]（当我进攻时，给予此处的一名敌方单位在本回合内[S]-1。）\n当你让此处的一名敌方单位战力降低至少1点时，给予我在本回合内[S]+1。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Ahri",
+    "Ionia"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "缴械"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": true,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效；[缴械]已实装（进攻触发，敌方单位本回合[S]-1，可叠加）",
+   "thumb": "res://proto/thumbs/rad-038-167.jpg",
+   "image": "res://assets/cards/images/rad-038-167.png",
+   "name_zh": "阿狸",
+   "name_en": "Ahri, Confident",
+   "name_full": "阿狸 (Ahri, Confident)"
+  },
+  {
+   "id": "rad-148-167",
+   "name": "陀斧打击",
+   "code": "RAD-148/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "epic",
+   "domains": [
+    "calm",
+    "body"
+   ],
+   "domain_colors": [
+    "#48A87A",
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "翠意",
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 2,
+   "might": 0,
+   "power": 1,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n给予一名友方单位在本回合内[坚守2]，然后对一名敌方单位造成等同于该友方单位[坚守]数值的伤害。（只要具有坚守的单位是防守方，每点坚守便提供[S]+1。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "奎桑提"
+   ],
+   "super_types": [
+    "Signature"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "迅捷",
+    "坚守2",
+    "坚守"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-148-167.jpg",
+   "image": "res://assets/cards/images/rad-148-167.png",
+   "name_zh": "陀斧打击",
+   "name_en": "Ntofo Strikes",
+   "name_full": "陀斧打击 (Ntofo Strikes)"
+  },
+  {
+   "id": "rad-056-167",
+   "name": "随手投掷",
+   "code": "RAD-056/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "uncommon",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 0,
+   "power": 1,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n选择一件友方装备。对战场上的一名单位造成等同于该装备法力费用的伤害。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "迅捷"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-056-167.jpg",
+   "image": "res://assets/cards/images/rad-056-167.png",
+   "name_zh": "随手投掷",
+   "name_en": "Improvised Projectile",
+   "name_full": "随手投掷 (Improvised Projectile)"
+  },
+  {
+   "id": "rad-079-167",
+   "name": "雪崩",
+   "code": "RAD-079/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "uncommon",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 5,
+   "might": 0,
+   "power": 2,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "对所有基地里的所有单位各造成3点伤害。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-079-167.jpg",
+   "image": "res://assets/cards/images/rad-079-167.png",
+   "name_zh": "雪崩",
+   "name_en": "Avalanche",
+   "name_full": "雪崩 (Avalanche)"
+  },
+  {
+   "id": "rad-028-167",
+   "name": "震魂怒吼",
+   "code": "RAD-028/167",
+   "types": [
+    "Spell"
+   ],
+   "card_type": "Spell",
+   "rarity": "common",
+   "domains": [
+    "calm"
+   ],
+   "domain_colors": [
+    "#48A87A"
+   ],
+   "domain_labels": [
+    "翠意"
+   ],
+   "legal": true,
+   "energy": 1,
+   "might": 0,
+   "power": 0,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "[迅捷]（可在你的回合或法术对决中打出。）\n让一名友方单位变为休眠状态，作为打出此牌的额外费用。\n[眩晕]一名单位。（使其在本回合内无法造成战斗伤害。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "迅捷",
+    "眩晕"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "法术效果已实装（结算逻辑见 BattleSim.RAD_SPELLS）",
+   "thumb": "res://proto/thumbs/rad-028-167.jpg",
+   "image": "res://assets/cards/images/rad-028-167.png",
+   "name_zh": "震魂怒吼",
+   "name_en": "Ki Burst",
+   "name_full": "震魂怒吼 (Ki Burst)"
+  },
+  {
+   "id": "rad-036-167",
+   "name": "风暴锋喙鸟",
+   "code": "RAD-036/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "calm"
+   ],
+   "domain_colors": [
+    "#48A87A"
+   ],
+   "domain_labels": [
+    "翠意"
+   ],
+   "legal": true,
+   "energy": 6,
+   "might": 6,
+   "power": 0,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "[法盾]（对手必须支付[A]才能将我选作法术或技能的目标。）\n当一名被眩晕的敌方单位在此处被摧毁时，抽一张牌。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "法盾"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-036-167.jpg",
+   "image": "res://assets/cards/images/rad-036-167.png",
+   "name_zh": "风暴锋喙鸟",
+   "name_en": "Storm Raptor",
+   "name_full": "风暴锋喙鸟 (Storm Raptor)"
+  },
+  {
+   "id": "rad-054-167",
+   "name": "饰品商贩",
+   "code": "RAD-054/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "mind"
+   ],
+   "domain_colors": [
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 3,
+   "power": 0,
+   "power_domain": "mind",
+   "power_label": "灵光",
+   "desc": "[缴械]（当我进攻时，给予此处的一名敌方单位在本回合内[S]-1。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "缴械"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": true,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-054-167.jpg",
+   "image": "res://assets/cards/images/rad-054-167.png",
+   "name_zh": "饰品商贩",
+   "name_en": "Trinket Peddler",
+   "name_full": "饰品商贩 (Trinket Peddler)"
+  },
+  {
+   "id": "rad-146-167",
+   "name": "魔偶",
+   "code": "RAD-146/167",
+   "types": [
+    "Gear"
+   ],
+   "card_type": "Gear",
+   "rarity": "epic",
+   "domains": [
+    "calm",
+    "mind"
+   ],
+   "domain_colors": [
+    "#48A87A",
+    "#3E9BE0"
+   ],
+   "domain_labels": [
+    "翠意",
+    "灵光"
+   ],
+   "legal": false,
+   "energy": 5,
+   "might": 0,
+   "power": 1,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "[部署]（仅能将此牌打出到战场上。当对手据守此处时，摧毁此牌。）\n[游走]（只要此牌为单位，其便可从战场移动到其他战场。）\n当你打出或移动此牌时，选择一个效果 —\n- 抽一张牌。\n- 对此处的敌方单位各造成2点伤害。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Device",
+    "奥莉安娜"
+   ],
+   "super_types": [
+    "Signature"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": true,
+   "kw": [
+    "部署",
+    "游走"
+   ],
+   "rad": {
+    "deploy": true,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "装备效果已实装（进入装备区，支持[装配]/[部署]/主动技能）",
+   "thumb": "res://proto/thumbs/rad-146-167.jpg",
+   "image": "res://assets/cards/images/rad-146-167.png",
+   "name_zh": "魔偶",
+   "name_en": "The Ball",
+   "name_full": "魔偶 (The Ball)"
+  },
+  {
+   "id": "rad-105-167",
+   "name": "鲁莽的发明家",
+   "code": "RAD-105/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "uncommon",
+   "domains": [
+    "chaos"
+   ],
+   "domain_colors": [
+    "#A45CD6"
+   ],
+   "domain_labels": [
+    "混沌"
+   ],
+   "legal": false,
+   "energy": 3,
+   "might": 3,
+   "power": 0,
+   "power_domain": "chaos",
+   "power_label": "混沌",
+   "desc": "[急速]（你可以选择额外支付[1]和[C]，让我以活跃状态进场。）\n当我变为休眠状态时，选择一个效果 —\n- 打出一个休眠的“金币”装备指示物。（其具有“[反应][>] 摧毁此牌，[T]：[获得][A]。”）\n- 支付[C]，以此抽一张牌。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "急速",
+    "反应",
+    "获得"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-105-167.jpg",
+   "image": "res://assets/cards/images/rad-105-167.png",
+   "name_zh": "鲁莽的发明家",
+   "name_en": "Reckless Innovator",
+   "name_full": "鲁莽的发明家 (Reckless Innovator)"
+  },
+  {
+   "id": "rad-075-167",
+   "name": "鹰翼中队",
+   "code": "RAD-075/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "common",
+   "domains": [
+    "body"
+   ],
+   "domain_colors": [
+    "#E0873A"
+   ],
+   "domain_labels": [
+    "摧破"
+   ],
+   "legal": true,
+   "energy": 5,
+   "might": 4,
+   "power": 0,
+   "power_domain": "body",
+   "power_label": "摧破",
+   "desc": "你可以选择让一件友方装备返回其所属的手牌，作为打出我的额外费用。若如此做，则我的费用减少[2]。\n[法盾]（对手必须支付[A]才能将我选作法术或技能的目标。）",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [
+    "法盾"
+   ],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-075-167.jpg",
+   "image": "res://assets/cards/images/rad-075-167.png",
+   "name_zh": "鹰翼中队",
+   "name_en": "Skystrike Squadron",
+   "name_full": "鹰翼中队 (Skystrike Squadron)"
+  },
+  {
+   "id": "rad-132-167",
+   "name": "黑默丁格",
+   "code": "RAD-132/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "rare",
+   "domains": [
+    "order"
+   ],
+   "domain_colors": [
+    "#E5C04A"
+   ],
+   "domain_labels": [
+    "序理"
+   ],
+   "legal": false,
+   "energy": 6,
+   "might": 5,
+   "power": 1,
+   "power_domain": "order",
+   "power_label": "序理",
+   "desc": "如果你将打出一个单位指示物到某一位置，只要我位于战场，你便可以选择改为打出一名3[S]的“机器人”单位指示物到该位置。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [
+    "Yordle",
+    "Heimerdinger",
+    "Piltover"
+   ],
+   "super_types": [
+    "Champion"
+   ],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-132-167.jpg",
+   "image": "res://assets/cards/images/rad-132-167.png",
+   "name_zh": "黑默丁格",
+   "name_en": "Heimerdinger, Academy Instructor",
+   "name_full": "黑默丁格 (Heimerdinger, Academy Instructor)"
+  },
+  {
+   "id": "rad-040-167",
+   "name": "鼓舞之魂",
+   "code": "RAD-040/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "rare",
+   "domains": [
+    "calm"
+   ],
+   "domain_colors": [
+    "#48A87A"
+   ],
+   "domain_labels": [
+    "翠意"
+   ],
+   "legal": true,
+   "energy": 7,
+   "might": 7,
+   "power": 1,
+   "power_domain": "calm",
+   "power_label": "翠意",
+   "desc": "当你打出我时，让一名友方传奇变为活跃状态。\n所有友方传奇具有“[T]：给予一名单位在本回合内[S]+3。”",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "数值生效",
+   "thumb": "res://proto/thumbs/rad-040-167.jpg",
+   "image": "res://assets/cards/images/rad-040-167.png",
+   "name_zh": "鼓舞之魂",
+   "name_en": "Heartening Soul",
+   "name_full": "鼓舞之魂 (Heartening Soul)"
+  },
+  {
+   "id": "rad-018-167",
+   "name": "龙犬驯兽师",
+   "code": "RAD-018/167",
+   "types": [
+    "Unit"
+   ],
+   "card_type": "Unit",
+   "rarity": "rare",
+   "domains": [
+    "fury"
+   ],
+   "domain_colors": [
+    "#D9483E"
+   ],
+   "domain_labels": [
+    "炽烈"
+   ],
+   "legal": false,
+   "energy": 9,
+   "might": 9,
+   "power": 2,
+   "power_domain": "fury",
+   "power_label": "炽烈",
+   "desc": "当你打出我时，展示每名对手主牌堆顶部的一张牌。你从中选择一张，将其放逐，然后将其打出，无视其费用。回收其余的卡牌。",
+   "desc_zh": "",
+   "lang": "zh",
+   "face": "zh",
+   "tags": [],
+   "super_types": [],
+   "play": true,
+   "move": 1,
+   "wander": false,
+   "kw": [],
+   "rad": {
+    "deploy": false,
+    "disarm": false,
+    "showoff": false,
+    "bomb": false,
+    "mech": false
+   },
+   "impl": "领域越界（不在传奇领域身份内），不可编入卡组",
+   "thumb": "res://proto/thumbs/rad-018-167.jpg",
+   "image": "res://assets/cards/images/rad-018-167.png",
+   "name_zh": "龙犬驯兽师",
+   "name_en": "Drakehound Packmaster",
+   "name_full": "龙犬驯兽师 (Drakehound Packmaster)"
+  }
+ ],
+ "deck": [
+  "rad-033-167",
+  "rad-073-167",
+  "rad-038-167",
+  "rad-032-167",
+  "rad-082-167",
+  "rad-089-167",
+  "rad-024-167",
+  "rad-028-167",
+  "rad-029-167",
+  "rad-072-167",
+  "rad-148-167",
+  "rad-070-167",
+  "rad-081-167",
+  "rad-076-167",
+  "rad-026-167",
+  "rad-088-167",
+  "rad-080-167",
+  "rad-037-167",
+  "rad-074-167",
+  "rad-027-167",
+  "rad-031-167",
+  "rad-083-167",
+  "rad-179-167",
+  "rad-077-167",
+  "rad-085-167",
+  "rad-181-167",
+  "rad-030-167",
+  "rad-075-167",
+  "rad-030-167",
+  "rad-167-167",
+  "rad-078-167",
+  "rad-036-167",
+  "rad-092-167",
+  "rad-071-167",
+  "rad-084-167",
+  "rad-089-167",
+  "rad-079-167",
+  "rad-036-167",
+  "rad-040-167"
+ ],
+ "rune_deck": [
+  {
+   "id": "rad-r02",
+   "name": "翠意符文",
+   "domain": "calm",
+   "label": "翠意",
+   "thumb": "res://proto/thumbs/rad-r02.jpg"
+  },
+  {
+   "id": "rad-r02",
+   "name": "翠意符文",
+   "domain": "calm",
+   "label": "翠意",
+   "thumb": "res://proto/thumbs/rad-r02.jpg"
+  },
+  {
+   "id": "rad-r02",
+   "name": "翠意符文",
+   "domain": "calm",
+   "label": "翠意",
+   "thumb": "res://proto/thumbs/rad-r02.jpg"
+  },
+  {
+   "id": "rad-r02",
+   "name": "翠意符文",
+   "domain": "calm",
+   "label": "翠意",
+   "thumb": "res://proto/thumbs/rad-r02.jpg"
+  },
+  {
+   "id": "rad-r04",
+   "name": "摧破符文",
+   "domain": "body",
+   "label": "摧破",
+   "thumb": "res://proto/thumbs/rad-r04.jpg"
+  },
+  {
+   "id": "rad-r04",
+   "name": "摧破符文",
+   "domain": "body",
+   "label": "摧破",
+   "thumb": "res://proto/thumbs/rad-r04.jpg"
+  },
+  {
+   "id": "rad-r04",
+   "name": "摧破符文",
+   "domain": "body",
+   "label": "摧破",
+   "thumb": "res://proto/thumbs/rad-r04.jpg"
+  },
+  {
+   "id": "rad-r04",
+   "name": "摧破符文",
+   "domain": "body",
+   "label": "摧破",
+   "thumb": "res://proto/thumbs/rad-r04.jpg"
+  },
+  {
+   "id": "rad-r04",
+   "name": "摧破符文",
+   "domain": "body",
+   "label": "摧破",
+   "thumb": "res://proto/thumbs/rad-r04.jpg"
+  },
+  {
+   "id": "rad-r04",
+   "name": "摧破符文",
+   "domain": "body",
+   "label": "摧破",
+   "thumb": "res://proto/thumbs/rad-r04.jpg"
+  },
+  {
+   "id": "rad-r04",
+   "name": "摧破符文",
+   "domain": "body",
+   "label": "摧破",
+   "thumb": "res://proto/thumbs/rad-r04.jpg"
+  },
+  {
+   "id": "rad-r04",
+   "name": "摧破符文",
+   "domain": "body",
+   "label": "摧破",
+   "thumb": "res://proto/thumbs/rad-r04.jpg"
+  }
+ ],
+ "battlefields": [
+  {
+   "id": "rad-163-167",
+   "name": "猎风广场",
+   "description": "于每名玩家，该玩家在其回合内在此处打出的首个单位或装备，其费用减少[1]。",
+   "thumb": "res://proto/thumbs/rad-163-167.jpg"
+  },
+  {
+   "id": "rad-157-167",
+   "name": "班德尔斥候学院",
+   "description": "当你在此处布置一张[待命]卡牌时，打出一个休眠的“金币”装备指示物。（其具有“[反应][>] 摧毁此牌，[T]：[获得][A]。”）",
+   "thumb": "res://proto/thumbs/rad-157-167.jpg"
+  }
+ ]
+}

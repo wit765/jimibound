@@ -1,0 +1,10 @@
+{
+  "rows": 3000,
+  "avg_hand": 4.439,
+  "uniform_hits_per_hand": 0.946,
+  "belief_hits_per_hand": 1.379,
+  "pos_mean_p": 0.256,
+  "neg_mean_p": 0.1608,
+  "pos_rate": 0.1975,
+  "hit_ratio": 1.458
+}
