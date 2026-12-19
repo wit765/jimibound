@@ -71,7 +71,7 @@ function runOne(i) {
     }
   }
   // 当前导入卡组的传奇名
-  const userPath = path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'ai-fuwen', 'decks.json');
+  const userPath = path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'jimibound', 'decks.json');
   const legName = {};
   try {
     for (const d of JSON.parse(fs.readFileSync(userPath, 'utf8')).ALL || []) {

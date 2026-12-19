@@ -81,7 +81,7 @@ function copyDir(src, dst) {
 }
 
 function readDecks() {
-  const p = path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'ai-fuwen', 'decks.json');
+  const p = path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'jimibound', 'decks.json');
   const d = JSON.parse(fs.readFileSync(p, 'utf8'));
   const list = (d.ALL || []).map((x) => ({
     name: String(x.name || ''),

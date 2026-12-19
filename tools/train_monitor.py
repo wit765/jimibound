@@ -1203,7 +1203,7 @@ def _gui_log(msg: str) -> None:
     """pythonw 没有控制台：异常写到用户临时目录，方便排查。"""
     try:
         import tempfile
-        p = os.path.join(tempfile.gettempdir(), "ai-fuwen-train-monitor.log")
+        p = os.path.join(tempfile.gettempdir(), "jimibound-train-monitor.log")
         with open(p, "a", encoding="utf-8") as f:
             f.write(f"{datetime.now().strftime('%F %T')} {msg}\n")
     except OSError:
@@ -1212,7 +1212,7 @@ def _gui_log(msg: str) -> None:
 
 def _pos_path() -> str:
     base = os.environ.get("APPDATA") or os.path.expanduser("~")
-    d = os.path.join(base, "ai-fuwen")
+    d = os.path.join(base, "jimibound")
     try:
         os.makedirs(d, exist_ok=True)
     except OSError:

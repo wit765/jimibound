@@ -20,7 +20,7 @@ const ROOT = path.resolve(__dirname, "..");
 const DATA = path.join(ROOT, "data");
 const IMG_DIR = path.join(ROOT, "assets", "cards", "images");
 const CATALOG = "https://riftref.org/data/cards-catalog.zh-CN.json";
-const UA = { "user-agent": "ai-fuwen/1.0" };
+const UA = { "user-agent": "jimibound/1.0" };
 
 const RARITY = { "普通": "common", "不凡": "uncommon", "稀有": "rare", "史诗": "epic", "异画": "showcase" };
 const DOMAIN = { Fury: "fury", Calm: "calm", Mind: "mind", Body: "body", Chaos: "chaos", Order: "order", Colorless: "colorless" };

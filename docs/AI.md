@@ -9,7 +9,7 @@
 >
 > **训练数据存放（2026-11-24 起）**：训练产生物统一放 `./work\`。
 > `data/bc`、`data/ppo*`、`data/selfplay*`、`data/policy*`、`data/_eval`、`data/cf`
-> 与 `%APPDATA%\Godot\app_userdata\ai-fuwen\human_decisions` 都已搬到 F: 并在原位置
+> 与 `%APPDATA%\Godot\app_userdata\jimibound\human_decisions` 都已搬到 F: 并在原位置
 > 建 NTFS 目录联接（junction），所以本文所有 `data/...`、`user://human_decisions`
 > 命令照旧可用。新建训练输出目录请建在 `./work\` 下，再在 `data\` 建联接，
 > 避免再把大文件写到 C:/E:。`%TEMP%` 里的 torch 安装包和 `_bc_test.pt` 已移到
@@ -263,7 +263,7 @@
 >   `PROFILE_DATA` 档案 → 观测落 unknown、BC 老师退化为通用启发式。
 > - 启发式 v2 **已接管默认档**（`normal/guard/ppo`；`easy` 与显式 `heur1` 仍走旧口径），
   见 `reports/heuristic_strength_20261126.md`。BC 老师分布随之变化，**BC 必须按新老师
-  重导**（已与 `ai-fuwen-0a` 约定今晚一起做）；旧 PPO 权重/历史锚点不可跨口径比较。
+  重导**（已与 `jimibound-0a` 约定今晚一起做）；旧 PPO 权重/历史锚点不可跨口径比较。
 
 **当前卡点**
 

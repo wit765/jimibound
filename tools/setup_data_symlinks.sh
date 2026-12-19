@@ -6,7 +6,7 @@
 #
 # 用法：
 #   bash tools/setup_data_symlinks.sh                     # 默认源 ./work
-#   DATA_ROOT=/d/ai-fuwen-data bash tools/setup_data_symlinks.sh
+#   DATA_ROOT=/d/jimibound-data bash tools/setup_data_symlinks.sh
 #   bash tools/setup_data_symlinks.sh policy_bc policy    # 只处理指定项
 #   FORCE=1 bash tools/setup_data_symlinks.sh policy_bc   # 真实目录先移到 _trash_env_*
 #   DRY_RUN=1 bash tools/setup_data_symlinks.sh           # 只打印将做什么

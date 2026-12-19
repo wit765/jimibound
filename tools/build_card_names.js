@@ -29,7 +29,7 @@ function add(map, key, id) {
 }
 
 (async () => {
-  const res = await fetch(RIFTREF, { headers: { "user-agent": "ai-fuwen/1.0" } });
+  const res = await fetch(RIFTREF, { headers: { "user-agent": "jimibound/1.0" } });
   if (!res.ok) throw new Error(`RiftRef HTTP ${res.status}`);
   const catalog = await res.json();
   const enCards = catalog.cards || [];

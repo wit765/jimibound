@@ -62,7 +62,7 @@ class PROCESSENTRY32W(ctypes.Structure):
 
 def _state_path() -> str:
     base = os.environ.get("APPDATA") or os.path.expanduser("~")
-    d = os.path.join(base, "ai-fuwen")
+    d = os.path.join(base, "jimibound")
     try:
         os.makedirs(d, exist_ok=True)
     except OSError:

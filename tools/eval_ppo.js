@@ -73,7 +73,7 @@ let pairings = FORMAT === 'normal' ? STD_PAIRINGS : WILD_PAIRINGS;
 // --focus=卡组名：只跑「该卡组 vs 其余全部卡组」，用于单卡组训练后的固定锚点。
 // 两个方向都保证策略侧坐 focus 卡组（与 eval_policy.js 同口径）。
 if (FOCUS) {
-  const userPath = path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'ai-fuwen', 'decks.json');
+  const userPath = path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'jimibound', 'decks.json');
   const names = (JSON.parse(require('fs').readFileSync(userPath, 'utf8')).ALL || []).map((d) => d.name);
   if (!names.includes(FOCUS)) {
     console.error(`找不到卡组「${FOCUS}」；现有：${names.join('、')}`);

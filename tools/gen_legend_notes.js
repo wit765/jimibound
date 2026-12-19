@@ -19,7 +19,7 @@ if (!fs.existsSync(statsPath)) {
 }
 const data = JSON.parse(fs.readFileSync(statsPath, 'utf8'));
 
-const userPath = path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'ai-fuwen', 'decks.json');
+const userPath = path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'jimibound', 'decks.json');
 const decks = JSON.parse(fs.readFileSync(userPath, 'utf8')).ALL || [];
 const labelOf = {};
 for (const d of decks) {

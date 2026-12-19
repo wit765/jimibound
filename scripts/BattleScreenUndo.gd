@@ -798,7 +798,7 @@ static func _win_view_report(screen: Variant) -> void:
 
 
 ## 胜利特效「金涟·收束」：单圈柔光涟漪从弹窗顶部的双龙奖杯涌出扩散 + 少量金色微尘上浮。
-## 美术口径见 ai-fuwen-胜利特效美术规格.md：加法混合、一次播放不循环、
+## 美术口径见 jimibound-胜利特效美术规格.md：加法混合、一次播放不循环、
 ## 生命周期 ≤1.7s、全屏闪光 0 次；维护者 2026-11-24 改口——涟漪中心对准奖杯、
 ## 层级提到弹窗(100)之上，金环从奖杯"涌出"扫过弹窗，ADD 柔光加色不遮文字。
 ## 胜利特效的发射中心：优先取奖杯控件的实际布局（弹窗边距 / 奖杯尺寸调整后不再漂移）。
@@ -1960,7 +1960,7 @@ static func _build_replay_data(screen: Variant) -> Dictionary:
 			"turns": int(screen.sim.turn),
 			"deck_name": String(screen.AppState.deck_name),
 			"format": String(screen.replay_selector.get("format", screen.AppState.format)),
-			"app": "ai-fuwen",
+			"app": "jimibound",
 		},
 		"bundle": screen.replay_selector.duplicate(true),
 		"setup": screen.replay_setup.duplicate(true),

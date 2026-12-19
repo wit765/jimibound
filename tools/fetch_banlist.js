@@ -30,7 +30,7 @@ function keyOf(card, localById) {
 }
 
 (async () => {
-  const res = await fetch(SOURCE, { headers: { "user-agent": "ai-fuwen/1.0" } });
+  const res = await fetch(SOURCE, { headers: { "user-agent": "jimibound/1.0" } });
   if (!res.ok) throw new Error(`RiftRef HTTP ${res.status}`);
   const catalog = await res.json();
   const cards = catalog.cards || [];

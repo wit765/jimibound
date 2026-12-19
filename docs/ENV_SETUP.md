@@ -23,7 +23,7 @@
 | `data/bc/` | `./work\bc\` | BC 分片/checkpoint | ❌ |
 | `data/cf/`、`data/selfplay*` | `./work\...` | 自我对弈原始轨迹 | ❌ |
 
-`%APPDATA%\Godot\app_userdata\ai-fuwen\human_decisions` 也可以用 junction 指到
+`%APPDATA%\Godot\app_userdata\jimibound\human_decisions` 也可以用 junction 指到
 `./work\human_decisions\`，但不属于仓库，本文不代管。
 
 ### 1.1 重建 `data/policy_bc`（cmd / mklink /J）
@@ -61,7 +61,7 @@ Git Bash 的 `ln -s` 在未开启开发者模式/无权限时可能退化成复�
 
 ```bash
 bash tools/setup_data_symlinks.sh                 # 默认 ./work
-DATA_ROOT=/d/ai-fuwen-data bash tools/setup_data_symlinks.sh
+DATA_ROOT=/d/jimibound-data bash tools/setup_data_symlinks.sh
 bash tools/setup_data_symlinks.sh policy_bc       # 只修一个
 DRY_RUN=1 bash tools/setup_data_symlinks.sh       # 先看会做什么
 FORCE=1 bash tools/setup_data_symlinks.sh         # 真实目录先移到 _trash_env_*
@@ -127,7 +127,7 @@ mklink /J assets ./work/assets
 ```bash
 # Git Bash 等价做法
 rm -rf assets          # 仅限空目录/链接；不要在有素材时执行
-ln -s /d/ai-fuwen-assets/assets assets
+ln -s /d/jimibound-assets/assets assets
 ```
 
 - `proto/`、`backup_en/` 同理；`.godot/` 是导入缓存，可让 Godot 重新生成，或从旧工程 junction 过来。

@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="ai-fuwen"
+config/name="jimibound"
 run/main_scene="res://scenes/Start.tscn"
 config/quit_on_go_back=false
 config/features=PackedStringArray("4.8", "GL Compatibility")

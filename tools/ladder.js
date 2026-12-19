@@ -30,7 +30,7 @@ const GODOT = args.godot || 'godot';
 const ROOT = path.join(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'data', 'selfplay');
 
-const userPath = path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'ai-fuwen', 'decks.json');
+const userPath = path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'jimibound', 'decks.json');
 const names = (JSON.parse(fs.readFileSync(userPath, 'utf8')).ALL || []).map((d) => d.name);
 if (names.length < 2) {
   console.error('至少需要 2 套卡组');

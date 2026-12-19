@@ -21,7 +21,7 @@ const OUT_DIR = path.join(ROOT, args.dir || 'reports/train_9h_20261122');
 const DATA_DIR = path.join(ROOT, args.data || 'data/selfplay_9h');
 const EVAL_PREFIX = args['eval-prefix'] || 'eval_final_';
 const DECKS = JSON.parse(fs.readFileSync(
-  path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'ai-fuwen', 'decks.json'), 'utf8')).ALL;
+  path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'jimibound', 'decks.json'), 'utf8')).ALL;
 const NAMES = DECKS.map((d) => String(d.name));
 const LEGENDS = DECKS.map((d) => String(d.legend));
 const idxOf = Object.fromEntries(NAMES.map((n, i) => [n, i]));

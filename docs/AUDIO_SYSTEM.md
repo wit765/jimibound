@@ -1,4 +1,4 @@
-# 游戏音频系统设计 · ai-fuwen
+# 游戏音频系统设计 · jimibound
 
 > 状态：设计稿 v1（2026-11-15）。**实现已落地（2026-11-17）**：
 > `scripts/AudioDirector.gd`（AutoLoad，14 个 cue，程序化合成，headless 自动禁用）

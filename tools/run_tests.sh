@@ -11,7 +11,7 @@ set -uo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 GODOT="${GODOT:-godot}"
 TIMEOUT="${TEST_TIMEOUT:-180}"
-LOG_DIR="${TEST_LOG_DIR:-/tmp/ai-fuwen-tests}"
+LOG_DIR="${TEST_LOG_DIR:-/tmp/jimibound-tests}"
 MODE="${1:-core}"
 mkdir -p "$LOG_DIR"
 

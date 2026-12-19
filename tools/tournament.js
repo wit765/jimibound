@@ -28,7 +28,7 @@ const ROOT = path.join(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'data', 'selfplay');
 const REPORT = path.join(ROOT, 'reports', 'ai_tournament.json');
 
-const userPath = path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'ai-fuwen', 'decks.json');
+const userPath = path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'jimibound', 'decks.json');
 const decks = JSON.parse(fs.readFileSync(userPath, 'utf8')).ALL || [];
 const names = decks.map((d) => d.name);
 if (names.length < 2) {

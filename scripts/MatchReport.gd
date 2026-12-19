@@ -38,7 +38,7 @@ static func build(sim: Variant, seed_value: int, selector: Dictionary, setup: Di
 			"deck_name_0": name0,
 			"deck_name_1": name1,
 			"format": String(setup.get("format", "wild")),
-			"app": "ai-fuwen",
+			"app": "jimibound",
 		},
 		"bundle": selector.duplicate(true),
 		"setup": setup.duplicate(true),

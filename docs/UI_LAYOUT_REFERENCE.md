@@ -269,7 +269,7 @@
 
 ## 17. 材质与色板（2026-11-24 汇总）
 
-> 合并自旧 `ai-fuwen-UI材质与色板规格.md`（2026-11-15），已按当前代码校准。
+> 合并自旧 `jimibound-UI材质与色板规格.md`（2026-11-15），已按当前代码校准。
 > 唯一纹理来源：`python tools/gen_ui_material.py`；统一皮肤：`assets/ui/themes/ui_skin.gd`。
 > **勿手改 PNG**，改参数后重新生成。
 

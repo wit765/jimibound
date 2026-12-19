@@ -34,7 +34,7 @@ const ROOT = path.join(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'data', 'cf');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
-const userPath = path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'ai-fuwen', 'decks.json');
+const userPath = path.join(process.env.APPDATA, 'Godot', 'app_userdata', 'jimibound', 'decks.json');
 const names = (JSON.parse(fs.readFileSync(userPath, 'utf8')).ALL || []).map((d) => d.name);
 
 const allJobs = [];
